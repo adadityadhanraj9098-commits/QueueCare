@@ -1,0 +1,576 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Track Your Token | QueueCare</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f1f8fb;
+            color: #172b4d;
+            min-height: 100vh;
+        }
+
+        nav {
+            background: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 15px #17324d0c;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #087e8b;
+        }
+
+        .logo span { color: #172b4d; }
+
+        nav a {
+            color: #087e8b;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .page {
+            padding: 45px 15px;
+        }
+
+        .heading {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #dff6f7;
+            color: #087e8b;
+            padding: 9px 15px;
+            border-radius: 30px;
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .heading h1 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+
+        .heading h1 span { color: #087e8b; }
+
+        .heading p {
+            color: #718394;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .search-card, .result {
+            background: white;
+            padding: 30px;
+            border-radius: 17px;
+            box-shadow: 0 12px 35px #17324d0c;
+            border: 1px solid #e7eff4;
+        }
+
+        .search-card h2 {
+            font-size: 21px;
+            margin-bottom: 8px;
+        }
+
+        .search-card > p {
+            color: #718394;
+            font-size: 13px;
+            margin-bottom: 22px;
+            line-height: 1.6;
+        }
+
+        label {
+            display: block;
+            margin: 18px 0 8px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #34495e;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #d6e0e8;
+            border-radius: 8px;
+            background: #fbfdfe;
+            font-size: 14px;
+            outline: none;
+            color: #172b4d;
+        }
+
+        input:focus, select:focus {
+            border-color: #087e8b;
+            box-shadow: 0 0 0 3px #087e8b18;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            margin-top: 24px;
+            background: #087e8b;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #06636d;
+            transform: translateY(-2px);
+        }
+
+        .error {
+            background: #fee2e2;
+            color: #991b1b;
+            padding: 13px;
+            border-radius: 8px;
+            font-size: 13px;
+            margin-top: 18px;
+        }
+
+        .result {
+            margin-top: 25px;
+        }
+
+        .result-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .result-header h2 {
+            font-size: 20px;
+        }
+
+        .result-header small {
+            color: #718394;
+            font-size: 12px;
+        }
+
+        .token-box {
+            background: linear-gradient(135deg, #e5f9fa, #effaff);
+            border: 1px dashed #75cbd0;
+            padding: 23px;
+            border-radius: 13px;
+            text-align: center;
+            margin-bottom: 22px;
+        }
+
+        .token-box p {
+            color: #526779;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .token-number {
+            color: #087e8b;
+            font-size: 55px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .details {
+            margin-bottom: 20px;
+        }
+
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 13px 0;
+            border-bottom: 1px solid #edf1f5;
+            font-size: 14px;
+        }
+
+        .detail-row:last-child {
+            border-bottom: none;
+        }
+
+        .detail-label {
+            color: #718394;
+        }
+
+        .detail-value {
+            font-weight: bold;
+            text-align: right;
+            overflow-wrap: anywhere;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .waiting {
+            color: #92400e;
+            background: #fef3c7;
+        }
+
+        .serving {
+            color: #166534;
+            background: #dcfce7;
+        }
+
+        .completed {
+            color: #1e40af;
+            background: #dbeafe;
+        }
+
+        .skipped {
+            color: #991b1b;
+            background: #fee2e2;
+        }
+
+        .queue-info {
+            background: #f5fafc;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 20px 0;
+        }
+
+        .queue-info h3 {
+            font-size: 17px;
+            margin-bottom: 15px;
+        }
+
+        .queue-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .stat {
+            background: white;
+            border: 1px solid #e7eff4;
+            border-radius: 9px;
+            padding: 13px 7px;
+            text-align: center;
+        }
+
+        .stat strong {
+            display: block;
+            font-size: 23px;
+            color: #087e8b;
+            margin-bottom: 7px;
+        }
+
+        .stat span {
+            color: #718394;
+            font-size: 11px;
+        }
+
+        .message {
+            margin-top: 20px;
+            padding: 16px;
+            border-radius: 9px;
+            font-size: 14px;
+            font-weight: bold;
+            line-height: 1.6;
+        }
+
+        .waiting-message {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .serving-message {
+            background: #dcfce7;
+            color: #166534;
+        }
+
+        .completed-message {
+            background: #dbeafe;
+            color: #1e40af;
+        }
+
+        .skipped-message {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+
+        .refresh {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 12px;
+            margin-top: 20px;
+        }
+
+        .home-link {
+            display: block;
+            text-align: center;
+            color: #087e8b;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            margin-top: 25px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #94a3b8;
+            font-size: 12px;
+        }
+
+        @media(max-width: 500px) {
+            nav { padding: 17px 5%; }
+
+            .page { padding: 30px 12px; }
+
+            .heading h1 { font-size: 28px; }
+
+            .search-card, .result { padding: 22px 17px; }
+
+            .token-number { font-size: 48px; }
+
+            .queue-stats { gap: 6px; }
+
+            .stat { padding: 12px 4px; }
+
+            .stat strong { font-size: 20px; }
+
+            .stat span { font-size: 10px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Queue<span>Care.</span></div>
+    <a href="/">← Home</a>
+</nav>
+
+<main class="page">
+
+    <div class="heading">
+        <div class="tag">SMART QUEUE TRACKING</div>
+
+        <h1>Track Your <span>Token</span></h1>
+
+        <p>
+            Check your hospital queue position and estimated
+            waiting time from anywhere.
+        </p>
+    </div>
+
+    <div class="container">
+
+        <div class="search-card">
+
+            <h2>Find Your Token</h2>
+
+            <p>
+                Enter your department and token number to see
+                your latest queue status.
+            </p>
+
+            <form method="GET">
+
+                <label>Select Department</label>
+
+                <select name="department" required>
+                    <option value="">Choose Department</option>
+
+                    {% for value, label in departments %}
+                        <option value="{{ value }}"
+                        {% if selected_department == value %}selected{% endif %}>
+                            {{ label }}
+                        </option>
+                    {% endfor %}
+
+                </select>
+
+                <label>Token Number</label>
+
+                <input
+                    type="number"
+                    name="token_number"
+                    placeholder="Enter your token number"
+                    min="1"
+                    value="{{ searched_token }}"
+                    required
+                >
+
+                <button type="submit">
+                    Track My Token →
+                </button>
+
+            </form>
+
+            {% if error %}
+                <div class="error">{{ error }}</div>
+            {% endif %}
+
+        </div>
+
+        {% if patient %}
+
+        <div class="result">
+
+            <div class="result-header">
+                <h2>Token Details</h2>
+                <small>Live Queue Status</small>
+            </div>
+
+            <div class="token-box">
+                <p>YOUR TOKEN NUMBER</p>
+
+                <div class="token-number">
+                    #{{ patient.token_number }}
+                </div>
+
+                <p>{{ patient.department }}</p>
+            </div>
+
+            <div class="details">
+
+                <div class="detail-row">
+                    <span class="detail-label">Patient Name</span>
+                    <span class="detail-value">{{ patient.patient_name }}</span>
+                </div>
+
+                <div class="detail-row">
+                    <span class="detail-label">Department</span>
+                    <span class="detail-value">{{ patient.department }}</span>
+                </div>
+
+                <div class="detail-row">
+                    <span class="detail-label">Token Number</span>
+                    <span class="detail-value">#{{ patient.token_number }}</span>
+                </div>
+
+                <div class="detail-row">
+                    <span class="detail-label">Current Status</span>
+                    <span class="detail-value">
+
+                        {% if patient.status == 'Waiting' %}
+                            <span class="status waiting">Waiting</span>
+
+                        {% elif patient.status == 'Serving' %}
+                            <span class="status serving">Serving</span>
+
+                        {% elif patient.status == 'Completed' %}
+                            <span class="status completed">Completed</span>
+
+                        {% elif patient.status == 'Skipped' %}
+                            <span class="status skipped">Skipped</span>
+                        {% endif %}
+
+                    </span>
+                </div>
+
+            </div>
+
+            {% if patient.status == 'Waiting' %}
+
+                <div class="queue-info">
+
+                    <h3>Your Queue Information</h3>
+
+                    <div class="queue-stats">
+
+                        <div class="stat">
+                            <strong>{{ waiting_position }}</strong>
+                            <span>Your Position</span>
+                        </div>
+
+                        <div class="stat">
+                            <strong>{{ patients_ahead }}</strong>
+                            <span>Patients Ahead</span>
+                        </div>
+
+                        <div class="stat">
+                            <strong>{{ estimated_wait }}</strong>
+                            <span>Wait (Minutes)</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="message waiting-message">
+                    Your token is waiting. Please wait for your turn.
+                </div>
+
+            {% elif patient.status == 'Serving' %}
+
+                <div class="message serving-message">
+                    ✓ Your turn is now! Please proceed to your department.
+                </div>
+
+            {% elif patient.status == 'Completed' %}
+
+                <div class="message completed-message">
+                    ✓ Your consultation has been completed successfully.
+                </div>
+
+            {% elif patient.status == 'Skipped' %}
+
+                <div class="message skipped-message">
+                    Your token has been skipped. Please contact hospital staff for assistance.
+                </div>
+
+            {% endif %}
+
+            <p class="refresh">
+                Queue status refreshes automatically every 10 seconds.
+            </p>
+
+        </div>
+
+        {% endif %}
+
+        <a href="/" class="home-link">← Back to QueueCare Home</a>
+
+    </div>
+
+</main>
+
+<footer>
+    © 2026 QueueCare | Smart Hospital Queue Management System
+</footer>
+
+{% if patient %}
+<script>
+    setInterval(function() {
+        window.location.reload();
+    }, 10000);
+</script>
+{% endif %}
+
+</body>
+</html>

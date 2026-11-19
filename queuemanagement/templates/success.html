@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Token Confirmed | QueueCare</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f1f8fb;
+            color: #172b4d;
+            min-height: 100vh;
+        }
+
+        nav {
+            background: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 15px #17324d0c;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #087e8b;
+        }
+
+        .logo span { color: #172b4d; }
+
+        nav a {
+            color: #087e8b;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .page {
+            padding: 50px 15px;
+        }
+
+        .card {
+            background: white;
+            max-width: 520px;
+            margin: auto;
+            padding: 38px;
+            border-radius: 20px;
+            box-shadow: 0 15px 45px #17324d12;
+            text-align: center;
+            border: 1px solid #e7eff4;
+        }
+
+        .success-icon {
+            width: 75px;
+            height: 75px;
+            margin: 0 auto 18px;
+            background: #dcfce7;
+            color: #16a34a;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 38px;
+            font-weight: bold;
+        }
+
+        .success-title {
+            color: #15803d;
+            font-size: 23px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #718394;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .token-box {
+            margin: 28px 0;
+            padding: 25px;
+            background: linear-gradient(135deg, #e5f9fa, #effaff);
+            border: 1px dashed #75cbd0;
+            border-radius: 15px;
+        }
+
+        .token-label {
+            color: #526779;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .token {
+            color: #087e8b;
+            font-size: 65px;
+            font-weight: bold;
+            margin: 12px 0;
+        }
+
+        .token-note {
+            color: #718394;
+            font-size: 12px;
+        }
+
+        .details {
+            text-align: left;
+            margin: 25px 0;
+        }
+
+        .details h3 {
+            font-size: 17px;
+            margin-bottom: 16px;
+        }
+
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 13px 0;
+            border-bottom: 1px solid #edf1f5;
+            font-size: 14px;
+        }
+
+        .detail-row:last-child {
+            border-bottom: none;
+        }
+
+        .detail-label {
+            color: #718394;
+        }
+
+        .detail-value {
+            font-weight: bold;
+            color: #263b50;
+            text-align: right;
+            overflow-wrap: anywhere;
+        }
+
+        .status {
+            color: #b45309;
+            background: #fef3c7;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        .button {
+            display: block;
+            width: 100%;
+            background: #087e8b;
+            color: white;
+            padding: 15px;
+            border-radius: 9px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #06636d;
+            transform: translateY(-2px);
+        }
+
+        .home {
+            display: inline-block;
+            margin-top: 20px;
+            color: #087e8b;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .note {
+            background: #f1f8fb;
+            color: #718394;
+            padding: 13px;
+            border-radius: 9px;
+            font-size: 12px;
+            line-height: 1.6;
+            margin-top: 22px;
+        }
+
+        footer {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 12px;
+            padding: 20px;
+        }
+
+        @media(max-width: 500px) {
+            nav { padding: 17px 5%; }
+
+            .card { padding: 28px 20px; }
+
+            .token { font-size: 55px; }
+
+            .success-title { font-size: 20px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Queue<span>Care.</span></div>
+    <a href="/">Home</a>
+</nav>
+
+<main class="page">
+
+    <div class="card">
+
+        <div class="success-icon">✓</div>
+
+        <h2 class="success-title">
+            Token Booked Successfully!
+        </h2>
+
+        <p class="subtitle">
+            Your hospital token has been generated.
+            Please save your token number.
+        </p>
+
+        <div class="token-box">
+
+            <p class="token-label">YOUR TOKEN NUMBER</p>
+
+            <div class="token">
+                #{{ patient.token_number }}
+            </div>
+
+            <p class="token-note">
+                Keep this number safe for queue tracking.
+            </p>
+
+        </div>
+
+        <div class="details">
+
+            <h3>Booking Summary</h3>
+
+            <div class="detail-row">
+                <span class="detail-label">Patient Name</span>
+                <span class="detail-value">{{ patient.patient_name }}</span>
+            </div>
+
+            <div class="detail-row">
+                <span class="detail-label">Mobile Number</span>
+                <span class="detail-value">{{ patient.mobile }}</span>
+            </div>
+
+            <div class="detail-row">
+                <span class="detail-label">Department</span>
+                <span class="detail-value">{{ patient.department }}</span>
+            </div>
+
+            <div class="detail-row">
+                <span class="detail-label">Token Number</span>
+                <span class="detail-value">#{{ patient.token_number }}</span>
+            </div>
+
+            <div class="detail-row">
+                <span class="detail-label">Current Status</span>
+                <span class="detail-value">
+                    <span class="status">{{ patient.status }}</span>
+                </span>
+            </div>
+
+        </div>
+
+        <a
+            class="button"
+            href="{% url 'track_token' %}?department={{ patient.department|urlencode }}&amp;token_number={{ patient.token_number }}"
+        >
+            Track My Token →
+        </a>
+
+        <a href="/" class="home">
+            ← Back to Home
+        </a>
+
+        <div class="note">
+            <b>Important:</b> Please arrive at the hospital on time
+            and show your token number when required.
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    © 2026 QueueCare | Smart Hospital Queue Management System
+</footer>
+
+</body>
+</html>

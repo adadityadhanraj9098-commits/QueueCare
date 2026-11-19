@@ -1,0 +1,719 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QueueCare | Admin Dashboard</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f1f8fb;
+            color: #172b4d;
+        }
+
+        header {
+            background: white;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 15px #17324d0c;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #087e8b;
+        }
+
+        .logo span {
+            color: #172b4d;
+        }
+
+        header a {
+            color: #087e8b;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1250px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        .heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 28px;
+        }
+
+        .heading h1 {
+            font-size: 29px;
+            margin-bottom: 8px;
+        }
+
+        .heading p {
+            color: #718394;
+            font-size: 14px;
+        }
+
+        .admin-tag {
+            background: #dff6f7;
+            color: #087e8b;
+            padding: 10px 15px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 24px;
+            border: 1px solid #e7eff4;
+            box-shadow: 0 8px 25px #17324d09;
+        }
+
+        .card h2 {
+            font-size: 19px;
+            margin-bottom: 8px;
+        }
+
+        .card-subtitle {
+            color: #718394;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        /* Department */
+
+        select {
+            width: 100%;
+            padding: 14px;
+            margin-top: 16px;
+            border: 1px solid #d6e0e8;
+            border-radius: 8px;
+            background: #fbfdfe;
+            font-size: 14px;
+            color: #172b4d;
+            outline: none;
+        }
+
+        select:focus {
+            border-color: #087e8b;
+            box-shadow: 0 0 0 3px #087e8b18;
+        }
+
+        /* Statistics */
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 21px 17px;
+            border-radius: 13px;
+            border: 1px solid #e7eff4;
+            box-shadow: 0 6px 20px #17324d08;
+            border-top: 4px solid #087e8b;
+        }
+
+        .stat-card h3 {
+            font-size: 13px;
+            color: #718394;
+            margin-bottom: 13px;
+        }
+
+        .stat-card p {
+            font-size: 31px;
+            font-weight: bold;
+            color: #172b4d;
+        }
+
+        .total { border-top-color: #3b82f6; }
+        .waiting { border-top-color: #f59e0b; }
+        .serving { border-top-color: #087e8b; }
+        .completed { border-top-color: #16a34a; }
+        .skipped { border-top-color: #ef4444; }
+
+        /* Search */
+
+        .search-form {
+            display: flex;
+            gap: 10px;
+            margin-top: 18px;
+            flex-wrap: wrap;
+        }
+
+        .search-form input {
+            flex: 1;
+            min-width: 200px;
+            padding: 14px;
+            border: 1px solid #d6e0e8;
+            border-radius: 8px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .search-form input:focus {
+            border-color: #087e8b;
+        }
+
+        button {
+            border: none;
+            border-radius: 8px;
+            padding: 13px 19px;
+            background: #087e8b;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #06636d;
+            transform: translateY(-1px);
+        }
+
+        .clear-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 13px 19px;
+            border-radius: 8px;
+            background: #64748b;
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .clear-btn:hover {
+            background: #475569;
+        }
+
+        /* Messages */
+
+        .alert {
+            padding: 15px;
+            border-radius: 9px;
+            margin-bottom: 18px;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .alert-warning {
+            background: #fff3cd;
+            color: #856404;
+            border: 1px solid #ffe69c;
+        }
+
+        /* Patient Cards */
+
+        .patient {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding: 19px;
+            border: 1px solid #e5edf2;
+            border-radius: 11px;
+            margin-top: 15px;
+            background: #fcfeff;
+        }
+
+        .patient h3 {
+            color: #087e8b;
+            font-size: 17px;
+            margin-bottom: 9px;
+        }
+
+        .patient p {
+            font-size: 13px;
+            color: #718394;
+            margin-top: 6px;
+        }
+
+        .status {
+            color: #087e8b !important;
+            font-weight: bold;
+        }
+
+        .completed-status {
+            color: #16a34a !important;
+            font-weight: bold;
+        }
+
+        .skipped-status {
+            color: #dc2626 !important;
+            font-weight: bold;
+        }
+
+        .actions {
+            display: flex;
+            gap: 9px;
+            flex-wrap: wrap;
+        }
+
+        .complete-btn {
+            background: #16a34a;
+        }
+
+        .complete-btn:hover {
+            background: #15803d;
+        }
+
+        .skip-btn {
+            background: #d97706;
+        }
+
+        .skip-btn:hover {
+            background: #b45309;
+        }
+
+        .call-btn {
+            margin-top: 20px;
+            padding: 14px 23px;
+        }
+
+        .empty {
+            color: #94a3b8;
+            font-size: 14px;
+            margin-top: 17px;
+            padding: 12px 0;
+        }
+
+        /* History */
+
+        .history-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .history-count {
+            background: #e5f6f7;
+            color: #087e8b;
+            padding: 7px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        footer {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 12px;
+            padding: 25px 15px;
+        }
+
+        @media(max-width: 950px) {
+            .stats-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media(max-width: 650px) {
+            header {
+                padding: 17px 5%;
+            }
+
+            .container {
+                margin-top: 25px;
+                padding: 0 13px;
+            }
+
+            .heading {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .heading h1 {
+                font-size: 25px;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+
+            .stat-card {
+                padding: 17px 13px;
+            }
+
+            .stat-card p {
+                font-size: 27px;
+            }
+
+            .card {
+                padding: 20px 16px;
+            }
+
+            .patient {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .actions {
+                width: 100%;
+            }
+
+            .actions form {
+                flex: 1;
+            }
+
+            .actions button {
+                width: 100%;
+                padding: 12px 8px;
+                font-size: 12px;
+            }
+
+            .search-form {
+                flex-direction: column;
+            }
+
+            .search-form input,
+            .search-form button,
+            .search-form a {
+                width: 100%;
+            }
+        }
+
+        @media(max-width: 350px) {
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Queue<span>Care.</span></div>
+    <a href="{% url 'home' %}">← Home</a>
+</header>
+
+<div class="container">
+
+    <div class="heading">
+        <div>
+            <h1>Admin Dashboard</h1>
+            <p>Manage hospital patients and monitor department queues.</p>
+        </div>
+
+        <div class="admin-tag">HOSPITAL ADMIN PANEL</div>
+    </div>
+
+    {% if messages %}
+        {% for message in messages %}
+            <div class="alert alert-warning" role="alert">
+                {{ message }}
+            </div>
+        {% endfor %}
+    {% endif %}
+
+    <!-- Department Selection -->
+
+    <div class="card">
+        <h2>Department Management</h2>
+
+        <p class="card-subtitle">
+            Select a department to manage its patient queue.
+        </p>
+
+        <form method="GET">
+            <select name="department" onchange="this.form.submit()">
+                {% for value, label in departments %}
+                    <option value="{{ value }}"
+                    {% if selected_department == value %}selected{% endif %}>
+                        {{ label }}
+                    </option>
+                {% endfor %}
+            </select>
+        </form>
+    </div>
+
+    <!-- Statistics -->
+
+    <div class="stats-grid">
+
+        <div class="stat-card total">
+            <h3>Total Patients</h3>
+            <p>{{ total_patients }}</p>
+        </div>
+
+        <div class="stat-card waiting">
+            <h3>Waiting</h3>
+            <p>{{ waiting_count }}</p>
+        </div>
+
+        <div class="stat-card serving">
+            <h3>Serving</h3>
+            <p>{{ serving_count }}</p>
+        </div>
+
+        <div class="stat-card completed">
+            <h3>Completed</h3>
+            <p>{{ completed_count }}</p>
+        </div>
+
+        <div class="stat-card skipped">
+            <h3>Skipped</h3>
+            <p>{{ skipped_count }}</p>
+        </div>
+
+    </div>
+
+    <!-- Search -->
+
+    <div class="card">
+
+        <h2>Search Patients</h2>
+
+        <p class="card-subtitle">
+            Search by patient name, mobile number or token number.
+        </p>
+
+        <form method="GET" class="search-form">
+
+            <input type="hidden"
+                   name="department"
+                   value="{{ selected_department }}">
+
+            <input
+                type="text"
+                name="search"
+                placeholder="Enter name, mobile or token number"
+                value="{{ search_query }}"
+            >
+
+            <button type="submit">Search</button>
+
+            <a class="clear-btn"
+               href="{% url 'queue_dashboard' %}?department={{ selected_department }}">
+                Clear Search
+            </a>
+
+        </form>
+
+    </div>
+
+    <!-- Currently Serving -->
+
+    <div class="card">
+
+        <h2>Currently Serving</h2>
+
+        <p class="card-subtitle">
+            Manage the patient who is currently consulting the doctor.
+        </p>
+
+        {% for patient in serving_patients %}
+
+            <div class="patient">
+
+                <div>
+                    <h3>Token #{{ patient.token_number }}</h3>
+                    <p>Patient: {{ patient.patient_name }}</p>
+                    <p>Mobile: {{ patient.mobile }}</p>
+                    <p class="status">● Currently Serving</p>
+                </div>
+
+                <div class="actions">
+
+                    <form method="POST"
+                    action="{% url 'complete_patient' patient.id %}">
+                        {% csrf_token %}
+
+                        <button class="complete-btn" type="submit">
+                            Complete
+                        </button>
+                    </form>
+
+                    <form method="POST"
+                    action="{% url 'skip_patient' patient.id %}">
+                        {% csrf_token %}
+
+                        <button class="skip-btn" type="submit">
+                            Skip
+                        </button>
+                    </form>
+
+                </div>
+
+            </div>
+
+        {% empty %}
+
+            <p class="empty">
+                {% if search_query %}
+                    No matching serving patient found.
+                {% else %}
+                    No patient is currently being served.
+                {% endif %}
+            </p>
+
+        {% endfor %}
+
+    </div>
+
+    <!-- Waiting Patients -->
+
+    <div class="card">
+
+        <h2>Waiting Patients</h2>
+
+        <p class="card-subtitle">
+            Patients waiting for their consultation.
+        </p>
+
+        {% for patient in waiting_patients %}
+
+            <div class="patient">
+
+                <div>
+                    <h3>Token #{{ patient.token_number }}</h3>
+                    <p>Patient: {{ patient.patient_name }}</p>
+                    <p>Mobile: {{ patient.mobile }}</p>
+                    <p>Department: {{ patient.department }}</p>
+                    <p style="color:#d97706;font-weight:bold;">
+                        ● Waiting
+                    </p>
+                </div>
+
+            </div>
+
+        {% empty %}
+
+            <p class="empty">
+                {% if search_query %}
+                    No matching waiting patient found.
+                {% else %}
+                    No patients are waiting.
+                {% endif %}
+            </p>
+
+        {% endfor %}
+
+        {% if not search_query %}
+            <form method="POST">
+                {% csrf_token %}
+
+                <button class="call-btn" type="submit">
+                    📢 Call Next Patient →
+                </button>
+            </form>
+        {% endif %}
+
+    </div>
+
+    <!-- Completed History -->
+
+    <div class="card">
+
+        <div class="history-heading">
+            <h2>Completed Patients History</h2>
+
+            <span class="history-count">
+                {{ completed_count }} Patients
+            </span>
+        </div>
+
+        {% for patient in completed_patients %}
+
+            <div class="patient">
+
+                <div>
+                    <h3>Token #{{ patient.token_number }}</h3>
+                    <p>Patient: {{ patient.patient_name }}</p>
+                    <p>Mobile: {{ patient.mobile }}</p>
+                    <p>Department: {{ patient.department }}</p>
+                    <p class="completed-status">✓ Completed</p>
+                </div>
+
+            </div>
+
+        {% empty %}
+
+            <p class="empty">
+                {% if search_query %}
+                    No matching completed patient found.
+                {% else %}
+                    No completed patients yet.
+                {% endif %}
+            </p>
+
+        {% endfor %}
+
+    </div>
+
+    <!-- Skipped History -->
+
+    <div class="card">
+
+        <div class="history-heading">
+            <h2>Skipped Patients History</h2>
+
+            <span class="history-count">
+                {{ skipped_count }} Patients
+            </span>
+        </div>
+
+        {% for patient in skipped_patients %}
+
+            <div class="patient">
+
+                <div>
+                    <h3>Token #{{ patient.token_number }}</h3>
+                    <p>Patient: {{ patient.patient_name }}</p>
+                    <p>Mobile: {{ patient.mobile }}</p>
+                    <p>Department: {{ patient.department }}</p>
+                    <p class="skipped-status">✕ Skipped</p>
+                </div>
+
+            </div>
+
+        {% empty %}
+
+            <p class="empty">
+                {% if search_query %}
+                    No matching skipped patient found.
+                {% else %}
+                    No skipped patients yet.
+                {% endif %}
+            </p>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 QueueCare | Smart Hospital Queue Management System
+</footer>
+
+</body>
+</html>

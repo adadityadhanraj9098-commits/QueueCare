@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Your Token | QueueCare</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f1f8fb;
+            color: #172b4d;
+            min-height: 100vh;
+        }
+
+        nav {
+            padding: 18px 8%;
+            background: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 3px 15px #17324d0c;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: #087e8b;
+        }
+
+        .logo span { color: #172b4d; }
+
+        nav a {
+            color: #087e8b;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .page {
+            padding: 55px 6%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 45px;
+            min-height: calc(100vh - 75px);
+        }
+
+        .info {
+            max-width: 390px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #dff6f7;
+            color: #087e8b;
+            padding: 10px 15px;
+            border-radius: 30px;
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 22px;
+        }
+
+        .info h1 {
+            font-size: 43px;
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .info h1 span { color: #087e8b; }
+
+        .info > p {
+            color: #718394;
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .feature {
+            display: flex;
+            gap: 13px;
+            align-items: center;
+            margin: 19px 0;
+            color: #526779;
+            font-size: 14px;
+        }
+
+        .feature-icon {
+            width: 39px;
+            height: 39px;
+            background: #dff6f7;
+            color: #087e8b;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 19px;
+            flex-shrink: 0;
+        }
+
+        .form-card {
+            width: 100%;
+            max-width: 465px;
+            background: white;
+            padding: 35px;
+            border-radius: 17px;
+            box-shadow: 0 15px 45px #17324d12;
+            border: 1px solid #e8eff4;
+        }
+
+        .form-card h2 {
+            font-size: 26px;
+            margin-bottom: 9px;
+        }
+
+        .form-subtitle {
+            color: #718394;
+            font-size: 14px;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        label {
+            display: block;
+            margin: 19px 0 8px;
+            font-size: 14px;
+            font-weight: bold;
+            color: #34495e;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #d6e0e8;
+            border-radius: 8px;
+            font-size: 14px;
+            color: #172b4d;
+            background: #fbfdfe;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus, select:focus {
+            border-color: #087e8b;
+            box-shadow: 0 0 0 3px #087e8b18;
+            background: white;
+        }
+
+        input::placeholder { color: #a1adba; }
+
+        .errorlist {
+            color: #dc2626;
+            font-size: 12px;
+            padding-left: 18px;
+            margin-top: 7px;
+        }
+
+        .errorlist li { margin-bottom: 4px; }
+
+        .nonfield-errors {
+            color: #dc2626;
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            margin-top: 27px;
+            border: none;
+            border-radius: 8px;
+            background: #087e8b;
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #06636d;
+            transform: translateY(-2px);
+        }
+
+        .secure-text {
+            color: #718394;
+            font-size: 12px;
+            text-align: center;
+            margin-top: 17px;
+        }
+
+        .back {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            text-decoration: none;
+            color: #087e8b;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .back:hover { text-decoration: underline; }
+
+        @media(max-width: 850px) {
+            .page {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .info {
+                max-width: 465px;
+                width: 100%;
+            }
+        }
+
+        @media(max-width: 500px) {
+            nav { padding: 17px 5%; }
+
+            .page { padding: 35px 5%; }
+
+            .info h1 { font-size: 35px; }
+
+            .form-card { padding: 25px 20px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Queue<span>Care.</span></div>
+    <a href="/">← Back to Home</a>
+</nav>
+
+<main class="page">
+
+    <div class="info">
+
+        <div class="tag">SMART DIGITAL HEALTHCARE</div>
+
+        <h1>
+            Book Your Token,
+            <span>Skip The Queue.</span>
+        </h1>
+
+        <p>
+            Register your details and get your hospital token
+            online. Save time and track your queue position
+            without standing in long lines.
+        </p>
+
+        <div class="feature">
+            <div class="feature-icon">🎫</div>
+            <span>Quick and easy token booking</span>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">📱</div>
+            <span>Track your token status online</span>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">⏱️</div>
+            <span>Know your estimated waiting time</span>
+        </div>
+
+    </div>
+
+    <div class="form-card">
+
+        <h2>Patient Registration</h2>
+
+        <p class="form-subtitle">
+            Fill in your details to book your hospital token.
+        </p>
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <div class="nonfield-errors">
+                {{ form.non_field_errors }}
+            </div>
+
+            <label for="{{ form.patient_name.id_for_label }}">
+                Patient Full Name
+            </label>
+
+            {{ form.patient_name }}
+            {{ form.patient_name.errors }}
+
+            <label for="{{ form.mobile.id_for_label }}">
+                Mobile Number
+            </label>
+
+            {{ form.mobile }}
+            {{ form.mobile.errors }}
+
+            <label for="{{ form.department.id_for_label }}">
+                Select Department
+            </label>
+
+            {{ form.department }}
+            {{ form.department.errors }}
+
+            <button type="submit">
+                Book My Token →
+            </button>
+
+        </form>
+
+        <p class="secure-text">
+            🔒 Your details are used for hospital token management.
+        </p>
+
+        <a href="/" class="back">← Return to Home</a>
+
+    </div>
+
+</main>
+
+</body>
+</html>
