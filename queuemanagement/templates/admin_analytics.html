@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hospital Analytics | QueueCare</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; background: #f2f7fb; color: #18324b; font: 15px Arial, sans-serif; }
+        header { padding: 18px 6%; background: #fff; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 12px #17324d12; }
+        header strong { color: #087e8b; font-size: 23px; }
+        header a { color: #087e8b; text-decoration: none; font-weight: 700; }
+        main { max-width: 1150px; margin: 32px auto; padding: 0 18px; }
+        .card { background: white; border: 1px solid #e4edf3; border-radius: 12px; padding: 20px; margin: 18px 0; box-shadow: 0 4px 14px #17324d08; }
+        .filter { display: flex; gap: 12px; align-items: end; flex-wrap: wrap; }
+        label { display: block; font-weight: bold; margin-bottom: 7px; }
+        input, button, .button { border: 1px solid #d5e0e8; border-radius: 7px; padding: 11px 14px; font-size: 14px; }
+        button, .button { background: #087e8b; border: 0; color: white; font-weight: bold; cursor: pointer; text-decoration: none; display: inline-block; }
+        .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+        .metric { color: #087e8b; font-weight: bold; font-size: 30px; margin-top: 9px; }
+        .table-wrap { overflow-x: auto; }
+        table { border-collapse: collapse; width: 100%; min-width: 780px; }
+        th, td { padding: 13px 10px; text-align: left; border-bottom: 1px solid #e8eff4; }
+        th { color: #53657b; background: #f7fafc; font-size: 13px; }
+        .muted { color: #687b90; }
+        @media(max-width: 700px) { .stats { grid-template-columns: repeat(2, 1fr); } header { padding: 16px 5%; } }
+    </style>
+</head>
+<body>
+<header>
+    <strong>QueueCare Analytics</strong>
+    <nav><a href="{% url 'queue_dashboard' %}">Queue management</a> &nbsp;
+        <form method="post" action="{% url 'patient_logout' %}" style="display:inline">{% csrf_token %}<button type="submit">Logout</button></form>
+    </nav>
+</header>
+<main>
+    <h1>Daily Hospital Analytics</h1>
+    <p class="muted">Department appointments, queue outcomes, and doctor availability.</p>
+    <section class="card">
+        <form class="filter" method="get">
+            <div><label for="date">Report date</label><input id="date" name="date" type="date" value="{{ report_date|date:'Y-m-d' }}"></div>
+            <button type="submit">View report</button>
+            <a class="button" href="{{ report_url }}">Download CSV</a>
+        </form>
+    </section>
+    <section class="stats">
+        <div class="card">Total appointments<div class="metric">{{ total_today }}</div></div>
+        <div class="card">Waiting<div class="metric">{{ waiting_count }}</div></div>
+        <div class="card">Serving<div class="metric">{{ serving_count }}</div></div>
+        <div class="card">Completed<div class="metric">{{ completed_count }}</div></div>
+    </section>
+    <section class="card">
+        <h2>Department breakdown — {{ report_date|date:"d M Y" }}</h2>
+        <div class="table-wrap">
+            <table>
+                <thead><tr><th>Department</th><th>Total</th><th>Waiting</th><th>Serving</th><th>Completed</th><th>Skipped</th><th>Cancelled</th><th>Doctors available</th></tr></thead>
+                <tbody>
+                    {% for row in department_stats %}
+                        <tr>
+                            <td>{{ row.department }}</td><td>{{ row.total }}</td><td>{{ row.waiting }}</td><td>{{ row.serving }}</td>
+                            <td>{{ row.completed }}</td><td>{{ row.skipped }}</td><td>{{ row.cancelled }}</td>
+                            <td>{{ row.available_doctors }} / {{ row.total_doctors }}</td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+</body>
+</html>

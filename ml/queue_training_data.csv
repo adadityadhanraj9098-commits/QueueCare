@@ -1,0 +1,3001 @@
+department,booking_hour,booking_weekday,patients_ahead,serving_count,available_doctors,actual_wait_minutes
+General Medicine,8,5,8,1,2,77.4
+General Medicine,18,5,17,0,4,90.94
+General Medicine,11,1,16,0,2,182.16
+Pediatrics,14,1,14,2,1,322.59
+Cardiology,19,3,10,2,2,177.15
+Orthopedic,9,0,12,0,3,147.22
+Pediatrics,12,6,1,3,1,84.73
+Dermatology,9,4,9,2,2,105.17
+General Medicine,18,1,9,0,2,104.91
+Dermatology,12,3,20,2,2,163.7
+Cardiology,18,2,20,0,2,375.34
+Cardiology,10,3,12,2,2,264.35
+General Medicine,11,6,1,2,4,14.55
+Cardiology,17,5,10,1,4,102.08
+Dermatology,10,2,4,1,3,33.72
+Dermatology,17,3,11,1,2,112.6
+General Medicine,20,0,3,1,2,44.32
+Dermatology,17,0,12,3,4,81.15
+Pediatrics,8,5,3,2,3,29.45
+Dermatology,10,3,0,2,2,18.83
+General Medicine,18,2,20,1,2,234.99
+Cardiology,16,6,16,0,3,159.89
+General Medicine,13,6,9,1,1,177.41
+Pediatrics,9,0,15,0,2,211.91
+Dermatology,16,1,8,3,2,86.79
+Cardiology,19,2,12,2,4,109.0
+Dermatology,9,1,7,0,3,38.96
+Pediatrics,11,4,7,0,1,177.08
+General Medicine,11,0,1,2,1,77.77
+Orthopedic,18,3,6,1,4,52.12
+Dermatology,20,3,6,0,1,91.59
+Orthopedic,14,3,14,0,1,345.61
+Orthopedic,20,6,3,1,2,46.9
+Dermatology,10,3,5,2,4,30.31
+General Medicine,15,6,17,0,1,307.52
+Pediatrics,8,0,7,1,4,45.86
+Cardiology,14,0,5,3,1,280.85
+Orthopedic,20,6,14,2,4,101.97
+Pediatrics,18,5,15,1,2,197.97
+General Medicine,17,5,17,0,3,123.07
+Pediatrics,15,4,16,1,1,344.61
+General Medicine,10,0,19,0,2,244.85
+Pediatrics,11,4,19,0,1,474.19
+Pediatrics,17,4,10,2,2,151.7
+Orthopedic,11,2,12,1,3,134.99
+General Medicine,8,3,19,0,1,342.38
+Pediatrics,12,1,11,0,2,108.7
+Cardiology,15,6,17,2,1,571.68
+Pediatrics,12,5,3,1,3,22.82
+General Medicine,19,4,4,2,3,37.05
+Orthopedic,11,5,20,2,4,169.39
+General Medicine,9,5,13,2,1,332.54
+Cardiology,18,2,5,3,4,75.61
+General Medicine,9,5,4,0,3,30.83
+Cardiology,14,1,1,2,3,33.99
+General Medicine,13,1,7,0,3,44.8
+Dermatology,17,5,4,1,2,51.64
+Cardiology,14,0,5,2,4,63.4
+Cardiology,12,1,3,3,1,183.59
+Cardiology,11,6,14,2,3,203.21
+Cardiology,11,0,6,3,3,127.16
+General Medicine,20,2,11,3,3,88.39
+General Medicine,12,1,18,2,1,356.08
+Dermatology,13,5,10,3,1,193.85
+Pediatrics,11,2,1,3,1,100.2
+Pediatrics,18,5,6,2,4,45.7
+Orthopedic,17,2,3,2,3,53.75
+Orthopedic,14,5,9,1,2,124.2
+Dermatology,18,5,5,2,4,33.29
+General Medicine,12,2,6,3,3,53.65
+Dermatology,18,1,16,3,2,179.71
+Orthopedic,16,5,20,2,1,553.18
+Cardiology,18,2,7,1,2,145.24
+Cardiology,15,4,2,3,4,41.36
+Pediatrics,11,5,12,3,4,91.19
+General Medicine,20,6,3,3,2,50.76
+Pediatrics,15,0,17,1,1,413.56
+Dermatology,18,4,17,2,4,90.19
+Pediatrics,14,6,17,3,2,202.44
+Dermatology,15,2,7,2,4,35.02
+Orthopedic,15,0,9,1,3,94.19
+Pediatrics,9,1,4,1,4,33.19
+Cardiology,9,3,13,2,4,139.78
+Cardiology,14,3,18,0,4,134.77
+Orthopedic,12,6,12,3,2,187.38
+Orthopedic,14,3,0,3,3,26.69
+Dermatology,19,1,14,1,1,229.07
+Pediatrics,17,5,0,0,4,0
+Dermatology,10,0,8,3,3,76.18
+Orthopedic,13,6,12,2,4,85.02
+General Medicine,15,0,17,0,3,114.54
+General Medicine,20,5,1,0,2,5.99
+General Medicine,17,1,7,1,4,46.69
+Pediatrics,11,3,8,2,2,126.06
+General Medicine,20,6,5,2,1,126.79
+Orthopedic,17,5,12,3,2,230.13
+Cardiology,9,5,9,0,1,335.97
+Dermatology,18,2,2,2,1,78.5
+Dermatology,9,3,11,3,2,130.6
+Pediatrics,18,2,19,3,4,136.86
+Pediatrics,12,2,7,0,3,50.48
+Cardiology,20,3,18,3,3,205.29
+Orthopedic,10,3,6,2,3,81.74
+Pediatrics,19,2,17,0,2,165.86
+Dermatology,15,4,7,3,4,36.98
+General Medicine,9,2,7,3,2,110.56
+Pediatrics,13,3,17,2,4,99.97
+Pediatrics,13,2,14,2,3,104.18
+General Medicine,19,1,10,0,2,86.92
+Dermatology,12,5,18,2,1,303.33
+Orthopedic,11,2,5,2,1,220.83
+Cardiology,12,0,1,2,2,53.13
+Dermatology,9,6,0,2,4,9.16
+Orthopedic,10,0,8,3,1,398.53
+Dermatology,15,0,18,0,2,151.74
+Pediatrics,12,0,7,0,4,41.31
+Pediatrics,11,6,16,3,4,122.84
+Orthopedic,17,3,9,0,1,285.73
+Cardiology,18,1,8,0,2,147.4
+Pediatrics,9,1,0,3,4,20.64
+Dermatology,12,0,7,2,3,53.78
+Dermatology,9,5,7,2,2,83.63
+Pediatrics,11,5,4,2,2,70.71
+Cardiology,20,2,19,2,4,153.74
+Orthopedic,19,3,8,3,4,64.55
+General Medicine,14,5,10,2,1,211.91
+Pediatrics,17,0,8,0,2,114.71
+Dermatology,12,1,18,3,4,83.44
+Dermatology,13,3,10,2,1,183.58
+Orthopedic,14,5,15,2,4,109.39
+Pediatrics,8,3,2,2,3,24.9
+Dermatology,16,6,0,3,4,6.79
+Pediatrics,13,4,15,3,1,357.04
+Pediatrics,10,2,14,3,1,420.29
+Pediatrics,20,1,5,2,1,140.52
+General Medicine,11,6,3,3,1,136.48
+Cardiology,15,5,9,2,4,85.85
+Dermatology,11,3,17,1,4,81.28
+Pediatrics,16,5,4,0,3,29.39
+Dermatology,13,6,16,2,1,267.83
+Orthopedic,17,4,15,1,4,125.39
+Orthopedic,13,4,17,3,4,129.33
+Cardiology,19,1,18,3,2,318.56
+Dermatology,8,2,15,3,4,72.38
+Cardiology,15,0,4,2,1,210.74
+Dermatology,9,4,14,0,2,130.35
+Cardiology,9,3,8,2,4,95.25
+Orthopedic,18,6,17,3,3,209.6
+Dermatology,16,0,19,0,2,165.19
+Orthopedic,11,5,2,3,1,158.85
+General Medicine,15,1,9,0,1,160.24
+General Medicine,12,2,11,3,2,123.44
+Dermatology,17,5,5,1,2,52.04
+Dermatology,17,5,7,3,2,91.07
+Orthopedic,15,2,0,3,3,26.78
+Cardiology,9,3,11,2,4,123.78
+Dermatology,12,1,12,3,1,222.37
+Pediatrics,13,4,9,2,1,224.78
+Dermatology,12,0,18,0,4,80.95
+Orthopedic,20,6,7,2,2,113.87
+Pediatrics,12,5,4,0,1,78.09
+Dermatology,8,4,11,1,1,184.1
+Orthopedic,19,3,5,1,2,77.87
+Orthopedic,16,4,8,1,3,79.14
+Dermatology,20,2,10,0,4,42.13
+Cardiology,20,1,12,2,1,422.91
+General Medicine,12,4,3,3,3,37.73
+Orthopedic,17,3,20,2,1,689.25
+Dermatology,8,4,17,2,2,143.98
+Dermatology,19,2,20,3,1,341.4
+General Medicine,12,3,3,0,2,30.87
+Cardiology,14,3,11,3,2,213.85
+General Medicine,15,4,13,2,1,271.9
+Cardiology,15,3,7,2,1,274.81
+Orthopedic,16,5,11,0,4,66.51
+General Medicine,15,0,6,0,1,127.07
+Cardiology,10,6,18,1,1,715.8
+Pediatrics,11,4,6,1,3,61.08
+Pediatrics,8,2,4,1,3,36.32
+General Medicine,18,6,0,1,1,21.08
+Cardiology,17,2,0,1,3,8.02
+Dermatology,16,0,2,3,4,24.34
+Pediatrics,17,0,14,1,1,433.52
+Pediatrics,12,3,20,0,1,404.99
+Dermatology,14,5,3,3,4,18.23
+General Medicine,13,4,4,0,2,33.75
+Pediatrics,16,5,10,3,3,86.2
+Pediatrics,14,0,3,1,4,22.52
+Cardiology,14,2,14,3,4,129.8
+Orthopedic,14,2,8,2,2,126.87
+Dermatology,9,0,2,0,4,6.75
+Orthopedic,20,1,17,0,3,143.37
+Dermatology,13,6,13,0,3,66.0
+Orthopedic,9,4,16,1,2,267.19
+Cardiology,9,2,17,2,1,715.13
+Pediatrics,11,6,13,0,3,103.62
+Orthopedic,19,6,9,2,3,86.73
+Cardiology,17,5,12,0,2,227.41
+General Medicine,9,5,16,1,4,94.82
+Orthopedic,10,2,9,2,1,347.58
+Cardiology,10,6,19,0,1,710.22
+Dermatology,15,4,14,3,3,82.16
+Pediatrics,9,2,13,0,3,110.12
+Pediatrics,15,4,9,0,2,88.95
+Pediatrics,8,0,6,2,2,94.67
+Orthopedic,12,2,3,0,4,21.22
+Cardiology,10,3,17,1,3,220.72
+General Medicine,14,0,14,0,3,97.36
+Pediatrics,14,5,20,3,3,149.49
+General Medicine,13,1,19,3,3,127.88
+General Medicine,11,3,18,3,1,471.46
+Orthopedic,19,2,7,2,2,108.26
+General Medicine,16,4,6,2,3,50.27
+Cardiology,11,0,4,2,2,126.11
+Cardiology,20,6,20,0,2,304.51
+Dermatology,15,6,18,3,3,108.64
+Orthopedic,10,3,2,3,4,40.38
+Orthopedic,17,0,11,0,3,131.39
+General Medicine,8,2,9,0,1,163.15
+Pediatrics,14,3,18,0,4,94.09
+Pediatrics,18,1,10,3,2,167.08
+Dermatology,9,6,10,0,2,89.14
+Dermatology,15,4,16,1,3,83.73
+Orthopedic,14,3,10,0,3,78.99
+General Medicine,16,5,12,2,3,86.24
+Pediatrics,10,2,2,1,3,23.1
+Dermatology,10,4,2,2,4,20.18
+Orthopedic,10,5,16,0,4,125.08
+General Medicine,13,2,5,1,3,40.48
+Dermatology,11,1,4,1,1,91.71
+General Medicine,16,6,17,0,3,105.76
+Pediatrics,10,4,12,1,2,159.31
+Pediatrics,20,1,14,0,4,68.64
+Cardiology,15,4,9,3,2,180.34
+Orthopedic,20,6,15,1,3,135.12
+Pediatrics,15,3,9,3,4,64.66
+Cardiology,20,4,4,2,1,181.41
+Orthopedic,16,0,16,0,3,149.17
+Cardiology,12,3,16,1,4,123.42
+Cardiology,15,2,0,3,1,88.96
+Orthopedic,11,3,2,2,2,57.78
+General Medicine,19,5,10,1,2,94.38
+Dermatology,19,6,4,3,4,27.4
+General Medicine,8,2,6,1,4,27.61
+Orthopedic,11,2,3,0,2,46.07
+Pediatrics,15,0,3,3,1,139.32
+Pediatrics,11,5,4,2,4,32.52
+Orthopedic,11,4,13,1,1,437.73
+Orthopedic,9,4,17,0,4,136.55
+General Medicine,18,3,11,2,1,291.07
+General Medicine,13,1,20,0,3,116.33
+Orthopedic,16,2,20,1,4,136.06
+Dermatology,18,1,4,0,4,14.12
+Cardiology,8,6,6,0,3,64.33
+Pediatrics,14,6,17,3,3,128.7
+Cardiology,12,2,1,2,3,26.24
+Orthopedic,14,3,14,3,3,146.4
+Dermatology,19,3,11,2,1,197.27
+General Medicine,14,4,5,2,3,38.03
+Orthopedic,18,2,9,3,4,90.42
+Dermatology,13,3,1,2,4,9.0
+General Medicine,9,5,20,3,3,172.63
+Cardiology,8,1,19,3,1,656.26
+Cardiology,20,5,11,2,4,101.99
+General Medicine,17,1,14,2,3,119.44
+General Medicine,17,1,16,2,4,99.39
+Orthopedic,11,0,0,1,4,9.16
+Pediatrics,9,2,8,3,2,142.46
+Orthopedic,19,3,6,0,2,78.53
+Dermatology,10,5,14,0,3,89.18
+General Medicine,16,4,9,2,2,101.12
+Cardiology,20,2,16,1,1,514.85
+Cardiology,11,6,15,0,3,188.04
+Orthopedic,15,6,17,1,1,445.66
+Dermatology,19,5,15,3,4,70.73
+General Medicine,10,2,20,0,4,112.16
+Pediatrics,13,1,17,1,2,179.33
+General Medicine,9,4,4,2,2,64.12
+Cardiology,13,4,9,0,3,86.96
+Pediatrics,12,1,20,2,1,440.03
+Cardiology,17,4,4,1,3,65.93
+Pediatrics,8,6,0,0,1,4.49
+Pediatrics,12,5,6,3,1,179.98
+Pediatrics,12,5,9,3,2,123.05
+Dermatology,12,3,2,0,2,14.4
+Dermatology,15,1,10,1,3,58.61
+Orthopedic,19,6,11,3,2,177.61
+Pediatrics,16,0,10,1,4,59.48
+Dermatology,11,1,3,0,3,23.2
+Pediatrics,14,1,5,2,3,43.57
+Cardiology,15,4,14,3,3,169.97
+General Medicine,14,4,14,1,2,135.83
+General Medicine,8,2,15,3,3,108.37
+General Medicine,14,1,8,2,4,43.66
+Dermatology,8,4,17,1,3,90.53
+General Medicine,14,4,14,2,1,284.29
+General Medicine,14,2,10,2,2,104.99
+Pediatrics,14,4,1,0,1,16.37
+Orthopedic,20,3,16,3,2,238.56
+Pediatrics,10,2,19,2,2,261.43
+Pediatrics,19,6,9,2,4,57.09
+Orthopedic,15,6,0,2,3,18.4
+Dermatology,17,2,20,0,4,91.41
+Pediatrics,17,1,1,3,2,50.24
+Pediatrics,20,6,12,1,2,125.32
+General Medicine,11,0,14,2,4,100.01
+Cardiology,14,4,19,3,1,662.06
+Pediatrics,11,4,10,3,4,79.39
+Cardiology,15,4,10,2,3,121.1
+Cardiology,11,2,17,2,2,360.66
+Orthopedic,20,2,6,3,3,74.8
+Pediatrics,20,5,8,2,1,200.73
+Pediatrics,14,3,11,1,3,75.42
+General Medicine,13,3,20,2,4,96.14
+Pediatrics,12,4,8,1,1,181.16
+Pediatrics,11,1,1,1,2,20.52
+Dermatology,13,5,15,0,2,107.55
+Pediatrics,10,3,20,3,4,145.26
+Orthopedic,13,2,20,0,1,501.52
+Cardiology,16,5,1,1,4,18.82
+Cardiology,8,6,12,3,2,229.37
+Orthopedic,8,0,9,0,3,84.1
+Pediatrics,16,3,4,3,3,43.59
+General Medicine,13,1,14,2,2,139.14
+Orthopedic,20,2,18,1,2,238.61
+Dermatology,14,4,10,0,4,39.19
+Cardiology,10,3,10,1,1,410.11
+Cardiology,15,6,8,2,3,100.82
+Pediatrics,8,2,20,2,2,215.62
+General Medicine,15,2,5,3,3,49.9
+Orthopedic,13,4,7,1,2,99.78
+Dermatology,19,4,11,3,4,55.07
+Cardiology,20,1,19,0,4,142.78
+Orthopedic,9,4,3,0,2,47.6
+Cardiology,10,2,16,3,1,714.3
+Pediatrics,15,0,16,3,1,436.53
+Pediatrics,14,3,18,0,4,91.73
+Orthopedic,19,0,12,2,1,404.96
+Pediatrics,9,0,13,2,1,431.66
+General Medicine,9,3,1,2,4,13.67
+Cardiology,20,5,20,3,3,234.93
+Dermatology,15,6,12,3,1,226.83
+Pediatrics,10,5,11,0,2,142.43
+Dermatology,16,1,7,0,1,109.78
+Dermatology,18,5,17,3,4,96.98
+Cardiology,15,2,4,2,2,94.37
+General Medicine,8,6,13,0,2,114.06
+General Medicine,17,0,14,0,2,183.53
+Dermatology,15,1,17,1,1,266.4
+Orthopedic,11,6,18,2,3,205.7
+Cardiology,18,4,7,3,3,122.75
+Pediatrics,17,5,5,3,4,45.47
+Orthopedic,18,5,12,2,4,108.46
+Orthopedic,14,1,17,3,2,253.49
+Orthopedic,19,1,14,0,4,92.18
+Pediatrics,16,1,12,1,3,83.7
+General Medicine,15,6,11,0,2,94.52
+Dermatology,18,4,19,0,1,353.13
+Pediatrics,19,5,17,1,4,87.09
+Orthopedic,12,0,6,1,1,203.72
+Dermatology,11,5,19,1,4,97.9
+Pediatrics,13,6,9,3,4,60.34
+Orthopedic,12,2,11,3,4,83.49
+Dermatology,20,6,10,1,3,53.13
+General Medicine,17,6,7,1,1,177.61
+Pediatrics,17,5,13,2,2,184.46
+Cardiology,14,4,7,3,3,97.57
+Dermatology,19,5,15,3,2,137.33
+Orthopedic,10,1,17,3,2,316.67
+Pediatrics,18,0,16,0,1,464.45
+General Medicine,20,0,13,1,2,140.58
+Cardiology,8,1,16,3,3,185.6
+Pediatrics,15,5,15,0,1,300.32
+Dermatology,8,0,16,2,3,98.67
+Dermatology,20,1,3,0,2,19.91
+Pediatrics,16,2,11,2,4,60.79
+Dermatology,15,4,7,1,3,41.84
+General Medicine,18,6,20,0,1,449.05
+Dermatology,16,3,1,0,2,3.33
+Dermatology,18,6,10,0,1,184.8
+Pediatrics,15,2,1,0,3,10.66
+Pediatrics,18,0,5,2,1,205.86
+Pediatrics,10,6,12,0,3,96.62
+Cardiology,17,6,12,2,4,133.81
+Cardiology,20,5,2,2,1,115.98
+Cardiology,9,2,19,3,3,270.3
+Orthopedic,20,3,15,1,3,133.86
+Dermatology,14,1,18,3,1,317.72
+Orthopedic,20,1,2,0,3,13.21
+Cardiology,19,3,10,2,1,355.92
+Orthopedic,15,2,8,0,2,95.87
+Dermatology,15,4,17,3,1,295.26
+Orthopedic,16,0,19,2,4,146.06
+Dermatology,14,6,2,1,2,24.35
+Cardiology,10,2,9,2,4,99.58
+Cardiology,14,2,13,2,4,115.33
+Orthopedic,12,1,20,3,2,287.08
+Cardiology,12,0,12,2,4,123.79
+Orthopedic,15,2,13,1,3,114.87
+Cardiology,15,2,5,3,3,77.91
+Dermatology,17,6,7,2,4,39.99
+Dermatology,13,0,18,1,2,165.69
+Pediatrics,8,5,14,1,4,77.98
+General Medicine,20,6,13,3,2,145.33
+Cardiology,12,5,4,3,4,48.24
+Pediatrics,15,4,12,3,1,302.91
+Orthopedic,19,6,17,0,1,427.69
+Orthopedic,10,5,19,0,4,153.11
+Orthopedic,20,3,3,0,1,72.59
+Pediatrics,19,4,17,1,4,88.74
+Dermatology,20,5,18,1,3,99.98
+Dermatology,9,2,13,0,1,247.06
+Cardiology,13,2,10,3,2,195.21
+Orthopedic,15,0,14,3,3,158.59
+General Medicine,20,5,3,0,3,19.48
+Cardiology,19,1,16,1,2,253.31
+Dermatology,15,1,12,1,2,98.9
+Dermatology,14,0,19,1,4,87.17
+Dermatology,8,5,6,1,3,37.52
+General Medicine,17,0,17,1,3,153.51
+Dermatology,9,2,15,2,4,80.8
+Pediatrics,9,2,11,3,2,178.14
+Orthopedic,17,4,2,1,3,27.43
+Orthopedic,9,1,11,1,4,92.93
+Cardiology,17,3,13,1,4,132.61
+Cardiology,16,1,15,2,2,251.87
+Dermatology,17,0,11,0,4,55.66
+Dermatology,16,4,20,3,4,88.1
+Dermatology,19,6,14,3,2,123.33
+General Medicine,20,6,7,2,1,159.75
+Pediatrics,12,1,14,3,1,340.73
+Orthopedic,20,4,11,0,4,69.21
+Dermatology,9,5,20,1,3,135.0
+General Medicine,15,2,11,0,4,53.15
+General Medicine,20,6,7,1,3,51.61
+Pediatrics,18,3,5,1,2,78.14
+General Medicine,17,2,17,2,2,211.99
+Orthopedic,12,4,8,0,2,104.63
+Dermatology,8,2,20,1,2,155.0
+Orthopedic,11,6,12,3,2,235.15
+Orthopedic,18,3,12,3,1,470.09
+General Medicine,14,4,8,2,4,49.5
+Orthopedic,17,0,2,3,3,63.4
+Pediatrics,14,1,13,1,4,67.69
+Orthopedic,13,4,18,1,4,121.63
+General Medicine,8,0,20,3,1,472.34
+Cardiology,15,3,0,3,2,49.96
+Cardiology,18,2,5,2,1,264.05
+Orthopedic,9,2,20,1,1,655.21
+Orthopedic,19,5,7,3,1,252.04
+General Medicine,11,3,2,1,2,33.94
+Dermatology,8,0,10,0,4,45.07
+Dermatology,9,1,12,0,1,221.03
+Orthopedic,12,1,12,1,2,158.18
+Pediatrics,8,4,20,1,4,103.51
+Cardiology,18,5,4,3,4,69.22
+General Medicine,9,1,3,3,3,49.63
+Orthopedic,20,1,7,2,1,222.48
+Pediatrics,17,5,19,2,1,528.48
+Orthopedic,11,4,19,1,4,154.21
+General Medicine,20,6,7,3,4,41.13
+Dermatology,18,4,2,0,3,16.84
+Cardiology,14,6,18,3,3,210.46
+Cardiology,20,3,2,0,1,55.14
+Cardiology,8,0,12,2,4,119.99
+Dermatology,9,5,17,1,3,108.34
+General Medicine,16,1,4,2,4,27.86
+General Medicine,12,5,13,1,1,249.44
+Dermatology,9,3,19,0,3,120.41
+Cardiology,9,0,4,0,2,86.21
+Orthopedic,16,4,8,1,3,71.27
+Orthopedic,19,0,0,2,4,12.09
+General Medicine,12,5,18,0,4,80.55
+Orthopedic,8,3,18,1,3,154.91
+General Medicine,17,5,3,1,1,85.44
+General Medicine,11,0,15,2,4,114.17
+Cardiology,8,4,20,3,2,343.22
+Dermatology,19,2,8,0,3,36.19
+General Medicine,10,1,16,0,4,85.69
+Dermatology,12,6,9,2,1,165.53
+General Medicine,13,1,9,2,2,98.64
+Pediatrics,15,6,6,1,2,65.06
+Dermatology,8,1,17,2,1,289.51
+General Medicine,20,5,12,2,1,249.05
+Cardiology,14,3,1,1,3,15.93
+Cardiology,16,3,11,3,1,420.81
+Pediatrics,10,5,12,0,1,299.35
+Cardiology,11,2,8,2,4,95.76
+Orthopedic,13,3,8,1,1,229.44
+Cardiology,20,6,18,0,2,266.06
+Dermatology,15,2,13,0,3,69.65
+Cardiology,15,2,14,2,1,475.9
+Orthopedic,19,5,19,0,2,240.86
+Orthopedic,10,0,7,2,4,80.99
+Orthopedic,12,6,5,0,4,34.8
+Pediatrics,19,4,7,0,4,31.02
+Cardiology,9,0,1,1,2,40.11
+Dermatology,13,5,20,0,3,104.17
+General Medicine,8,0,6,3,2,89.07
+Orthopedic,9,0,14,0,2,255.8
+Dermatology,19,3,15,0,4,58.08
+Cardiology,13,1,5,2,3,69.46
+Cardiology,8,4,19,1,3,199.99
+Pediatrics,15,0,2,2,4,19.37
+Cardiology,18,6,16,1,1,642.39
+Orthopedic,15,4,15,2,3,140.55
+Cardiology,8,2,19,1,1,603.96
+Orthopedic,8,6,15,2,2,217.24
+General Medicine,11,5,7,2,1,205.14
+Cardiology,17,6,12,2,2,259.26
+Pediatrics,13,6,11,0,3,77.81
+Pediatrics,10,4,6,3,3,71.76
+General Medicine,9,0,7,1,1,207.26
+General Medicine,13,4,6,1,3,44.17
+Orthopedic,8,0,4,1,1,147.21
+Orthopedic,9,2,12,0,3,123.02
+Cardiology,10,5,13,3,3,196.74
+Pediatrics,19,4,11,1,2,118.78
+Orthopedic,10,1,0,3,1,90.57
+Orthopedic,20,4,7,0,4,40.16
+General Medicine,11,2,10,1,1,250.72
+Orthopedic,15,0,8,1,2,131.31
+Orthopedic,12,6,3,0,1,73.86
+Dermatology,10,3,15,3,3,112.96
+General Medicine,15,6,18,1,2,170.51
+General Medicine,12,0,10,2,1,244.14
+Cardiology,14,1,2,0,3,20.94
+Pediatrics,15,5,0,3,2,31.07
+Dermatology,10,0,3,2,2,58.65
+Dermatology,19,4,17,2,3,92.97
+General Medicine,8,3,18,3,2,184.55
+General Medicine,14,0,9,3,2,120.17
+Cardiology,10,5,9,0,4,87.81
+Orthopedic,20,3,15,3,3,145.91
+Pediatrics,14,1,11,3,3,90.2
+General Medicine,12,3,14,2,2,147.37
+Pediatrics,8,1,3,0,3,23.08
+Dermatology,20,4,7,0,4,29.43
+Dermatology,16,5,15,1,4,57.99
+Dermatology,19,0,16,1,1,297.74
+Dermatology,10,1,6,1,2,61.05
+General Medicine,18,3,6,1,3,50.7
+General Medicine,9,3,17,3,3,153.57
+Pediatrics,15,6,0,3,1,59.14
+Cardiology,17,4,18,0,1,675.63
+General Medicine,20,2,17,2,4,83.14
+Dermatology,17,4,15,0,2,138.38
+Cardiology,17,4,12,0,4,116.4
+Orthopedic,19,1,1,3,3,37.3
+General Medicine,13,6,9,2,3,69.43
+General Medicine,11,1,9,3,3,87.69
+Dermatology,17,5,2,1,4,11.18
+Dermatology,19,3,16,2,1,270.15
+Cardiology,9,2,16,3,2,359.06
+Pediatrics,17,0,5,1,2,89.62
+Cardiology,8,3,1,2,2,42.74
+Dermatology,16,3,20,0,1,297.42
+Dermatology,17,3,5,3,3,48.44
+Orthopedic,19,6,2,2,1,98.87
+Cardiology,17,6,6,1,2,133.03
+Orthopedic,18,3,16,0,1,499.74
+Cardiology,18,1,19,0,2,353.77
+Orthopedic,19,5,20,2,4,141.45
+Orthopedic,15,2,6,3,3,76.77
+Pediatrics,14,4,3,0,3,20.61
+Pediatrics,17,2,9,0,4,51.89
+Orthopedic,18,2,8,2,3,101.05
+Pediatrics,20,1,1,3,3,28.47
+General Medicine,18,3,9,2,4,60.92
+General Medicine,17,5,18,1,3,144.77
+Cardiology,18,4,20,3,3,287.57
+Cardiology,18,4,5,2,1,262.21
+Orthopedic,19,6,17,1,3,151.54
+Cardiology,13,1,9,3,3,118.72
+Pediatrics,12,3,3,3,1,123.66
+Pediatrics,17,4,2,3,2,62.5
+Dermatology,16,2,13,0,2,93.87
+Cardiology,13,3,18,3,2,313.16
+Cardiology,20,0,15,2,2,291.38
+General Medicine,8,3,8,1,2,81.76
+Cardiology,15,6,2,1,4,23.83
+Dermatology,14,3,12,0,1,180.34
+Orthopedic,8,2,16,1,1,426.77
+Cardiology,11,5,11,2,2,239.78
+Pediatrics,17,2,5,0,1,122.98
+Orthopedic,15,5,16,2,4,116.38
+Cardiology,13,3,11,1,2,184.48
+Dermatology,8,1,7,1,2,62.34
+Pediatrics,16,1,3,2,1,98.75
+Orthopedic,20,4,19,0,1,476.62
+General Medicine,8,5,3,3,4,25.8
+Pediatrics,12,3,4,1,1,98.01
+General Medicine,18,4,8,1,4,53.93
+General Medicine,16,5,19,0,3,110.14
+General Medicine,15,1,19,1,3,123.31
+Cardiology,13,5,13,2,2,220.39
+Dermatology,11,5,15,2,2,154.4
+General Medicine,9,6,18,3,2,240.74
+Pediatrics,9,5,3,2,2,62.07
+Orthopedic,12,3,1,0,2,16.24
+Orthopedic,13,6,10,3,1,320.95
+General Medicine,8,6,4,1,3,28.58
+Dermatology,17,2,2,2,3,21.83
+Dermatology,14,3,8,3,4,44.25
+Cardiology,9,1,1,1,1,74.16
+Pediatrics,15,6,18,3,2,211.11
+Orthopedic,17,0,4,3,4,59.02
+Dermatology,15,0,2,2,3,18.12
+Pediatrics,20,5,18,1,3,126.86
+Pediatrics,9,3,7,3,3,84.97
+Dermatology,10,6,17,0,1,320.18
+Cardiology,16,6,15,3,2,265.75
+Dermatology,13,1,10,2,1,180.07
+Pediatrics,18,3,12,1,1,324.59
+Pediatrics,15,0,15,3,3,134.19
+Dermatology,19,5,0,0,4,0
+Pediatrics,16,0,2,2,2,47.55
+Dermatology,13,2,1,1,4,5.82
+Pediatrics,17,3,11,3,1,345.97
+Cardiology,8,2,11,2,3,132.02
+General Medicine,10,3,4,3,1,155.04
+Cardiology,11,0,12,1,4,143.4
+Cardiology,19,2,3,3,1,184.27
+Pediatrics,9,6,14,3,2,217.14
+General Medicine,16,5,1,3,4,22.24
+Cardiology,19,4,5,1,1,178.87
+Pediatrics,17,2,16,3,4,123.55
+Cardiology,12,3,10,2,4,93.05
+Cardiology,14,4,16,2,3,182.12
+Pediatrics,18,1,6,1,3,60.2
+Cardiology,19,5,5,2,1,212.61
+Pediatrics,15,4,18,3,3,143.77
+Dermatology,20,0,16,0,1,274.81
+General Medicine,18,0,6,2,2,108.34
+Orthopedic,10,6,1,2,2,49.41
+General Medicine,13,6,14,0,2,128.42
+Pediatrics,14,1,16,2,1,364.26
+Dermatology,14,6,10,0,1,152.44
+Cardiology,17,6,14,1,3,190.05
+Pediatrics,19,4,6,1,3,46.15
+General Medicine,10,1,16,0,4,85.41
+Orthopedic,16,2,4,1,3,36.72
+Dermatology,19,1,1,1,3,10.97
+Pediatrics,18,2,15,2,1,427.84
+Orthopedic,16,1,5,0,2,61.66
+Pediatrics,14,0,11,1,2,139.63
+Orthopedic,13,2,6,3,1,221.15
+Orthopedic,15,1,20,1,1,526.83
+Orthopedic,14,6,3,3,3,50.4
+Orthopedic,8,4,11,3,4,82.94
+Cardiology,13,4,2,0,2,34.72
+Pediatrics,16,0,20,0,2,231.7
+Cardiology,18,3,3,1,4,38.97
+General Medicine,19,5,4,0,4,20.17
+General Medicine,9,0,1,1,3,17.83
+Pediatrics,11,2,13,3,4,101.3
+Dermatology,13,0,12,0,1,208.41
+Pediatrics,9,6,18,0,1,448.58
+Pediatrics,9,2,9,0,3,77.65
+Dermatology,14,3,0,3,2,22.83
+Cardiology,19,3,17,2,2,282.98
+Orthopedic,8,4,17,1,1,445.42
+Pediatrics,17,3,17,0,3,138.77
+Orthopedic,11,3,20,1,2,324.96
+Pediatrics,12,1,3,1,1,83.51
+Pediatrics,15,5,17,0,3,115.05
+Orthopedic,9,1,18,3,3,217.32
+Cardiology,9,2,19,0,2,354.43
+Dermatology,13,4,9,1,3,53.08
+Dermatology,10,0,10,1,2,120.72
+Dermatology,12,6,11,1,3,63.78
+Dermatology,15,2,9,3,1,176.76
+Pediatrics,9,6,8,1,2,110.13
+General Medicine,19,0,0,0,4,2.69
+Cardiology,8,4,8,3,2,163.66
+Cardiology,20,4,9,1,4,75.01
+General Medicine,14,2,16,0,2,147.48
+Pediatrics,18,1,16,1,4,102.84
+Pediatrics,17,5,4,3,3,53.74
+Dermatology,11,0,8,2,2,103.24
+Cardiology,16,6,11,3,4,109.18
+General Medicine,8,5,10,0,3,63.35
+Orthopedic,17,4,18,1,4,149.97
+Orthopedic,17,5,2,2,4,35.98
+Cardiology,16,3,11,2,4,100.43
+Pediatrics,8,4,4,3,2,67.3
+Pediatrics,18,2,6,1,2,84.07
+Pediatrics,19,6,3,1,4,23.11
+General Medicine,15,5,15,3,2,162.91
+Dermatology,8,1,1,1,2,11.35
+Pediatrics,8,4,4,0,2,37.58
+Cardiology,16,3,19,0,3,194.47
+Cardiology,15,4,15,3,2,267.19
+Dermatology,17,1,18,1,3,115.43
+Orthopedic,15,4,18,0,2,223.78
+Cardiology,9,0,6,3,2,195.12
+Cardiology,15,4,19,0,1,565.93
+Cardiology,17,4,0,3,4,26.83
+General Medicine,19,4,13,1,4,65.9
+Dermatology,13,4,18,0,4,63.84
+Dermatology,20,1,2,2,4,12.58
+General Medicine,19,5,0,0,1,0
+Cardiology,19,6,10,3,3,126.07
+Dermatology,18,4,8,2,4,47.52
+Pediatrics,12,5,12,1,4,65.52
+Pediatrics,15,1,11,3,3,98.22
+Pediatrics,13,6,12,1,1,262.48
+Dermatology,20,5,5,0,2,37.58
+Orthopedic,20,4,19,0,2,236.39
+General Medicine,20,0,4,3,4,32.11
+Orthopedic,11,2,2,0,4,19.93
+Dermatology,17,5,16,2,1,341.96
+Cardiology,18,3,14,0,2,266.01
+Pediatrics,12,1,1,1,2,21.74
+Orthopedic,11,5,0,1,1,36.22
+Dermatology,13,5,12,3,2,112.68
+General Medicine,9,4,9,2,3,87.13
+Orthopedic,11,4,6,3,4,71.06
+Orthopedic,10,3,16,0,1,500.03
+Orthopedic,9,6,16,2,3,189.44
+Dermatology,17,3,7,2,4,44.0
+Pediatrics,8,3,3,2,1,98.83
+Cardiology,18,5,7,2,4,88.93
+Pediatrics,16,0,8,1,3,64.93
+Orthopedic,9,4,5,3,3,81.87
+Pediatrics,12,1,6,3,2,87.35
+Cardiology,12,1,7,1,2,123.36
+Orthopedic,10,6,3,0,1,95.51
+Dermatology,17,0,17,0,4,90.35
+Orthopedic,15,4,8,3,2,142.34
+Pediatrics,12,3,7,1,1,160.26
+Dermatology,15,4,1,2,4,14.85
+Cardiology,15,0,16,3,3,220.39
+General Medicine,18,1,12,0,3,88.62
+Orthopedic,10,4,8,1,3,93.46
+Pediatrics,13,2,5,3,4,37.11
+Orthopedic,13,6,12,2,4,84.3
+Cardiology,17,5,7,0,3,90.54
+Pediatrics,14,6,12,1,2,133.0
+Cardiology,15,6,0,1,4,7.5
+Pediatrics,16,5,10,3,3,84.18
+Pediatrics,8,3,3,1,1,77.15
+Orthopedic,15,6,20,0,4,127.45
+Orthopedic,13,2,17,2,3,153.53
+General Medicine,13,6,19,1,2,184.79
+Orthopedic,13,2,16,3,4,122.65
+Dermatology,17,2,14,1,2,142.03
+Orthopedic,14,5,19,3,1,545.79
+Orthopedic,11,2,10,2,3,126.05
+Dermatology,12,3,11,3,4,49.17
+General Medicine,10,5,7,2,1,199.61
+Dermatology,9,0,2,3,1,103.08
+Dermatology,16,6,2,0,3,11.18
+General Medicine,18,3,9,1,2,114.88
+Dermatology,18,1,4,1,1,89.1
+Orthopedic,13,6,15,3,3,150.49
+Cardiology,19,4,5,3,4,60.23
+Pediatrics,12,2,15,1,1,319.42
+Orthopedic,14,2,4,2,1,145.0
+Cardiology,13,2,15,0,4,116.97
+Dermatology,12,0,13,2,2,132.34
+Pediatrics,13,1,13,3,4,77.5
+Dermatology,14,1,8,0,4,31.25
+Pediatrics,20,6,19,2,3,141.48
+Pediatrics,20,2,13,1,1,276.82
+Orthopedic,9,5,14,3,3,179.09
+Dermatology,11,2,0,1,1,23.45
+General Medicine,10,0,9,2,2,144.46
+General Medicine,11,0,4,0,4,23.05
+Dermatology,12,6,15,2,4,65.72
+General Medicine,13,0,4,0,3,30.36
+General Medicine,16,3,5,1,3,39.17
+General Medicine,9,6,7,3,4,53.72
+General Medicine,11,3,3,1,4,21.39
+Orthopedic,13,1,20,0,1,497.53
+Orthopedic,11,2,1,1,1,59.86
+Dermatology,13,0,5,2,1,119.71
+Cardiology,8,0,18,3,2,360.96
+General Medicine,11,1,15,0,3,116.81
+General Medicine,8,2,20,1,1,374.26
+Cardiology,13,4,20,2,4,167.33
+General Medicine,19,3,11,1,3,75.99
+Dermatology,19,3,17,2,4,68.15
+Cardiology,16,2,10,3,3,133.68
+Pediatrics,16,1,2,1,4,12.96
+Orthopedic,16,2,14,0,4,89.84
+General Medicine,17,6,11,1,3,92.21
+Pediatrics,14,1,16,3,2,191.13
+Orthopedic,14,5,10,0,1,250.23
+General Medicine,8,6,4,1,1,87.02
+Dermatology,11,0,1,3,4,21.82
+Pediatrics,12,0,11,1,1,271.13
+Cardiology,18,3,2,3,1,186.11
+Dermatology,13,6,1,2,1,47.34
+Orthopedic,9,1,16,0,1,502.25
+Pediatrics,14,1,6,1,2,70.58
+Pediatrics,14,5,3,2,4,27.03
+Dermatology,9,1,5,3,3,51.58
+Pediatrics,17,3,11,2,3,111.78
+Dermatology,20,5,13,2,2,113.13
+Cardiology,14,6,17,2,3,194.62
+Dermatology,14,0,1,2,1,51.93
+Orthopedic,8,2,7,1,3,61.88
+Orthopedic,16,4,17,1,1,445.38
+Orthopedic,10,1,8,2,2,153.58
+Orthopedic,9,4,12,1,1,408.49
+Dermatology,10,3,18,0,3,107.87
+Pediatrics,14,0,1,2,3,26.8
+Dermatology,14,6,3,1,1,61.34
+Dermatology,8,2,16,0,3,80.4
+Cardiology,13,4,7,1,1,241.74
+Dermatology,15,6,19,0,2,141.82
+Dermatology,10,1,10,0,4,47.59
+General Medicine,16,3,8,0,4,36.02
+Cardiology,20,1,15,1,4,118.95
+Pediatrics,11,4,19,1,2,245.72
+Dermatology,13,5,18,0,1,271.72
+Dermatology,13,2,6,2,3,40.94
+General Medicine,20,2,5,2,4,32.73
+Dermatology,8,6,7,1,3,36.56
+General Medicine,9,5,1,1,2,26.19
+Orthopedic,8,2,3,2,4,30.96
+Orthopedic,11,5,17,1,2,281.71
+Orthopedic,16,3,19,1,1,498.77
+Pediatrics,8,2,5,0,3,30.34
+Pediatrics,12,0,14,0,1,320.89
+Orthopedic,18,6,11,0,1,341.67
+Dermatology,11,3,16,0,3,99.85
+Pediatrics,16,0,5,1,4,35.11
+General Medicine,8,1,16,2,3,107.9
+Cardiology,8,2,11,2,3,127.36
+Pediatrics,12,6,1,2,4,18.9
+General Medicine,16,2,7,1,3,51.97
+Cardiology,9,5,12,1,4,119.28
+Cardiology,14,2,19,2,4,157.92
+Cardiology,18,1,18,1,2,354.34
+Pediatrics,10,3,4,1,3,37.34
+Pediatrics,19,0,5,2,2,82.77
+Orthopedic,14,3,9,3,3,96.52
+Cardiology,9,1,5,0,3,63.56
+Pediatrics,11,4,7,1,1,198.59
+Dermatology,10,4,19,3,3,134.34
+Dermatology,15,3,4,1,2,34.76
+Dermatology,20,0,8,3,2,97.3
+Cardiology,20,1,2,1,4,26.17
+Dermatology,19,2,14,1,4,55.3
+General Medicine,17,5,12,2,4,79.87
+Pediatrics,17,4,16,0,1,399.52
+General Medicine,11,4,17,3,1,450.58
+Pediatrics,20,5,1,1,3,12.73
+Orthopedic,20,6,9,3,2,149.22
+Pediatrics,8,5,16,1,4,88.3
+Dermatology,9,5,16,0,2,152.79
+Pediatrics,10,3,13,2,4,89.0
+Dermatology,17,5,6,3,1,166.25
+Cardiology,19,5,3,0,1,92.06
+Orthopedic,9,4,12,1,4,102.07
+General Medicine,20,1,10,1,2,102.69
+Cardiology,20,5,1,3,3,38.1
+Dermatology,12,5,5,0,2,42.1
+General Medicine,17,6,8,0,4,44.98
+Dermatology,16,6,0,3,2,19.67
+Dermatology,15,3,14,0,1,207.45
+Pediatrics,12,4,20,1,1,416.85
+General Medicine,18,2,1,1,1,46.67
+Pediatrics,12,2,2,0,1,39.17
+Cardiology,10,5,9,1,4,96.24
+Orthopedic,8,0,9,2,3,109.39
+General Medicine,20,3,17,0,3,101.71
+General Medicine,19,6,8,2,4,45.25
+Cardiology,17,0,3,0,4,34.58
+Pediatrics,20,5,9,3,3,77.6
+Pediatrics,17,2,4,3,4,43.68
+Cardiology,17,1,9,1,1,371.18
+Dermatology,18,6,3,1,4,17.89
+Orthopedic,13,4,20,1,1,526.41
+Orthopedic,12,6,2,2,3,33.4
+Orthopedic,20,0,3,2,3,46.88
+Pediatrics,17,0,5,1,3,60.84
+Dermatology,15,6,1,1,4,4.05
+Dermatology,16,2,14,3,1,258.35
+Orthopedic,17,5,10,0,2,157.02
+Orthopedic,20,6,11,0,2,135.3
+General Medicine,13,3,20,1,4,91.37
+General Medicine,20,6,9,2,1,195.71
+General Medicine,15,1,11,3,3,81.16
+Orthopedic,10,0,11,0,2,201.79
+Dermatology,16,0,15,1,2,136.4
+Dermatology,19,6,16,2,3,86.43
+General Medicine,16,5,4,1,1,89.59
+Pediatrics,9,0,9,0,1,257.08
+General Medicine,9,4,9,0,3,68.89
+Cardiology,13,1,6,2,3,80.32
+Dermatology,18,0,8,1,2,94.77
+General Medicine,17,4,16,0,2,180.43
+Pediatrics,13,2,4,2,2,56.71
+Orthopedic,17,2,17,3,1,621.3
+Dermatology,18,0,3,3,1,125.24
+Dermatology,10,5,19,3,3,135.62
+Cardiology,19,6,17,0,4,128.18
+General Medicine,20,5,14,0,4,61.1
+Dermatology,15,1,7,1,3,44.13
+Dermatology,10,5,10,2,4,56.13
+General Medicine,15,0,11,3,4,75.91
+Orthopedic,20,2,19,1,1,499.06
+General Medicine,13,4,20,0,3,120.33
+Dermatology,17,3,7,1,2,79.74
+Dermatology,9,2,6,3,4,42.86
+Orthopedic,16,5,7,1,1,202.39
+Pediatrics,15,0,18,3,3,161.55
+Dermatology,10,2,12,0,1,226.86
+Pediatrics,20,6,12,2,4,71.45
+General Medicine,9,1,4,0,2,46.61
+Dermatology,16,2,12,3,2,109.56
+Orthopedic,12,4,9,3,3,104.9
+Pediatrics,8,4,16,3,2,193.53
+General Medicine,13,4,1,0,3,2.1
+Orthopedic,8,1,13,3,3,135.45
+Dermatology,14,3,17,1,2,134.75
+Cardiology,16,3,11,3,2,207.88
+Cardiology,10,0,2,0,2,45.34
+Dermatology,18,3,4,0,2,38.92
+Dermatology,15,6,19,3,2,164.54
+Dermatology,16,6,14,3,3,82.26
+Dermatology,17,0,18,3,2,228.53
+Orthopedic,14,4,18,2,1,504.78
+Pediatrics,15,5,11,0,4,59.62
+General Medicine,10,5,16,2,4,101.42
+Pediatrics,17,0,7,3,1,289.34
+Pediatrics,20,4,9,0,3,60.35
+General Medicine,15,3,16,3,3,113.21
+Orthopedic,12,1,1,2,3,20.61
+Dermatology,17,1,18,0,3,115.59
+Pediatrics,8,2,15,0,2,150.06
+Orthopedic,12,1,19,2,3,178.58
+General Medicine,19,0,19,1,2,208.59
+Orthopedic,20,1,8,1,4,53.06
+Pediatrics,8,2,2,1,2,33.38
+Dermatology,20,3,7,3,2,72.11
+Orthopedic,8,5,8,0,1,196.68
+Dermatology,15,2,15,1,4,61.84
+Dermatology,15,2,4,3,1,102.89
+Dermatology,14,5,10,0,1,154.18
+Orthopedic,14,4,20,2,3,181.04
+General Medicine,12,5,18,3,4,97.23
+Cardiology,19,5,18,1,3,191.78
+Cardiology,13,4,0,0,1,0
+General Medicine,16,0,14,2,2,167.85
+Orthopedic,11,0,0,0,1,4.39
+Cardiology,17,5,3,0,1,116.06
+Cardiology,14,5,20,1,1,631.96
+Orthopedic,12,3,2,3,3,44.36
+Orthopedic,12,1,2,2,1,98.83
+Orthopedic,8,2,8,1,4,51.94
+Cardiology,17,3,5,3,1,296.44
+Dermatology,11,4,20,0,4,95.9
+General Medicine,8,0,2,2,4,15.89
+Dermatology,10,5,20,0,1,376.65
+Orthopedic,10,5,10,3,1,406.4
+Dermatology,15,3,12,0,2,85.03
+Dermatology,9,4,17,2,3,120.57
+Dermatology,8,5,20,0,3,100.35
+Orthopedic,9,6,14,2,2,246.77
+General Medicine,14,5,6,2,4,39.96
+Orthopedic,15,0,20,3,2,327.02
+Cardiology,8,5,18,1,4,141.39
+Pediatrics,18,2,15,3,1,445.37
+General Medicine,13,6,1,3,1,69.12
+Pediatrics,15,5,17,1,2,184.25
+General Medicine,19,1,15,0,4,71.57
+Pediatrics,8,1,20,1,1,416.72
+General Medicine,12,6,3,3,2,57.35
+General Medicine,9,0,15,1,1,417.04
+Dermatology,13,6,12,2,1,214.76
+Pediatrics,16,1,10,1,1,220.93
+Orthopedic,9,0,8,1,4,77.54
+Orthopedic,16,1,14,1,1,371.33
+Pediatrics,14,6,5,0,4,20.81
+General Medicine,10,0,20,2,4,144.25
+Dermatology,19,1,6,1,3,35.23
+Dermatology,11,1,19,0,2,180.3
+Pediatrics,9,5,9,2,4,63.8
+Cardiology,11,0,16,0,3,233.63
+Pediatrics,16,1,14,1,3,95.53
+General Medicine,20,1,15,3,2,158.6
+General Medicine,8,5,11,2,2,116.35
+Orthopedic,17,6,14,0,1,439.9
+Pediatrics,10,1,0,3,1,70.71
+Cardiology,19,3,18,2,4,146.99
+Orthopedic,11,6,3,2,2,74.11
+Dermatology,11,3,7,0,4,33.66
+General Medicine,14,1,6,3,2,79.87
+Cardiology,15,5,6,2,3,77.02
+Cardiology,8,5,18,0,3,176.37
+Dermatology,15,3,5,2,2,56.36
+Pediatrics,10,6,20,1,2,258.36
+Pediatrics,15,6,6,3,4,42.79
+Dermatology,19,6,7,1,3,39.34
+Cardiology,17,1,18,0,4,173.55
+General Medicine,15,5,16,0,4,72.31
+Dermatology,20,6,3,3,4,19.91
+Pediatrics,20,0,13,1,2,159.58
+Cardiology,18,0,0,3,3,39.74
+Dermatology,17,5,18,0,4,84.01
+Cardiology,19,3,5,2,4,54.54
+General Medicine,18,0,12,2,1,360.22
+Orthopedic,19,4,17,1,1,451.2
+Orthopedic,19,0,16,2,1,513.61
+Orthopedic,15,4,1,2,3,21.75
+Pediatrics,19,0,17,1,2,211.81
+Cardiology,16,0,20,3,2,399.28
+Cardiology,13,2,8,3,3,105.54
+Orthopedic,13,3,15,0,4,95.85
+Pediatrics,12,3,19,2,1,416.88
+Dermatology,9,0,12,1,3,98.02
+General Medicine,9,1,8,0,2,89.96
+Cardiology,16,5,0,2,4,19.7
+Pediatrics,10,3,11,3,4,89.88
+General Medicine,12,1,2,0,2,21.35
+Pediatrics,18,2,13,2,3,124.86
+Pediatrics,16,3,14,2,2,163.98
+Orthopedic,10,6,8,1,4,69.03
+Orthopedic,20,6,1,1,3,14.51
+Cardiology,17,1,17,2,2,360.98
+Cardiology,10,1,3,0,3,38.25
+Dermatology,12,2,5,1,1,91.66
+Orthopedic,10,2,14,1,3,152.46
+General Medicine,14,3,4,3,3,38.56
+Pediatrics,16,2,20,2,4,113.96
+Pediatrics,18,1,18,3,3,176.89
+Dermatology,8,1,17,0,3,80.25
+Pediatrics,11,3,11,0,3,87.22
+Cardiology,17,4,7,2,2,163.98
+Pediatrics,15,5,2,3,2,49.9
+Pediatrics,17,4,1,2,4,15.23
+Dermatology,13,3,11,0,3,53.45
+Orthopedic,15,6,17,0,2,214.78
+Dermatology,19,3,14,2,2,123.06
+Dermatology,19,3,4,0,2,27.08
+Dermatology,16,2,2,3,1,70.07
+Orthopedic,14,1,17,3,2,246.99
+Dermatology,12,4,15,0,3,78.35
+Orthopedic,15,4,14,1,1,377.91
+Cardiology,12,2,20,3,1,691.54
+Orthopedic,14,1,15,1,1,396.19
+Orthopedic,15,0,19,2,4,151.59
+Orthopedic,18,5,15,0,3,156.38
+Pediatrics,8,6,8,1,1,176.46
+Dermatology,19,1,11,1,1,177.73
+Dermatology,18,2,1,2,3,19.05
+General Medicine,16,1,20,1,1,378.99
+Cardiology,16,2,10,2,3,121.85
+Orthopedic,9,4,18,2,2,307.63
+Pediatrics,12,2,15,3,3,124.21
+Cardiology,9,1,4,1,2,96.7
+Pediatrics,17,5,16,0,4,99.6
+General Medicine,9,6,4,0,4,20.98
+Orthopedic,10,6,14,2,2,252.1
+General Medicine,19,6,3,1,2,39.57
+Cardiology,19,1,9,1,2,146.3
+General Medicine,14,5,3,0,1,56.75
+Dermatology,8,1,3,0,1,44.69
+Orthopedic,8,0,9,0,1,261.57
+Pediatrics,11,4,6,1,3,53.63
+Cardiology,19,2,18,2,3,196.61
+Pediatrics,20,5,19,1,1,395.99
+Pediatrics,20,0,16,1,2,200.14
+Cardiology,20,4,0,0,2,4.2
+Dermatology,13,5,18,1,4,72.99
+General Medicine,10,6,11,3,4,75.89
+Cardiology,14,0,10,0,4,82.35
+Cardiology,15,6,11,2,1,385.82
+Dermatology,9,3,9,3,3,76.87
+Dermatology,11,4,13,2,4,67.2
+General Medicine,20,3,11,1,1,220.99
+Dermatology,18,0,12,3,1,319.63
+Dermatology,14,5,18,0,2,130.65
+Cardiology,13,1,19,3,1,657.33
+Dermatology,19,3,8,2,4,36.06
+Pediatrics,14,3,16,2,2,182.68
+General Medicine,9,2,15,3,2,203.78
+Cardiology,8,0,1,0,4,10.41
+Cardiology,14,4,10,1,3,111.22
+General Medicine,20,0,16,3,4,95.34
+Dermatology,15,4,8,2,1,154.53
+General Medicine,14,0,12,3,3,107.03
+Dermatology,15,0,1,1,3,15.35
+Cardiology,15,3,4,2,4,44.87
+General Medicine,17,5,15,3,4,101.87
+Cardiology,16,0,12,2,4,121.66
+Dermatology,17,5,11,2,3,76.86
+Pediatrics,8,1,11,2,1,262.65
+Orthopedic,14,0,13,2,3,142.87
+General Medicine,18,1,7,1,3,60.93
+General Medicine,12,0,10,1,1,228.08
+General Medicine,15,5,13,3,3,91.2
+Dermatology,17,0,10,3,4,68.3
+General Medicine,20,3,3,1,3,23.97
+Orthopedic,10,4,9,2,4,82.96
+General Medicine,16,1,9,2,1,195.97
+Pediatrics,14,6,7,0,1,140.92
+Orthopedic,9,4,16,3,4,145.53
+General Medicine,18,6,9,2,4,63.51
+Orthopedic,11,3,12,2,4,111.09
+Pediatrics,10,0,20,1,4,148.07
+Dermatology,12,5,17,3,1,300.22
+Orthopedic,15,1,7,1,3,70.11
+Dermatology,13,6,2,1,4,8.92
+Orthopedic,18,1,8,1,4,67.7
+Cardiology,11,0,7,2,4,96.89
+Dermatology,14,5,1,1,2,12.73
+General Medicine,12,6,8,1,1,166.64
+Dermatology,20,0,1,0,3,6.77
+General Medicine,14,2,2,3,2,42.36
+Pediatrics,19,4,3,2,4,28.85
+Cardiology,17,0,10,2,4,132.43
+Cardiology,14,1,4,0,2,57.14
+Orthopedic,15,3,8,0,4,50.33
+General Medicine,13,4,13,3,2,148.63
+Cardiology,13,3,11,2,1,391.45
+Pediatrics,8,6,1,1,3,13.86
+Orthopedic,18,5,11,0,2,175.45
+Dermatology,8,3,8,2,1,154.36
+Cardiology,12,1,5,3,3,83.79
+Dermatology,20,0,8,0,4,34.21
+Dermatology,13,5,13,0,2,99.48
+Pediatrics,9,2,13,2,4,95.7
+General Medicine,18,5,5,3,2,85.03
+Cardiology,18,2,10,0,1,371.58
+Pediatrics,19,6,20,1,4,107.93
+Orthopedic,15,3,4,2,2,76.87
+Orthopedic,20,2,6,0,4,36.18
+Dermatology,14,6,18,1,1,289.48
+Pediatrics,18,4,20,1,1,529.74
+Cardiology,12,5,5,0,4,38.68
+Pediatrics,12,1,2,2,2,44.47
+General Medicine,8,5,16,3,4,88.77
+Dermatology,9,1,6,1,3,41.63
+Dermatology,14,1,13,1,2,109.95
+Orthopedic,19,5,6,3,2,111.59
+Cardiology,8,2,8,1,4,71.57
+Orthopedic,17,5,20,3,1,713.85
+Cardiology,13,5,12,1,4,99.58
+Pediatrics,12,0,3,0,1,67.33
+Cardiology,15,2,19,0,1,567.54
+Pediatrics,14,2,12,2,2,144.68
+Pediatrics,8,4,5,2,2,70.04
+Orthopedic,15,1,2,2,4,21.42
+General Medicine,13,0,4,3,3,50.78
+Dermatology,12,2,19,2,3,104.36
+Cardiology,13,5,15,1,4,115.53
+Cardiology,8,1,5,0,4,35.1
+Dermatology,14,0,15,0,4,63.25
+Pediatrics,15,3,15,0,2,146.24
+General Medicine,11,6,9,1,2,115.0
+Orthopedic,17,5,18,1,1,594.01
+Pediatrics,10,3,2,1,4,20.52
+Orthopedic,8,2,3,3,3,50.9
+General Medicine,13,1,0,0,4,3.31
+Dermatology,15,5,8,0,3,44.7
+Pediatrics,15,2,18,1,2,193.63
+Orthopedic,13,6,1,0,4,2.18
+Orthopedic,10,1,12,0,1,378.52
+Cardiology,14,6,12,2,2,206.21
+Dermatology,20,3,9,1,3,51.66
+Orthopedic,16,1,15,3,4,112.26
+Pediatrics,17,3,2,3,3,42.81
+Dermatology,18,3,2,0,3,17.23
+Cardiology,18,5,4,3,1,260.41
+Dermatology,9,6,15,2,2,164.22
+Orthopedic,11,4,13,2,1,469.26
+General Medicine,16,0,16,3,4,94.27
+Pediatrics,12,2,8,0,1,156.14
+Dermatology,10,6,5,3,1,145.83
+Orthopedic,13,4,14,3,3,140.08
+Cardiology,11,1,2,2,1,149.34
+General Medicine,8,3,3,0,2,28.56
+Dermatology,19,3,19,3,3,111.18
+Pediatrics,13,5,12,2,1,276.25
+General Medicine,11,0,0,1,1,22.97
+Cardiology,18,1,13,1,1,523.01
+Dermatology,10,3,13,0,1,240.41
+Cardiology,19,5,14,3,4,122.7
+Dermatology,17,1,6,2,4,33.01
+General Medicine,9,5,13,3,4,92.37
+Pediatrics,19,4,9,0,4,44.0
+Pediatrics,17,5,19,3,2,277.14
+Pediatrics,8,3,18,2,1,397.68
+Dermatology,15,0,15,2,4,75.29
+General Medicine,10,2,6,3,3,66.88
+Pediatrics,11,4,10,3,2,166.33
+Dermatology,14,6,20,2,4,85.5
+Cardiology,17,1,9,0,4,80.67
+Cardiology,10,4,15,0,4,145.06
+Dermatology,12,1,6,0,1,88.59
+Orthopedic,13,5,5,1,1,153.07
+Orthopedic,14,0,19,1,1,575.62
+Dermatology,12,2,11,0,3,58.96
+Pediatrics,17,5,3,0,4,21.74
+General Medicine,9,6,19,0,1,427.57
+Cardiology,18,0,6,2,2,174.78
+Dermatology,20,4,15,0,2,113.97
+Orthopedic,10,0,6,3,4,83.55
+General Medicine,11,6,15,2,3,127.55
+General Medicine,12,2,13,2,2,131.52
+Pediatrics,14,6,7,1,4,39.13
+Dermatology,15,6,16,2,1,269.43
+General Medicine,19,6,16,0,1,286.38
+Dermatology,20,1,13,0,4,51.34
+Cardiology,17,0,20,2,4,236.21
+Pediatrics,12,5,10,2,1,243.27
+Pediatrics,17,1,12,3,2,191.38
+Pediatrics,20,4,20,3,3,157.21
+Dermatology,20,1,9,0,1,135.37
+Dermatology,19,5,4,2,2,40.93
+Pediatrics,12,4,10,1,1,215.28
+Pediatrics,17,2,7,2,4,61.12
+General Medicine,19,0,11,2,3,85.94
+General Medicine,15,2,18,0,4,79.39
+Cardiology,20,5,18,1,3,187.99
+Pediatrics,18,1,12,1,1,323.28
+Pediatrics,11,6,11,3,1,346.47
+Dermatology,14,0,2,0,4,12.51
+Dermatology,11,3,2,2,4,19.63
+Pediatrics,20,3,8,3,4,59.97
+Dermatology,19,3,5,1,2,44.85
+Dermatology,10,5,16,0,2,149.55
+General Medicine,19,1,17,2,1,343.02
+Dermatology,9,0,11,2,1,280.54
+General Medicine,13,2,11,2,3,77.86
+Cardiology,10,6,18,3,1,791.87
+Orthopedic,12,1,5,3,1,196.22
+Orthopedic,9,6,1,3,4,31.98
+Pediatrics,15,2,12,3,2,152.62
+Pediatrics,18,3,14,3,2,216.16
+Orthopedic,9,6,19,3,4,169.2
+Dermatology,13,4,1,3,3,21.46
+Cardiology,19,0,18,2,1,691.44
+General Medicine,11,4,17,0,2,193.76
+Pediatrics,8,0,17,1,1,411.75
+Cardiology,11,6,18,3,1,790.57
+Pediatrics,13,3,18,0,4,93.62
+General Medicine,13,3,5,3,1,147.6
+Orthopedic,14,2,2,0,1,50.42
+Orthopedic,10,1,8,0,2,123.07
+Dermatology,18,1,1,2,2,23.4
+General Medicine,12,3,3,2,2,44.13
+Orthopedic,12,3,3,0,2,34.9
+Pediatrics,17,1,15,3,1,447.69
+Orthopedic,15,4,13,0,4,76.54
+Cardiology,8,2,17,0,2,257.63
+Cardiology,12,4,13,3,1,483.46
+Pediatrics,11,6,4,2,2,77.82
+Pediatrics,14,4,14,0,1,283.13
+Pediatrics,12,5,5,0,1,104.34
+Dermatology,12,4,8,3,3,58.42
+Cardiology,17,6,16,2,1,671.61
+Pediatrics,17,0,9,0,4,66.67
+Cardiology,19,4,8,3,2,166.1
+Orthopedic,18,2,20,2,4,169.61
+Orthopedic,13,1,14,2,1,404.14
+Cardiology,18,0,19,3,1,952.76
+Cardiology,14,4,15,3,1,542.87
+General Medicine,16,0,14,0,3,101.32
+Dermatology,17,2,12,1,1,240.0
+Orthopedic,11,3,0,1,1,33.83
+Orthopedic,11,0,19,2,2,374.69
+Dermatology,13,0,8,3,2,89.95
+Dermatology,9,6,8,3,2,103.64
+Pediatrics,18,5,19,1,1,500.88
+General Medicine,10,2,18,1,3,139.42
+General Medicine,19,5,17,2,4,80.52
+Dermatology,18,5,20,0,3,124.33
+Dermatology,12,0,16,3,4,80.55
+General Medicine,19,1,1,2,4,13.82
+Orthopedic,8,3,6,2,1,203.8
+General Medicine,19,1,13,0,2,113.97
+Orthopedic,12,0,20,0,1,574.8
+General Medicine,17,6,20,2,3,162.47
+Dermatology,11,2,1,2,2,32.56
+Pediatrics,17,3,3,3,1,145.86
+General Medicine,8,3,10,0,2,85.62
+Dermatology,8,2,19,3,1,326.02
+General Medicine,16,0,9,3,4,58.06
+Dermatology,11,6,19,0,4,87.9
+Dermatology,17,4,3,2,1,93.29
+Orthopedic,17,1,3,0,1,94.7
+General Medicine,17,6,6,1,3,51.05
+Dermatology,19,4,14,1,2,108.88
+General Medicine,8,1,9,3,3,70.11
+Pediatrics,20,1,4,3,3,47.7
+Orthopedic,13,0,16,1,1,486.12
+Pediatrics,8,3,11,1,2,121.41
+Cardiology,20,0,10,1,4,96.82
+Dermatology,17,5,10,2,3,74.19
+Cardiology,9,3,1,3,2,79.2
+Cardiology,19,1,14,1,2,224.81
+Orthopedic,20,5,12,1,4,78.09
+General Medicine,13,0,2,2,1,83.35
+Cardiology,12,3,6,2,1,244.75
+Cardiology,11,2,5,1,3,77.19
+Orthopedic,16,1,5,1,1,146.76
+Orthopedic,9,0,4,3,1,249.95
+Cardiology,12,3,7,2,3,91.61
+Pediatrics,20,4,13,0,1,256.44
+Cardiology,20,1,6,3,3,88.18
+Dermatology,18,1,1,1,3,15.4
+Orthopedic,11,0,20,2,2,398.83
+Pediatrics,15,1,2,3,1,96.67
+Dermatology,20,5,16,2,4,67.69
+Cardiology,13,5,11,3,4,104.74
+Pediatrics,14,5,18,0,2,177.2
+Cardiology,15,6,7,3,2,148.06
+Dermatology,17,1,11,2,1,240.09
+General Medicine,12,3,16,2,2,162.84
+Dermatology,16,4,10,3,4,48.43
+Dermatology,13,6,15,2,3,83.82
+Cardiology,15,1,8,0,3,84.01
+Orthopedic,16,4,17,0,3,145.93
+General Medicine,9,0,11,0,2,140.65
+Orthopedic,12,2,8,1,2,117.48
+Pediatrics,12,0,9,2,3,87.16
+Dermatology,14,6,18,0,4,69.04
+Cardiology,14,1,7,1,4,57.34
+Pediatrics,20,4,14,3,3,116.25
+Orthopedic,11,3,13,1,4,108.87
+Pediatrics,8,2,4,1,3,37.77
+General Medicine,15,6,11,2,2,116.19
+Dermatology,20,6,17,2,3,95.87
+Pediatrics,20,0,4,1,3,39.02
+Pediatrics,17,4,12,3,2,191.99
+General Medicine,16,3,6,3,1,160.29
+Dermatology,18,2,2,1,1,58.0
+Cardiology,8,6,19,3,1,656.87
+General Medicine,14,2,6,1,3,43.6
+General Medicine,15,0,11,0,2,112.12
+Dermatology,14,1,3,1,4,14.78
+General Medicine,14,6,6,1,2,61.1
+Dermatology,10,4,18,2,2,187.52
+Dermatology,12,1,0,1,4,0
+Dermatology,17,6,7,2,4,41.79
+Pediatrics,8,5,2,2,4,18.47
+Orthopedic,14,4,5,3,2,96.8
+Pediatrics,19,3,14,3,2,171.99
+General Medicine,14,5,1,1,2,15.74
+Pediatrics,12,5,2,1,4,14.11
+Pediatrics,9,2,2,0,3,15.77
+Cardiology,12,1,16,0,4,115.27
+Dermatology,14,2,12,1,4,44.13
+Orthopedic,9,5,4,2,4,46.72
+General Medicine,9,4,7,3,2,112.21
+Orthopedic,10,1,0,0,2,0
+Pediatrics,19,3,5,0,1,101.77
+Cardiology,15,2,5,1,1,183.93
+Pediatrics,11,3,1,0,4,8.15
+Dermatology,8,4,0,0,4,2.67
+Cardiology,13,1,6,0,1,179.22
+General Medicine,13,6,6,0,2,58.59
+General Medicine,20,6,5,1,1,107.16
+General Medicine,13,2,17,1,2,166.34
+Dermatology,14,0,7,1,1,136.57
+Cardiology,8,3,20,2,1,658.89
+Dermatology,11,0,8,2,1,211.3
+Cardiology,14,2,19,3,1,662.13
+Pediatrics,10,2,3,2,4,33.03
+Cardiology,13,1,20,2,4,160.68
+General Medicine,17,4,14,3,2,191.28
+General Medicine,11,0,19,0,3,161.24
+Dermatology,20,1,19,0,1,281.38
+Dermatology,12,1,4,3,2,53.92
+Cardiology,19,4,14,2,2,237.78
+General Medicine,16,6,13,2,1,267.29
+Orthopedic,13,1,6,0,2,78.01
+Cardiology,17,6,12,2,2,261.92
+General Medicine,9,6,15,0,2,164.27
+Cardiology,11,1,2,1,2,53.61
+General Medicine,14,5,14,2,2,146.22
+Cardiology,14,1,19,1,3,197.85
+Dermatology,18,1,8,3,1,210.76
+Orthopedic,14,3,5,3,4,49.23
+Pediatrics,19,3,4,3,1,142.62
+Dermatology,9,6,9,1,2,91.32
+Dermatology,12,3,9,3,4,40.72
+Cardiology,19,3,6,1,2,100.04
+Pediatrics,19,5,11,3,4,74.26
+Dermatology,19,2,12,3,3,76.41
+Pediatrics,9,3,1,0,4,10.57
+Cardiology,11,6,13,2,3,187.6
+Dermatology,18,5,11,0,4,55.83
+Cardiology,11,3,1,2,1,114.47
+Cardiology,12,4,14,1,3,147.47
+Pediatrics,18,6,5,0,1,127.71
+Dermatology,14,5,18,0,2,138.76
+Cardiology,14,2,9,3,3,122.34
+General Medicine,9,5,18,2,2,222.69
+Cardiology,19,3,9,0,2,138.16
+General Medicine,9,0,13,3,3,140.33
+Cardiology,10,2,5,1,2,112.36
+Pediatrics,9,3,18,1,2,234.51
+Cardiology,20,6,6,2,4,59.41
+Pediatrics,9,6,20,1,1,522.93
+Dermatology,9,2,2,2,1,75.86
+Dermatology,15,5,3,0,1,42.66
+General Medicine,18,4,1,0,2,11.47
+General Medicine,14,4,16,2,4,80.73
+Orthopedic,17,3,10,2,3,129.99
+Cardiology,13,5,12,3,1,454.75
+Orthopedic,20,0,0,3,4,23.81
+Cardiology,8,4,3,2,2,73.68
+Pediatrics,18,5,15,3,2,220.03
+Orthopedic,8,5,11,0,3,93.45
+Cardiology,17,3,12,0,3,149.28
+Dermatology,18,6,3,3,3,38.57
+Cardiology,16,4,16,0,2,239.98
+General Medicine,12,6,17,3,2,183.96
+General Medicine,15,5,17,1,2,159.12
+General Medicine,9,3,0,1,3,11.53
+Orthopedic,11,5,8,3,1,345.4
+Pediatrics,18,5,15,0,3,128.72
+Pediatrics,20,4,2,2,4,24.1
+Dermatology,18,5,17,3,2,184.74
+General Medicine,12,0,3,0,3,23.11
+Cardiology,19,0,18,2,2,348.53
+Dermatology,17,5,0,2,1,38.4
+Cardiology,14,3,10,2,2,180.2
+Pediatrics,17,1,3,3,1,150.38
+Dermatology,13,1,9,1,4,39.3
+Cardiology,17,2,4,0,3,48.09
+General Medicine,12,6,18,3,2,188.95
+Dermatology,8,6,10,1,2,85.98
+Cardiology,19,5,1,1,4,17.27
+Orthopedic,18,6,5,0,4,37.44
+Dermatology,13,6,12,3,1,225.28
+Orthopedic,12,5,6,3,1,221.31
+Pediatrics,20,0,9,3,2,138.77
+Dermatology,19,3,9,1,2,72.18
+Cardiology,19,5,0,2,1,61.78
+Cardiology,14,3,5,0,1,148.56
+Dermatology,10,0,3,2,4,31.65
+Dermatology,11,0,3,1,4,21.45
+Pediatrics,10,5,12,0,4,78.65
+Dermatology,12,5,20,3,3,110.12
+General Medicine,9,0,15,1,1,414.87
+Pediatrics,15,2,3,1,4,19.84
+Dermatology,12,4,4,0,3,15.63
+Pediatrics,10,3,0,3,4,14.39
+Pediatrics,16,5,20,0,2,204.66
+General Medicine,10,6,19,1,1,450.55
+Orthopedic,9,0,4,1,2,85.72
+Orthopedic,20,0,2,0,3,17.8
+Pediatrics,10,3,0,1,3,3.79
+Pediatrics,20,2,17,3,2,200.77
+Orthopedic,16,2,19,1,1,501.63
+General Medicine,11,0,6,1,3,63.94
+Cardiology,10,4,17,1,3,222.77
+Pediatrics,14,0,17,2,3,144.48
+Cardiology,14,3,2,2,4,34.4
+Cardiology,16,1,2,2,2,62.14
+Pediatrics,18,5,16,1,4,109.47
+Orthopedic,20,3,12,0,2,145.78
+General Medicine,16,0,17,3,1,412.29
+General Medicine,13,2,8,1,2,78.74
+General Medicine,14,1,12,0,1,212.76
+Orthopedic,17,6,15,0,3,158.25
+Orthopedic,16,2,19,0,1,471.71
+Dermatology,10,2,17,3,4,94.67
+Orthopedic,8,5,16,1,2,208.93
+Pediatrics,19,2,1,2,2,31.78
+Dermatology,19,3,5,3,3,42.98
+Pediatrics,12,2,13,1,3,94.69
+General Medicine,12,3,10,0,1,175.77
+Cardiology,9,1,18,0,1,677.43
+Pediatrics,15,6,0,3,2,29.8
+Pediatrics,18,5,17,0,4,101.39
+Cardiology,19,0,13,2,2,263.69
+Pediatrics,18,4,1,3,2,51.75
+Pediatrics,11,1,2,2,2,50.14
+General Medicine,14,3,12,1,3,82.7
+Orthopedic,18,1,17,0,3,175.08
+Orthopedic,12,1,0,3,2,41.73
+Pediatrics,8,3,19,3,1,438.56
+Pediatrics,15,2,9,2,1,215.05
+Cardiology,14,2,0,0,4,0
+General Medicine,16,4,4,3,1,130.13
+General Medicine,10,6,8,1,4,49.58
+Orthopedic,13,3,5,2,1,179.89
+Dermatology,10,1,11,3,1,261.09
+Cardiology,9,1,9,0,2,167.7
+Orthopedic,8,1,6,3,3,71.19
+Dermatology,16,3,4,2,4,22.52
+Dermatology,10,0,3,0,2,28.9
+Pediatrics,8,6,7,0,3,45.96
+Pediatrics,19,0,13,3,3,120.49
+General Medicine,20,3,7,1,2,69.49
+General Medicine,12,5,7,3,2,89.74
+General Medicine,19,5,16,1,2,157.93
+Pediatrics,18,5,4,1,1,121.32
+General Medicine,12,1,4,3,1,127.16
+General Medicine,8,3,13,2,2,132.22
+Dermatology,15,0,16,3,1,325.79
+Orthopedic,13,2,11,3,2,173.2
+General Medicine,10,0,0,0,3,0
+Dermatology,12,4,3,3,2,42.52
+Dermatology,13,2,9,0,1,136.69
+Pediatrics,20,6,4,2,3,42.41
+Orthopedic,19,6,18,2,2,251.5
+Cardiology,17,3,2,0,2,38.8
+Pediatrics,9,0,18,1,2,275.17
+General Medicine,9,4,19,2,3,159.75
+Cardiology,16,5,4,0,2,56.92
+Pediatrics,19,2,17,2,3,126.15
+General Medicine,14,0,15,3,1,369.27
+Orthopedic,19,1,9,0,1,227.94
+Cardiology,19,6,12,3,1,446.66
+Pediatrics,14,4,12,3,3,97.07
+General Medicine,10,4,6,0,4,33.79
+Pediatrics,12,2,7,2,3,60.52
+Cardiology,11,0,17,1,3,254.14
+Cardiology,12,1,8,0,2,124.9
+Cardiology,16,0,0,2,3,21.25
+Pediatrics,12,5,4,3,3,44.91
+General Medicine,18,6,0,2,2,24.8
+Orthopedic,10,2,0,0,4,4.46
+Orthopedic,18,5,19,1,4,153.46
+Orthopedic,11,4,20,3,2,358.84
+Dermatology,13,1,15,0,4,53.07
+Cardiology,10,1,18,3,2,395.23
+General Medicine,12,1,5,3,2,67.69
+General Medicine,14,1,14,3,1,308.24
+Cardiology,19,6,0,0,4,0
+General Medicine,8,6,20,0,2,177.48
+General Medicine,12,1,20,0,1,364.58
+General Medicine,16,5,10,0,2,86.39
+Pediatrics,15,6,5,2,3,46.46
+Cardiology,8,4,8,0,1,243.25
+General Medicine,16,2,3,3,2,49.01
+Cardiology,8,1,13,3,2,238.53
+Orthopedic,11,5,12,0,4,90.45
+General Medicine,11,0,9,2,1,285.78
+General Medicine,13,0,1,1,2,19.99
+Orthopedic,17,1,13,1,3,147.08
+Orthopedic,13,0,8,3,3,109.75
+General Medicine,20,0,4,1,3,30.98
+Dermatology,19,6,15,0,1,225.78
+Orthopedic,10,0,10,1,2,200.33
+Orthopedic,13,3,13,3,4,101.02
+Orthopedic,10,6,20,1,4,163.25
+Dermatology,16,4,15,1,4,55.84
+Dermatology,16,4,7,0,2,51.12
+Cardiology,8,2,17,3,2,304.21
+General Medicine,13,2,4,2,4,23.44
+Pediatrics,14,1,6,1,1,142.47
+General Medicine,19,5,4,3,1,127.96
+Dermatology,13,0,3,0,4,16.31
+Cardiology,8,1,11,1,1,357.45
+General Medicine,17,6,13,1,2,157.2
+Cardiology,19,4,9,3,4,92.23
+Dermatology,20,5,0,2,1,26.56
+General Medicine,17,6,5,1,1,133.96
+Dermatology,18,3,17,2,3,120.84
+Dermatology,10,2,2,3,2,49.31
+Dermatology,17,0,7,3,2,111.04
+Pediatrics,17,6,2,3,4,29.38
+Dermatology,14,1,1,2,4,8.2
+General Medicine,9,0,11,2,1,333.77
+Cardiology,16,0,2,1,1,106.07
+Orthopedic,11,4,6,0,2,91.44
+Pediatrics,17,0,18,3,1,599.23
+General Medicine,12,0,11,2,4,67.28
+Orthopedic,20,3,11,1,1,298.31
+Pediatrics,9,4,4,0,4,24.77
+General Medicine,12,1,4,3,1,129.85
+General Medicine,19,1,6,1,2,67.93
+Pediatrics,16,5,19,2,4,107.85
+Orthopedic,12,2,19,3,1,553.91
+Dermatology,11,1,19,0,2,178.79
+Dermatology,9,6,0,1,3,6.72
+General Medicine,15,0,14,2,2,169.94
+Cardiology,9,2,18,2,3,245.89
+Cardiology,19,6,14,2,4,124.78
+Dermatology,18,1,3,3,1,111.13
+Orthopedic,14,3,19,1,4,123.67
+Pediatrics,13,2,2,3,4,22.63
+General Medicine,17,5,1,1,1,41.55
+General Medicine,12,3,5,3,1,141.23
+Dermatology,18,0,11,3,4,76.89
+Dermatology,9,0,5,0,4,29.64
+Cardiology,14,2,2,2,3,44.96
+Dermatology,11,5,15,0,3,93.3
+Pediatrics,10,3,4,1,3,42.35
+Pediatrics,20,3,1,2,4,19.79
+Cardiology,8,1,0,3,3,27.52
+Cardiology,9,1,2,2,4,33.32
+Dermatology,14,4,6,2,2,63.31
+General Medicine,14,2,9,1,2,88.49
+Dermatology,15,3,17,1,4,66.05
+Pediatrics,14,6,0,1,1,22.23
+Pediatrics,17,1,10,2,1,296.51
+Dermatology,10,3,10,0,4,44.5
+General Medicine,15,6,4,3,1,121.36
+Cardiology,14,5,17,1,4,132.16
+Cardiology,11,5,18,0,3,228.14
+General Medicine,12,2,16,0,4,73.49
+Dermatology,14,3,11,2,4,48.98
+Orthopedic,9,1,14,3,3,173.85
+Pediatrics,10,4,13,3,3,136.78
+Dermatology,18,2,19,0,1,359.31
+General Medicine,9,5,0,3,1,67.46
+Pediatrics,16,0,20,3,1,530.68
+Dermatology,11,1,14,3,1,315.71
+Dermatology,9,2,14,3,4,74.76
+Orthopedic,20,1,16,2,3,153.8
+Orthopedic,12,6,13,1,1,354.0
+Dermatology,8,0,0,1,3,9.16
+Pediatrics,19,4,10,2,2,124.59
+Dermatology,11,4,12,1,4,64.22
+Pediatrics,14,1,20,3,2,229.03
+Orthopedic,16,1,13,1,1,352.1
+Cardiology,16,0,20,3,3,267.87
+Cardiology,13,1,2,0,1,59.37
+Pediatrics,10,0,19,0,4,131.82
+Cardiology,15,5,20,2,2,327.4
+Cardiology,12,1,17,1,4,137.7
+General Medicine,12,0,4,0,1,78.91
+Pediatrics,9,0,4,2,3,61.45
+General Medicine,9,3,11,1,4,63.51
+General Medicine,14,0,15,0,2,157.12
+Dermatology,13,5,14,1,2,110.49
+Cardiology,18,4,20,0,1,754.76
+Orthopedic,15,4,19,0,2,237.72
+Orthopedic,9,1,19,0,1,593.93
+Cardiology,11,6,11,0,2,201.54
+Cardiology,11,0,4,2,3,86.07
+General Medicine,13,5,17,2,4,87.95
+Dermatology,14,4,12,1,3,61.73
+Orthopedic,14,0,18,2,2,290.44
+Dermatology,14,3,13,2,3,76.23
+Pediatrics,14,3,6,2,3,57.31
+General Medicine,15,1,1,2,4,11.43
+Pediatrics,13,3,0,0,2,3.09
+Dermatology,20,1,11,1,1,177.15
+Orthopedic,13,1,10,0,1,248.19
+General Medicine,19,2,6,3,3,57.99
+Pediatrics,9,3,9,1,2,121.03
+Orthopedic,19,4,2,3,4,29.43
+Orthopedic,11,1,1,3,4,26.72
+Orthopedic,14,0,3,3,2,87.26
+Pediatrics,14,1,18,0,3,115.18
+Pediatrics,8,3,9,1,4,45.37
+Pediatrics,16,0,10,0,1,229.7
+Dermatology,19,2,8,2,3,49.0
+Pediatrics,20,2,15,0,4,72.98
+Dermatology,15,6,20,0,3,104.38
+General Medicine,8,1,1,0,2,5.05
+Orthopedic,19,5,13,1,2,170.88
+Orthopedic,16,0,1,2,1,82.36
+Orthopedic,9,2,10,3,3,137.4
+Cardiology,17,3,3,1,3,53.62
+Pediatrics,14,5,14,0,2,140.78
+Dermatology,12,2,15,1,1,237.64
+Orthopedic,19,0,11,1,2,174.45
+General Medicine,15,0,6,0,2,61.78
+Dermatology,11,3,3,2,2,50.01
+Pediatrics,16,6,10,2,4,61.55
+Pediatrics,9,1,7,2,4,61.0
+Pediatrics,16,1,12,1,1,257.78
+Cardiology,18,2,18,0,2,337.11
+General Medicine,19,0,7,0,4,33.1
+General Medicine,15,5,16,3,3,111.66
+Pediatrics,9,2,13,1,2,173.97
+Dermatology,16,2,1,3,3,18.7
+General Medicine,18,3,13,1,3,101.89
+Cardiology,17,2,16,3,4,174.22
+General Medicine,18,1,3,1,1,85.53
+General Medicine,17,2,7,0,1,155.25
+Pediatrics,19,5,12,3,4,71.01
+Orthopedic,15,1,5,1,3,51.37
+Pediatrics,12,5,0,0,2,0.03
+Pediatrics,15,5,9,1,2,98.15
+General Medicine,10,1,10,3,2,150.87
+Dermatology,14,2,0,1,3,8.81
+Cardiology,18,6,0,2,4,19.58
+Dermatology,11,3,3,0,1,56.92
+Orthopedic,11,4,16,1,2,268.38
+General Medicine,12,6,10,3,4,60.85
+Pediatrics,12,5,15,2,3,112.92
+Orthopedic,12,5,10,3,1,322.7
+Pediatrics,19,5,0,1,4,8.56
+Cardiology,13,3,0,1,4,6.09
+General Medicine,11,3,20,0,3,153.77
+Pediatrics,15,4,5,2,3,50.55
+Dermatology,17,3,8,2,2,89.16
+Pediatrics,19,2,19,0,4,97.95
+Pediatrics,20,6,11,2,1,264.69
+Dermatology,18,1,14,1,3,94.99
+Cardiology,12,3,9,0,3,85.16
+General Medicine,11,2,18,0,1,404.88
+General Medicine,14,2,0,0,3,0
+Orthopedic,20,6,16,1,1,427.13
+Cardiology,19,1,13,0,3,127.19
+Dermatology,13,1,20,3,4,85.24
+General Medicine,12,2,19,2,2,189.64
+Orthopedic,20,4,4,1,3,38.02
+Pediatrics,11,2,9,0,3,75.67
+Dermatology,16,1,12,3,1,221.39
+Dermatology,19,2,16,2,4,66.04
+Dermatology,14,3,14,0,1,214.57
+Dermatology,9,6,4,2,2,57.05
+Orthopedic,10,4,17,2,1,596.3
+Dermatology,10,3,0,3,4,17.45
+General Medicine,8,2,20,0,3,120.94
+Orthopedic,17,3,10,0,1,314.9
+Pediatrics,19,5,1,1,2,20.62
+Dermatology,10,1,20,1,3,132.53
+General Medicine,20,3,19,1,1,355.67
+Cardiology,17,0,16,0,2,342.04
+Dermatology,8,6,16,3,4,66.81
+General Medicine,12,3,15,1,2,147.42
+Pediatrics,12,6,19,3,1,439.32
+General Medicine,10,1,7,1,2,89.76
+Orthopedic,12,5,3,3,3,51.68
+Dermatology,14,5,3,3,4,25.63
+Cardiology,8,2,14,0,4,100.11
+Orthopedic,8,5,20,3,1,579.08
+Orthopedic,10,3,14,2,1,504.82
+Orthopedic,16,6,16,1,3,145.69
+Pediatrics,14,4,2,1,2,28.52
+Pediatrics,13,3,4,2,3,44.23
+General Medicine,18,3,12,3,2,169.51
+Pediatrics,20,5,16,2,2,181.98
+Pediatrics,17,2,18,3,1,520.45
+Cardiology,11,0,3,3,4,62.92
+Cardiology,20,6,7,0,2,107.28
+Dermatology,20,3,2,0,3,6.14
+General Medicine,15,6,11,0,2,97.21
+Dermatology,14,1,20,1,2,155.02
+Dermatology,18,2,7,1,2,74.34
+Pediatrics,20,6,6,0,1,121.29
+General Medicine,11,0,4,0,3,37.24
+Pediatrics,16,6,2,2,2,41.82
+Pediatrics,15,1,6,3,3,58.56
+Pediatrics,10,6,2,3,4,32.5
+General Medicine,17,0,4,2,1,151.43
+Cardiology,8,4,17,2,1,567.24
+Orthopedic,12,3,11,0,2,142.18
+General Medicine,16,4,7,2,4,41.69
+Pediatrics,19,0,18,3,3,162.53
+General Medicine,13,3,8,1,3,57.88
+General Medicine,10,1,17,2,1,424.86
+General Medicine,20,4,19,0,3,118.81
+Dermatology,17,5,19,0,4,93.53
+Orthopedic,19,0,3,0,4,21.64
+Orthopedic,14,3,9,1,1,254.31
+General Medicine,20,6,6,3,1,162.52
+General Medicine,14,6,12,1,4,60.51
+Pediatrics,10,0,14,0,3,132.68
+Orthopedic,14,0,7,1,1,230.89
+Cardiology,14,5,17,0,1,513.73
+Cardiology,8,0,1,1,4,14.06
+General Medicine,13,2,19,1,3,116.3
+Dermatology,15,5,3,0,1,42.5
+Pediatrics,11,3,11,1,4,77.13
+Orthopedic,20,4,9,1,3,81.52
+Pediatrics,16,0,1,2,4,19.31
+Pediatrics,15,2,2,1,2,33.41
+Pediatrics,11,2,17,1,1,448.72
+Cardiology,8,1,14,3,1,505.21
+General Medicine,12,2,18,3,3,129.27
+General Medicine,8,2,19,3,4,94.19
+Dermatology,14,3,1,1,2,13.79
+Dermatology,16,0,9,0,3,56.12
+Pediatrics,20,2,8,1,1,178.41
+Pediatrics,14,6,13,0,1,260.53
+Orthopedic,16,3,13,2,2,192.1
+Dermatology,19,1,4,0,3,23.0
+Orthopedic,9,1,17,2,3,198.63
+General Medicine,17,2,11,2,3,100.32
+Pediatrics,8,0,9,2,3,87.81
+Dermatology,15,0,14,0,4,55.75
+Orthopedic,15,5,17,1,4,108.09
+General Medicine,12,4,17,2,1,341.4
+Orthopedic,20,6,8,2,4,58.77
+Cardiology,10,6,19,0,2,352.39
+General Medicine,10,5,16,3,3,137.92
+Cardiology,8,5,8,2,1,301.78
+Orthopedic,16,5,1,1,3,12.76
+Pediatrics,15,0,16,0,2,181.04
+Pediatrics,13,6,13,0,4,68.76
+Cardiology,8,2,19,2,3,214.75
+Orthopedic,15,2,19,0,2,236.18
+Orthopedic,10,4,0,0,2,3.08
+Pediatrics,19,6,16,2,2,178.79
+Pediatrics,8,5,4,3,1,144.55
+Cardiology,17,4,18,3,1,790.98
+Pediatrics,20,0,19,3,4,124.67
+Cardiology,17,2,7,2,2,171.74
+Orthopedic,11,3,10,0,2,155.7
+Dermatology,13,0,11,0,3,64.78
+Pediatrics,11,3,13,1,2,179.26
+Cardiology,20,3,18,1,3,192.96
+Orthopedic,13,0,2,3,4,35.99
+Cardiology,17,3,20,1,2,397.51
+General Medicine,10,0,13,2,4,99.46
+Cardiology,8,6,13,0,2,199.9
+Cardiology,16,6,16,3,4,141.04
+Dermatology,19,4,7,2,1,133.37
+Orthopedic,17,4,19,0,1,589.49
+Orthopedic,15,3,20,3,4,141.64
+Dermatology,19,1,5,0,2,41.46
+Pediatrics,17,2,20,3,4,141.95
+Cardiology,16,5,18,2,1,597.32
+Dermatology,13,0,18,3,3,118.98
+Orthopedic,20,1,4,0,2,49.31
+Orthopedic,17,4,10,0,3,102.01
+General Medicine,12,2,15,3,2,165.85
+Orthopedic,12,4,3,1,3,29.74
+Cardiology,16,6,16,1,1,510.98
+General Medicine,16,4,6,0,4,30.33
+General Medicine,13,1,9,3,4,54.21
+Dermatology,12,0,3,3,4,25.81
+General Medicine,10,2,3,2,1,114.94
+Cardiology,19,0,10,1,3,124.26
+Pediatrics,18,6,2,2,1,99.33
+Pediatrics,13,1,17,0,1,337.46
+Pediatrics,14,6,7,1,3,53.03
+Dermatology,10,5,15,2,2,156.36
+General Medicine,16,6,6,0,4,22.67
+Pediatrics,17,1,5,0,4,33.13
+Pediatrics,14,5,18,1,3,126.51
+Cardiology,12,6,7,2,4,67.4
+Dermatology,17,2,17,3,3,120.97
+General Medicine,20,6,9,3,4,52.25
+Dermatology,9,1,14,2,1,298.48
+Dermatology,19,1,15,3,4,69.37
+General Medicine,12,2,16,1,4,72.11
+Orthopedic,12,5,10,3,4,84.34
+Dermatology,14,2,1,2,4,13.53
+Orthopedic,18,6,1,2,4,22.54
+Pediatrics,10,4,6,0,3,46.29
+Pediatrics,8,5,0,3,1,62.8
+Orthopedic,13,6,17,0,1,425.19
+Orthopedic,16,1,5,3,2,97.9
+Cardiology,13,2,13,1,2,214.4
+General Medicine,8,6,16,0,4,74.91
+General Medicine,10,2,9,0,2,102.57
+Cardiology,8,2,3,3,4,41.31
+Orthopedic,9,0,2,3,1,174.83
+Pediatrics,17,1,3,3,2,78.31
+Orthopedic,20,2,13,0,3,106.07
+Cardiology,9,2,20,3,4,213.54
+General Medicine,11,3,17,2,4,104.72
+Pediatrics,16,1,12,0,4,62.28
+Orthopedic,20,4,3,3,2,75.78
+General Medicine,14,6,7,3,3,59.77
+General Medicine,18,2,10,1,1,243.45
+Cardiology,11,6,15,1,1,596.41
+Pediatrics,15,4,18,1,1,382.67
+Orthopedic,14,2,10,1,1,273.21
+Pediatrics,17,3,0,2,2,27.55
+Dermatology,16,3,10,1,3,54.61
+Dermatology,16,4,2,0,4,9.49
+Dermatology,10,6,0,1,1,15.41
+Dermatology,9,0,13,3,2,173.76
+Pediatrics,15,1,17,3,4,95.09
+General Medicine,14,2,8,2,3,60.64
+Cardiology,10,2,16,1,3,212.69
+Orthopedic,15,3,6,2,2,96.64
+Dermatology,8,2,13,1,2,104.7
+General Medicine,12,5,6,1,1,126.38
+Orthopedic,9,0,19,3,2,390.98
+Pediatrics,11,2,20,0,2,247.75
+Dermatology,17,5,9,2,4,55.91
+Pediatrics,16,5,6,0,2,56.03
+Cardiology,12,1,8,0,2,122.97
+Pediatrics,18,6,12,2,3,121.33
+Pediatrics,18,3,6,1,1,177.83
+Cardiology,9,6,19,1,2,371.65
+General Medicine,13,0,1,1,4,9.6
+Dermatology,13,2,16,0,2,120.6
+Dermatology,20,3,15,2,3,88.39
+Orthopedic,16,0,19,1,2,291.95
+Orthopedic,19,1,13,3,4,101.95
+Orthopedic,18,0,17,3,3,236.36
+Orthopedic,15,6,11,3,2,176.17
+Cardiology,14,2,5,0,2,74.42
+Pediatrics,11,0,18,2,3,187.61
+Orthopedic,12,4,0,2,1,51.47
+Dermatology,14,0,8,2,1,177.21
+General Medicine,19,3,19,3,4,95.74
+Pediatrics,20,0,1,2,1,70.13
+Cardiology,19,5,5,1,1,179.2
+General Medicine,8,3,20,0,3,115.97
+Pediatrics,12,6,6,0,3,43.37
+Orthopedic,19,1,18,2,1,504.41
+Dermatology,14,6,1,0,2,10.75
+Pediatrics,10,5,8,0,2,99.43
+Orthopedic,17,1,16,3,2,298.23
+General Medicine,12,2,17,2,1,340.41
+Pediatrics,19,0,18,3,1,479.16
+General Medicine,10,5,2,1,3,23.41
+General Medicine,20,1,0,1,3,5.6
+Cardiology,12,6,20,1,2,313.1
+Dermatology,19,2,5,2,2,53.15
+Dermatology,11,6,6,2,2,71.77
+Orthopedic,12,5,14,2,1,399.9
+Pediatrics,13,2,20,3,2,225.37
+Pediatrics,14,1,17,1,4,88.47
+Orthopedic,11,2,16,2,1,562.63
+Cardiology,12,1,14,2,1,484.22
+Pediatrics,18,5,5,3,2,99.67
+Orthopedic,13,4,12,0,3,102.01
+Orthopedic,8,1,13,3,3,131.7
+General Medicine,10,2,9,1,4,56.72
+General Medicine,15,6,19,3,4,101.31
+Dermatology,11,2,11,2,4,62.72
+Orthopedic,8,1,16,0,4,99.26
+Orthopedic,17,3,18,0,2,281.37
+Orthopedic,17,5,16,1,2,261.92
+Orthopedic,20,0,2,2,2,60.51
+Dermatology,14,1,14,0,2,102.0
+Cardiology,12,2,2,1,2,48.58
+Dermatology,9,5,7,1,3,45.05
+Cardiology,13,0,15,3,2,314.63
+Dermatology,15,5,7,0,4,22.54
+Cardiology,14,6,10,2,4,90.97
+Pediatrics,9,2,15,0,2,191.36
+Cardiology,20,1,11,2,3,130.01
+General Medicine,17,4,12,0,2,131.38
+Cardiology,8,1,9,3,1,358.4
+Cardiology,14,1,9,2,4,84.25
+Dermatology,8,2,13,1,2,103.98
+Pediatrics,9,3,2,2,1,101.56
+Dermatology,20,6,0,1,3,1.29
+Pediatrics,14,5,14,0,4,71.54
+Dermatology,14,6,1,2,4,8.84
+General Medicine,17,6,14,2,4,92.12
+Pediatrics,13,0,5,3,4,49.7
+General Medicine,10,0,10,2,2,155.4
+Pediatrics,19,6,14,3,1,339.65
+General Medicine,9,6,15,3,3,130.5
+Pediatrics,18,2,8,3,3,93.42
+General Medicine,16,2,5,2,3,41.17
+Dermatology,13,2,20,0,1,298.57
+General Medicine,16,5,12,1,2,112.84
+General Medicine,10,5,4,3,4,43.3
+Orthopedic,15,5,19,1,4,120.41
+Orthopedic,13,0,4,0,4,28.88
+General Medicine,13,5,9,3,4,49.22
+Orthopedic,19,5,2,3,1,127.94
+Pediatrics,12,2,19,1,1,398.74
+Dermatology,11,6,13,2,2,138.39
+General Medicine,17,3,5,2,3,47.55
+Cardiology,8,6,13,1,3,137.67
+Pediatrics,20,5,10,0,2,97.25
+Orthopedic,11,0,19,2,4,189.55
+Pediatrics,13,4,12,3,1,298.43
+Orthopedic,13,6,14,1,4,97.29
+Dermatology,11,4,5,3,3,49.03
+Pediatrics,9,5,15,2,1,422.08
+Pediatrics,13,2,9,2,4,56.75
+General Medicine,10,4,18,1,3,143.15
+Dermatology,20,0,9,3,2,102.25
+Pediatrics,10,3,19,0,1,473.96
+Cardiology,9,4,9,1,2,190.17
+Dermatology,16,3,11,1,4,49.0
+Orthopedic,13,6,11,0,3,91.69
+Pediatrics,14,1,12,3,4,72.86
+Dermatology,10,6,5,3,3,45.03
+Orthopedic,20,3,20,1,1,523.83
+Dermatology,14,3,6,0,2,41.39
+Pediatrics,16,0,19,3,1,504.25
+Cardiology,10,4,20,3,1,867.02
+General Medicine,19,4,20,3,2,210.5
+Cardiology,15,2,7,1,4,64.37
+Cardiology,13,1,9,0,1,267.07
+Dermatology,15,1,19,3,2,167.97
+Dermatology,16,5,3,2,2,34.95
+General Medicine,8,5,1,3,4,21.62
+General Medicine,20,3,8,0,1,143.39
+General Medicine,12,6,12,0,3,70.99
+Pediatrics,18,5,14,3,1,421.04
+Orthopedic,20,6,18,0,2,223.66
+Orthopedic,10,1,15,1,3,162.64
+General Medicine,15,5,15,1,3,94.42
+Dermatology,13,6,14,2,3,80.94
+Cardiology,10,4,9,0,2,172.55
+Pediatrics,13,5,9,2,2,110.68
+Orthopedic,15,5,14,2,2,202.44
+Cardiology,10,4,9,3,3,151.37
+General Medicine,11,4,9,1,1,222.59
+Pediatrics,19,6,16,3,4,96.18
+Cardiology,13,5,4,2,3,58.78
+Dermatology,18,1,16,3,2,177.96
+Dermatology,8,5,2,2,2,28.09
+Cardiology,10,2,19,0,2,354.82
+Dermatology,17,5,0,1,2,8.01
+General Medicine,14,5,3,2,1,87.71
+Pediatrics,19,4,2,0,4,10.67
+Cardiology,11,2,5,1,2,114.4
+Dermatology,10,0,19,2,3,146.85
+Cardiology,19,6,2,1,3,25.61
+Cardiology,11,4,18,3,4,192.86
+General Medicine,13,6,20,0,2,179.78
+Dermatology,9,3,6,0,2,57.23
+Orthopedic,17,0,18,3,1,756.89
+Dermatology,20,5,6,3,1,132.52
+Dermatology,17,2,15,1,3,100.07
+Pediatrics,12,5,9,2,2,108.41
+Pediatrics,16,2,20,3,1,464.77
+Cardiology,15,0,10,3,4,108.76
+General Medicine,20,3,9,0,4,38.92
+Pediatrics,10,1,3,1,2,48.07
+Orthopedic,13,6,16,3,1,476.85
+Pediatrics,11,4,4,2,2,71.92
+Dermatology,20,1,5,1,3,34.57
+Dermatology,18,4,13,2,2,144.95
+Dermatology,12,2,4,2,3,32.27
+Orthopedic,15,2,13,3,4,95.06
+Dermatology,8,3,11,1,4,47.67
+General Medicine,19,1,6,2,3,51.33
+General Medicine,13,3,12,2,2,128.97
+Pediatrics,16,3,8,0,1,157.43
+Orthopedic,19,3,18,3,1,527.81
+Dermatology,19,5,15,1,3,84.87
+Pediatrics,14,0,3,0,3,20.76
+Orthopedic,15,2,3,3,2,78.81
+General Medicine,13,6,13,1,2,126.9
+Pediatrics,11,4,2,3,2,60.78
+Pediatrics,20,5,8,2,1,196.4
+General Medicine,20,5,10,2,4,56.47
+Cardiology,10,2,14,1,4,139.25
+Cardiology,18,5,8,2,1,371.4
+Dermatology,14,3,15,0,1,229.13
+Pediatrics,13,0,18,3,1,487.6
+Orthopedic,20,4,15,2,3,143.01
+General Medicine,17,0,17,0,2,222.92
+General Medicine,17,3,19,1,1,452.67
+Dermatology,12,3,14,1,3,70.73
+Pediatrics,13,3,16,3,1,379.01
+Orthopedic,8,4,12,0,1,297.25
+Dermatology,10,2,7,2,4,43.72
+Cardiology,20,6,18,2,2,296.89
+Cardiology,11,2,5,0,1,187.83
+General Medicine,20,1,17,2,1,340.27
+Orthopedic,11,5,6,1,3,69.55
+Orthopedic,11,1,11,0,2,175.65
+Dermatology,9,6,12,0,4,59.93
+Cardiology,14,0,14,3,4,143.61
+Dermatology,17,6,3,0,2,28.19
+Pediatrics,19,4,3,1,2,36.2
+Dermatology,19,4,11,2,4,45.66
+General Medicine,20,4,11,3,3,84.09
+Dermatology,8,0,12,3,4,69.3
+General Medicine,13,2,9,0,4,44.96
+Orthopedic,11,5,2,3,4,34.22
+Orthopedic,19,5,10,0,2,128.47
+Cardiology,17,0,4,1,2,109.76
+General Medicine,8,4,6,2,3,49.18
+Cardiology,14,1,5,1,2,88.65
+General Medicine,20,1,0,3,2,25.06
+Orthopedic,12,4,10,0,1,248.32
+Dermatology,8,5,4,3,1,105.39
+Pediatrics,19,4,5,1,1,115.15
+Cardiology,9,3,2,0,4,18.39
+Dermatology,16,3,4,0,3,19.76
+Orthopedic,10,2,17,2,1,593.53
+Pediatrics,11,1,7,1,2,97.26
+General Medicine,19,0,12,2,1,287.3
+Orthopedic,10,5,9,2,4,87.62
+Pediatrics,16,4,8,1,3,59.22
+Cardiology,17,5,1,3,1,152.94
+Cardiology,8,1,20,0,2,296.62
+Orthopedic,8,4,15,3,3,146.88
+Pediatrics,14,3,6,3,3,60.46
+General Medicine,19,2,20,2,3,136.97
+Cardiology,12,2,15,3,1,541.68
+Orthopedic,20,4,8,0,3,65.93
+General Medicine,16,1,3,1,4,21.3
+General Medicine,16,5,9,1,3,58.07
+Dermatology,16,0,16,1,4,76.51
+Pediatrics,11,1,7,0,2,89.83
+Orthopedic,16,4,4,0,3,33.73
+Pediatrics,10,2,5,0,2,63.85
+Pediatrics,11,6,4,3,2,85.28
+Dermatology,12,3,16,3,4,70.93
+Cardiology,19,2,0,0,3,2.08
+Orthopedic,11,5,19,0,1,596.3
+Cardiology,10,3,5,1,4,59.11
+Dermatology,14,4,6,1,3,30.71
+Orthopedic,10,3,3,1,2,61.93
+Orthopedic,20,2,0,0,3,0.24
+Pediatrics,15,1,14,2,1,320.41
+Pediatrics,15,1,2,2,3,31.16
+General Medicine,14,6,8,0,4,35.26
+Cardiology,19,5,15,2,2,255.23
+General Medicine,19,4,19,2,2,192.69
+Dermatology,19,3,13,0,1,198.65
+Orthopedic,19,5,8,2,3,82.53
+Orthopedic,13,0,0,0,4,0
+Dermatology,11,4,13,2,1,286.22
+Dermatology,16,4,18,3,4,74.17
+General Medicine,17,6,20,0,1,446.17
+Cardiology,13,4,19,3,4,167.18
+General Medicine,13,5,14,3,1,310.4
+Dermatology,18,0,6,1,1,152.24
+Orthopedic,9,2,13,0,4,105.06
+Orthopedic,13,6,11,2,2,160.27
+General Medicine,13,3,20,2,2,195.09
+Pediatrics,18,2,12,2,2,178.45
+General Medicine,13,2,19,1,3,123.29
+General Medicine,19,0,20,3,3,159.92
+Cardiology,20,3,6,2,4,58.51
+Dermatology,13,6,5,1,3,25.16
+Cardiology,17,2,16,2,2,336.48
+General Medicine,11,0,2,3,3,39.58
+Orthopedic,16,2,12,1,4,77.29
+Orthopedic,17,4,2,2,2,61.93
+General Medicine,11,4,4,2,1,134.94
+Cardiology,11,1,14,1,2,276.37
+Cardiology,8,6,19,3,4,164.15
+Pediatrics,17,1,13,1,4,88.77
+Dermatology,19,2,11,2,4,47.45
+Cardiology,13,4,11,0,2,163.22
+Cardiology,20,4,18,1,1,574.81
+Pediatrics,19,3,17,2,1,383.07
+Pediatrics,11,5,11,1,4,72.69
+General Medicine,15,4,14,3,4,72.15
+Cardiology,8,4,14,0,3,139.77
+Cardiology,9,5,11,0,3,138.2
+General Medicine,19,4,15,3,2,166.86
+Cardiology,18,3,9,2,3,134.83
+Pediatrics,14,1,17,2,1,384.71
+General Medicine,19,6,11,0,1,199.14
+Pediatrics,14,5,5,1,2,64.8
+Cardiology,10,0,20,3,1,990.19
+General Medicine,14,4,12,3,4,69.46
+Cardiology,13,1,3,2,3,46.77
+Dermatology,12,3,2,1,3,14.01
+Cardiology,13,5,20,0,3,199.52
+General Medicine,16,2,0,0,1,1.83
+General Medicine,10,0,16,0,1,412.27
+Orthopedic,8,6,18,2,1,504.56
+Cardiology,18,4,15,1,2,304.76
+General Medicine,18,1,19,2,2,240.16
+Cardiology,16,1,14,0,1,424.35
+General Medicine,20,2,9,0,3,55.83
+Pediatrics,16,1,3,3,2,61.04
+Pediatrics,13,3,17,3,4,104.44
+Pediatrics,9,2,7,2,2,109.89
+Dermatology,11,6,12,0,3,70.59
+Dermatology,20,6,18,0,1,271.64
+Orthopedic,16,4,18,3,2,260.33
+Cardiology,15,6,6,2,4,59.04
+Dermatology,9,3,0,3,1,54.47
+Dermatology,17,3,9,3,3,77.71
+General Medicine,16,6,1,1,1,34.07
+Pediatrics,19,4,17,1,3,122.39
+Pediatrics,8,0,9,3,2,136.52
+Pediatrics,8,6,13,1,3,95.14
+General Medicine,11,0,14,1,2,196.19
+General Medicine,19,1,15,1,1,283.45
+Dermatology,11,5,3,2,1,97.79
+Orthopedic,10,3,7,2,4,65.76
+Cardiology,17,1,19,2,4,198.68
+Orthopedic,11,5,8,3,1,342.91
+Dermatology,14,2,6,3,3,46.0
+Dermatology,8,5,14,1,2,108.21
+General Medicine,9,1,15,0,2,169.12
+Cardiology,19,2,12,2,3,137.85
+Pediatrics,12,0,3,3,2,73.5
+Pediatrics,15,1,4,0,4,19.79
+General Medicine,11,0,12,1,1,339.0
+General Medicine,11,3,19,2,4,120.51
+Dermatology,17,6,1,1,2,21.0
+General Medicine,17,0,4,2,3,55.97
+Orthopedic,15,1,20,0,4,123.8
+Orthopedic,16,0,7,1,2,113.36
+Dermatology,8,6,14,0,2,106.02
+Orthopedic,16,1,4,2,1,146.11
+General Medicine,14,4,17,0,2,155.24
+Orthopedic,13,0,4,0,2,52.56
+General Medicine,17,0,12,0,2,157.87
+General Medicine,17,4,2,0,4,15.62
+Dermatology,12,5,19,3,4,86.6
+Cardiology,18,3,19,2,3,267.3
+Dermatology,15,1,14,2,2,116.44
+Cardiology,14,2,5,2,1,209.32
+Orthopedic,10,0,14,3,2,310.34
+Cardiology,18,2,6,3,4,88.21
+Dermatology,19,3,14,3,4,62.39
+Orthopedic,18,3,4,1,2,75.29
+Cardiology,17,1,19,2,4,197.36
+Dermatology,13,5,9,1,4,33.91
+General Medicine,16,5,14,2,4,67.51
+Cardiology,13,4,5,3,4,56.8
+Dermatology,8,5,6,3,2,65.23
+Pediatrics,20,1,20,3,2,226.51
+Orthopedic,15,1,4,3,3,59.44
+Pediatrics,16,5,20,0,1,402.87
+General Medicine,8,0,1,2,1,60.23
+Orthopedic,11,5,4,1,3,55.49
+Orthopedic,17,2,18,3,4,162.45
+Cardiology,12,2,3,1,2,56.63
+General Medicine,16,4,13,1,4,65.0
+Orthopedic,19,6,7,0,2,91.59
+General Medicine,20,0,4,3,4,35.02
+Cardiology,20,0,18,2,4,173.35
+Cardiology,15,0,15,2,3,200.38
+Orthopedic,9,1,4,2,4,51.04
+General Medicine,20,5,6,2,3,50.11
+General Medicine,13,4,15,0,4,72.42
+Orthopedic,12,1,16,2,1,449.9
+Cardiology,8,5,7,2,3,89.49
+Dermatology,13,0,8,3,1,188.08
+General Medicine,10,6,19,0,1,425.53
+Cardiology,15,3,12,0,3,121.97
+Orthopedic,13,6,16,3,4,120.82
+Cardiology,13,5,8,1,4,65.32
+General Medicine,15,5,2,2,1,67.23
+Cardiology,20,6,3,1,1,116.77
+General Medicine,10,4,7,0,1,152.6
+General Medicine,19,6,10,0,2,90.83
+Dermatology,18,6,10,0,1,183.06
+Cardiology,11,5,2,1,1,114.68
+General Medicine,8,3,7,1,1,146.17
+Dermatology,13,5,16,1,4,66.93
+Dermatology,17,5,5,3,3,52.32
+Pediatrics,8,3,5,0,1,96.76
+Cardiology,12,1,17,1,1,542.03
+General Medicine,11,1,10,1,2,122.7
+Pediatrics,12,4,13,2,2,149.27
+Orthopedic,19,1,16,0,3,131.15
+Cardiology,9,0,2,3,3,75.9
+General Medicine,17,6,13,0,4,68.24
+General Medicine,13,4,11,0,3,68.27
+Orthopedic,15,2,15,2,4,104.25
+Dermatology,13,4,6,1,2,47.93
+Orthopedic,14,3,14,2,4,99.64
+Dermatology,15,1,4,3,4,30.75
+Cardiology,20,2,12,1,4,96.16
+Dermatology,20,6,5,1,2,42.17
+General Medicine,14,3,4,2,3,32.98
+Dermatology,14,1,9,2,2,79.4
+Pediatrics,19,3,13,3,2,159.87
+General Medicine,13,0,2,2,4,21.78
+Cardiology,11,4,15,1,4,149.91
+Orthopedic,18,1,10,2,4,94.87
+Pediatrics,10,4,9,2,3,94.74
+Cardiology,13,4,15,0,1,449.47
+Dermatology,11,1,10,1,3,70.09
+Dermatology,20,2,17,2,3,96.98
+Cardiology,13,6,20,1,2,318.13
+Cardiology,15,4,15,0,3,150.11
+General Medicine,14,6,4,2,1,108.29
+Dermatology,17,5,8,0,4,36.4
+Cardiology,20,6,8,1,3,93.48
+General Medicine,15,1,7,0,3,40.56
+Pediatrics,15,4,4,2,3,39.85
+Orthopedic,17,4,6,1,1,216.71
+General Medicine,19,1,16,2,2,164.91
+Dermatology,19,6,0,2,3,7.04
+Orthopedic,8,0,20,3,1,659.94
+Cardiology,15,5,12,1,4,100.08
+General Medicine,12,3,8,1,4,38.35
+Pediatrics,10,2,0,0,1,3.68
+Pediatrics,15,2,4,2,4,30.5
+Dermatology,18,2,12,1,3,82.38
+General Medicine,18,2,10,0,1,227.23
+Cardiology,15,0,2,1,2,47.77
+Cardiology,19,1,2,2,3,38.38
+Dermatology,13,6,2,3,4,19.2
+Pediatrics,14,5,12,1,1,263.14
+Dermatology,10,0,8,1,2,92.6
+Pediatrics,8,0,20,1,4,116.17
+Cardiology,20,1,4,1,3,48.23
+Dermatology,8,4,9,3,1,181.7
+Dermatology,16,0,1,1,1,31.59
+Pediatrics,15,0,11,0,3,84.42
+Cardiology,14,1,4,0,3,37.66
+Orthopedic,16,3,5,1,3,48.34
+Orthopedic,12,3,3,2,4,26.54
+Pediatrics,18,5,16,3,2,234.35
+General Medicine,14,6,3,1,2,38.6
+Orthopedic,19,5,6,2,3,66.3
+Cardiology,17,6,8,1,1,335.6
+Cardiology,10,6,10,1,4,107.59
+Dermatology,19,2,14,3,2,131.71
+Dermatology,16,4,9,1,1,151.16
+General Medicine,8,4,1,0,3,10.3
+Orthopedic,15,3,18,1,1,470.54
+Cardiology,18,1,13,2,1,560.3
+General Medicine,12,6,1,0,3,2.42
+Dermatology,20,1,3,0,4,8.0
+General Medicine,9,5,7,3,3,72.7
+Pediatrics,15,0,4,1,1,113.98
+Dermatology,8,0,15,3,4,76.75
+General Medicine,17,0,2,2,3,36.69
+Cardiology,20,2,0,2,2,27.35
+Dermatology,20,0,20,0,4,86.84
+Dermatology,20,1,1,2,3,10.88
+Orthopedic,15,6,15,1,3,134.92
+Orthopedic,19,4,17,1,3,152.35
+Orthopedic,14,1,18,3,3,174.67
+Orthopedic,20,2,4,3,4,42.35
+Dermatology,9,4,8,1,3,60.5
+Dermatology,15,6,17,1,1,268.43
+Cardiology,17,2,17,1,2,342.27
+Cardiology,19,3,2,3,1,154.91
+Pediatrics,8,4,3,0,3,24.35
+Cardiology,19,1,10,3,1,388.25
+Orthopedic,16,3,16,3,2,238.27
+Dermatology,19,6,3,1,4,11.56
+Cardiology,19,0,16,0,4,134.44
+General Medicine,19,2,7,3,3,63.25
+Pediatrics,18,0,6,0,1,167.81
+General Medicine,11,1,2,0,3,14.53
+General Medicine,14,2,12,0,3,70.43
+Orthopedic,11,2,13,3,1,501.79
+General Medicine,15,2,11,0,3,68.01
+Dermatology,20,4,3,3,3,34.49
+Dermatology,8,3,1,3,1,59.75
+Pediatrics,9,0,7,0,4,49.11
+Orthopedic,11,4,15,0,3,154.35
+Dermatology,11,4,13,0,1,245.59
+Pediatrics,18,6,0,3,1,75.02
+Dermatology,12,5,18,3,1,312.53
+General Medicine,19,4,15,1,4,69.93
+Cardiology,8,2,19,2,4,153.6
+Cardiology,9,1,15,3,2,332.56
+Cardiology,20,3,1,2,2,42.23
+Pediatrics,15,1,14,0,1,276.64
+Cardiology,19,4,18,0,4,134.96
+Dermatology,8,5,16,2,1,269.19
+General Medicine,12,3,17,3,1,355.65
+Orthopedic,18,2,15,3,2,285.32
+Cardiology,9,0,5,0,2,109.46
+Dermatology,18,4,11,2,4,56.61
+Cardiology,17,3,3,0,2,53.27
+Orthopedic,10,5,12,0,3,120.6
+General Medicine,9,4,8,0,3,63.8
+Cardiology,13,1,15,1,2,241.64
+Dermatology,15,1,3,1,4,15.53
+Pediatrics,20,0,4,1,2,61.11
+General Medicine,15,4,2,1,2,28.27
+Dermatology,18,2,7,2,4,37.78
+Dermatology,8,6,10,3,1,191.93
+Orthopedic,14,3,19,1,2,249.79
+Pediatrics,14,5,20,1,2,210.99
+Orthopedic,15,6,2,3,1,124.17
+Pediatrics,9,5,4,0,3,31.11
+Orthopedic,15,5,10,2,3,104.19
+Dermatology,16,3,12,1,4,47.12
+Dermatology,13,4,16,0,3,81.29
+Orthopedic,12,4,16,1,3,145.93
+Orthopedic,11,4,6,2,3,80.25
+Orthopedic,16,5,13,2,3,125.98
+Cardiology,20,4,4,2,2,91.87
+Orthopedic,19,4,17,2,2,240.48
+Pediatrics,16,1,3,2,2,47.06
+Orthopedic,10,5,15,2,2,264.54
+Orthopedic,17,3,17,2,2,294.42
+General Medicine,12,0,12,3,1,306.17
+Orthopedic,15,3,17,2,4,115.74
+General Medicine,14,5,15,0,4,66.87
+Orthopedic,9,1,5,0,3,54.68
+General Medicine,8,6,2,2,1,72.48
+Orthopedic,10,6,3,3,2,89.15
+Pediatrics,8,0,3,2,3,36.18
+Cardiology,11,1,19,2,3,265.91
+Cardiology,8,4,18,2,2,296.72
+Dermatology,11,4,19,0,2,174.04
+Pediatrics,12,6,15,0,1,297.46
+Dermatology,11,1,14,1,2,144.8
+Orthopedic,9,0,7,2,4,81.66
+Pediatrics,14,3,6,1,1,143.47
+Dermatology,19,3,14,1,4,59.76
+Dermatology,8,4,8,1,4,33.12
+Pediatrics,13,2,0,3,4,18.38
+Pediatrics,11,2,4,0,4,21.68
+Dermatology,11,1,10,2,4,53.99
+Orthopedic,11,3,19,3,1,689.36
+Pediatrics,11,5,2,3,1,123.89
+Orthopedic,13,3,0,3,4,20.99
+Dermatology,9,3,8,2,2,91.44
+Orthopedic,15,1,5,1,2,78.46
+Dermatology,13,0,7,0,2,56.3
+Pediatrics,8,2,2,2,4,16.49
+Cardiology,14,2,5,1,4,43.12
+Pediatrics,9,1,2,0,2,22.88
+Dermatology,14,1,7,0,2,53.53
+General Medicine,9,6,3,2,2,56.59
+Dermatology,16,6,11,1,2,90.34
+Cardiology,11,6,0,2,2,40.16
+Pediatrics,8,4,16,0,4,76.35
+General Medicine,15,1,4,1,3,30.74
+Orthopedic,15,1,14,1,1,377.13
+Cardiology,18,4,1,0,4,5.73
+Orthopedic,15,4,15,3,4,116.39
+Dermatology,18,4,11,3,3,87.73
+Dermatology,10,4,15,1,1,297.07
+Pediatrics,13,6,9,0,4,43.83
+Orthopedic,13,0,10,3,2,189.38
+Cardiology,14,6,20,1,4,161.15
+Cardiology,18,6,9,3,2,221.42
+Cardiology,15,2,15,3,4,137.13
+Orthopedic,11,3,4,3,1,216.2
+Cardiology,18,0,9,2,1,472.88
+Dermatology,18,6,13,0,3,79.8
+Pediatrics,16,3,1,3,1,78.52
+Cardiology,12,4,5,0,1,146.46
+Pediatrics,12,0,0,1,3,2.91
+Dermatology,13,6,19,3,3,111.22
+Orthopedic,13,0,16,0,4,117.58
+Dermatology,20,4,1,0,2,11.83
+Dermatology,13,5,14,2,2,116.42
+Cardiology,9,4,12,2,4,128.45
+General Medicine,12,0,4,1,4,26.57
+Dermatology,20,6,4,3,3,39.9
+Cardiology,8,0,5,0,3,59.77
+General Medicine,11,3,5,3,1,175.8
+Dermatology,20,2,19,2,4,83.31
+Orthopedic,17,4,17,2,3,198.18
+Pediatrics,16,5,8,1,2,93.15
+Dermatology,15,2,10,2,4,49.73
+Dermatology,8,4,9,2,1,168.24
+Pediatrics,11,6,7,1,4,54.05
+General Medicine,19,4,16,2,4,83.43
+Dermatology,17,2,9,0,2,81.0
+Dermatology,18,0,10,0,4,52.97
+Dermatology,10,3,15,0,3,98.13
+General Medicine,12,1,15,3,4,81.88
+Dermatology,14,6,7,2,2,68.61
+Cardiology,13,1,19,2,4,161.03
+General Medicine,9,0,0,1,4,6.4
+General Medicine,20,6,20,1,1,373.02
+Cardiology,8,1,9,2,3,111.66
+General Medicine,8,1,9,2,1,193.39
+Pediatrics,9,0,19,0,2,276.02
+Dermatology,15,0,8,2,1,175.82
+Orthopedic,10,0,14,2,2,288.93
+Pediatrics,9,3,19,1,3,161.99
+Orthopedic,18,1,15,3,3,192.02
+Orthopedic,12,5,12,3,2,190.44
+Orthopedic,18,2,6,1,4,51.17
+Cardiology,8,0,1,0,2,13.33
+Dermatology,10,1,2,2,3,26.88
+Pediatrics,11,5,15,3,4,108.73
+Pediatrics,19,4,9,1,4,51.56
+Orthopedic,10,3,6,2,1,245.49
+Orthopedic,14,1,15,3,4,115.34
+Orthopedic,15,1,10,3,3,112.91
+Pediatrics,19,1,0,1,3,5.82
+Dermatology,13,1,1,1,2,15.13
+Dermatology,12,1,5,3,1,122.71
+Orthopedic,19,2,19,2,3,170.03
+Dermatology,20,6,16,1,2,123.98
+Pediatrics,12,4,12,1,4,67.7
+General Medicine,15,5,18,2,4,85.45
+Orthopedic,8,3,18,0,4,115.8
+Dermatology,15,4,18,1,3,98.35
+Cardiology,15,2,9,0,2,136.68
+Pediatrics,12,3,8,0,2,75.41
+Dermatology,11,3,0,3,1,60.84
+Orthopedic,16,6,17,3,1,500.02
+Orthopedic,20,4,1,3,2,50.34
+Pediatrics,12,6,3,1,4,20.61
+Orthopedic,10,4,20,1,1,658.1
+General Medicine,13,5,7,3,1,175.99
+Orthopedic,10,5,9,2,4,82.56
+Dermatology,11,5,5,2,1,133.9
+Orthopedic,12,4,17,0,1,429.83
+General Medicine,8,1,2,2,2,32.13
+Dermatology,13,0,16,3,1,327.56
+Pediatrics,12,6,2,2,1,78.53
+Dermatology,20,1,17,2,1,289.11
+Pediatrics,20,6,2,0,2,16.46
+Cardiology,16,6,17,1,4,139.91
+Orthopedic,8,2,12,3,1,378.07
+Dermatology,11,1,6,3,1,173.51
+Cardiology,18,6,15,3,4,166.97
+Orthopedic,11,0,1,3,2,66.91
+Orthopedic,8,5,11,2,4,83.75
+General Medicine,13,6,14,0,2,129.43
+Pediatrics,16,4,3,1,4,19.94
+Pediatrics,19,6,10,0,1,202.86
+Orthopedic,11,2,17,3,3,203.72
+General Medicine,8,2,4,2,4,31.99
+Orthopedic,13,6,13,0,3,104.08
+Orthopedic,19,2,13,0,1,329.81
+Orthopedic,10,5,2,1,1,92.38
+General Medicine,12,6,10,2,1,212.83
+Cardiology,17,6,2,1,1,110.27
+Pediatrics,20,4,2,2,3,22.67
+Dermatology,20,0,9,3,1,208.58
+Orthopedic,19,0,4,0,1,119.49
+Pediatrics,8,0,15,0,4,89.35
+Dermatology,16,0,8,1,2,73.45
+Cardiology,10,5,18,0,1,674.7
+Cardiology,10,5,16,1,4,154.43
+Pediatrics,12,4,6,3,2,85.59
+Cardiology,17,5,12,1,3,160.94
+Dermatology,17,3,18,2,3,122.49
+General Medicine,19,3,8,3,1,202.78
+Dermatology,17,1,8,1,2,87.52
+Pediatrics,9,5,7,1,1,197.31
+Cardiology,19,0,2,3,2,90.9
+Orthopedic,9,4,0,1,1,34.55
+General Medicine,14,0,10,1,4,53.37
+General Medicine,13,2,13,3,3,95.43
+Cardiology,18,1,6,3,3,109.38
+Cardiology,15,3,8,3,1,327.52
+Dermatology,15,1,1,0,4,3.99
+Cardiology,14,0,9,1,3,112.79
+Dermatology,20,0,15,0,4,63.17
+Cardiology,15,1,8,3,4,80.2
+Dermatology,11,3,4,0,2,38.95
+Dermatology,11,4,16,1,1,316.43
+Orthopedic,16,2,3,2,3,44.13
+General Medicine,9,4,3,1,3,27.52
+Cardiology,20,5,17,1,4,139.77
+General Medicine,10,0,10,3,3,107.14
+Cardiology,10,0,9,3,3,174.46
+Orthopedic,17,1,20,3,3,235.54
+Dermatology,17,1,7,2,1,172.33
+Orthopedic,15,6,7,2,4,53.53
+Pediatrics,8,5,2,0,2,17.31
+General Medicine,11,3,13,0,1,294.31
+Pediatrics,15,5,4,1,2,47.18
+General Medicine,8,2,0,3,1,58.91
+Pediatrics,15,1,2,2,2,41.12
+General Medicine,20,2,19,1,1,359.76
+Orthopedic,16,1,0,3,2,40.46
+Orthopedic,9,0,16,1,3,198.65
+Orthopedic,13,6,14,1,1,377.39
+Pediatrics,8,5,8,1,2,93.22
+Cardiology,19,0,5,1,2,100.48
+Orthopedic,15,0,14,1,2,210.94
+Cardiology,13,5,9,3,2,181.88
+Cardiology,15,3,0,1,3,5.35
+Cardiology,18,6,13,0,1,490.14
+Cardiology,9,1,13,0,4,119.17
+Cardiology,12,5,16,2,4,131.57
+Pediatrics,16,5,18,1,4,94.25
+Pediatrics,20,3,8,2,3,67.73
+General Medicine,11,3,9,3,4,71.77
+Pediatrics,9,6,4,0,2,52.37
+Pediatrics,9,4,15,3,2,220.53
+Cardiology,16,1,4,1,1,150.08
+Pediatrics,16,0,7,0,3,53.92
+General Medicine,12,2,10,1,2,94.44
+Dermatology,11,1,7,0,2,66.87
+General Medicine,14,5,20,0,3,119.61
+Orthopedic,13,0,1,0,1,31.5
+General Medicine,20,5,0,0,3,0
+Pediatrics,9,0,6,3,1,258.14
+Pediatrics,18,2,1,0,2,17.38
+Orthopedic,14,5,3,2,3,39.27
+General Medicine,16,6,4,3,3,41.91
+General Medicine,10,1,9,0,3,66.29
+General Medicine,16,3,14,0,1,252.99
+General Medicine,18,2,7,3,3,76.37
+General Medicine,13,5,16,2,2,161.05
+Pediatrics,9,1,13,1,3,116.78
+Orthopedic,13,5,1,2,3,28.22
+Pediatrics,14,5,1,0,4,0.53
+Cardiology,11,3,19,3,3,277.87
+General Medicine,20,4,20,1,2,184.65
+Orthopedic,20,0,3,3,3,60.85
+General Medicine,16,4,0,2,3,16.62
+Cardiology,16,3,15,1,2,238.78
+Cardiology,16,5,2,3,3,47.42
+General Medicine,10,5,12,2,2,157.72
+Orthopedic,14,2,5,0,2,66.29
+Cardiology,13,5,16,3,2,281.04
+Orthopedic,9,3,1,3,3,46.12
+Dermatology,10,2,11,2,1,240.62
+Cardiology,19,5,11,2,2,192.94
+General Medicine,18,0,15,3,3,154.36
+Orthopedic,12,4,18,0,2,227.31
+Orthopedic,11,4,16,1,3,175.4
+Cardiology,15,4,1,2,1,87.9
+General Medicine,12,1,6,1,2,67.7
+Orthopedic,11,6,16,2,3,191.33
+General Medicine,14,5,7,1,1,139.9
+Pediatrics,15,4,14,0,1,281.06
+Cardiology,11,4,2,1,4,25.29
+Dermatology,18,2,7,0,4,36.36
+General Medicine,9,6,19,3,3,169.91
+General Medicine,15,4,13,0,1,238.12
+Cardiology,8,6,0,0,3,2.79
+General Medicine,16,1,19,0,2,172.88
+Orthopedic,15,5,15,2,3,144.9
+Pediatrics,9,5,13,0,2,161.42
+Pediatrics,20,2,4,0,1,78.11
+General Medicine,20,0,16,2,1,372.99
+Cardiology,11,3,16,3,3,240.88
+Pediatrics,10,6,13,1,2,178.15
+Cardiology,11,4,19,1,1,747.4
+Orthopedic,13,2,13,0,1,322.55
+General Medicine,19,5,9,1,4,49.41
+General Medicine,13,5,0,2,2,17.92
+Dermatology,14,3,1,0,1,17.46
+Dermatology,20,6,0,0,2,3.75
+General Medicine,16,1,11,3,4,66.85
+General Medicine,20,0,12,1,4,63.0
+Cardiology,9,1,6,2,3,98.56
+Dermatology,16,4,5,3,1,119.85
+Dermatology,14,6,17,1,2,139.84
+Orthopedic,12,5,1,0,2,10.54
+Pediatrics,8,6,16,3,2,188.43
+Cardiology,15,6,17,1,4,130.46
+Cardiology,18,2,19,0,1,708.52
+Orthopedic,15,5,0,0,3,4.93
+Pediatrics,19,0,9,2,2,130.85
+Dermatology,12,4,5,3,4,32.67
+Pediatrics,20,3,9,3,1,243.89
+Orthopedic,10,4,11,3,2,215.22
+Pediatrics,9,2,0,2,2,29.53
+Cardiology,9,1,7,2,2,171.51
+Dermatology,14,4,17,0,4,64.97
+General Medicine,16,3,4,3,1,125.57
+Dermatology,8,5,14,1,2,110.6
+Cardiology,16,4,7,2,3,91.5
+Pediatrics,10,5,17,0,3,144.95
+Orthopedic,14,5,3,1,4,23.41
+Pediatrics,20,6,4,3,3,47.11
+Cardiology,14,5,8,0,4,60.73
+Orthopedic,14,5,2,1,1,75.62
+Dermatology,9,5,4,1,3,31.97
+General Medicine,12,6,6,2,4,36.41
+Cardiology,17,6,9,2,1,416.05
+Cardiology,15,6,7,0,1,211.68
+Pediatrics,14,4,12,3,1,304.98
+General Medicine,20,3,16,1,1,301.81
+Cardiology,17,2,0,0,1,0
+General Medicine,17,5,8,0,3,61.3
+General Medicine,19,2,1,3,4,20.74
+Pediatrics,11,6,18,3,4,132.52
+General Medicine,19,2,7,2,3,49.17
+Dermatology,15,3,19,2,4,75.37
+Dermatology,10,5,12,3,2,141.59
+Orthopedic,8,4,2,3,4,35.48
+General Medicine,10,4,19,0,3,137.73
+Pediatrics,18,4,8,0,2,96.98
+Dermatology,11,0,4,2,3,45.27
+Cardiology,11,2,12,0,4,112.95
+General Medicine,15,0,6,1,1,140.69
+Cardiology,8,3,3,1,4,27.38
+Pediatrics,18,2,4,3,4,44.21
+Orthopedic,14,0,6,1,4,46.06
+Pediatrics,12,2,8,0,2,83.65
+Orthopedic,8,1,12,2,1,354.73
+General Medicine,14,2,9,0,2,80.52
+Orthopedic,9,3,15,0,2,238.43
+Dermatology,18,4,5,1,1,107.64
+Cardiology,18,0,15,1,1,691.28
+Orthopedic,16,3,5,2,4,46.59
+Pediatrics,15,1,13,1,2,143.77
+Pediatrics,10,4,10,3,1,323.38
+Pediatrics,20,3,0,3,4,14.03
+General Medicine,15,3,1,3,4,15.36
+Dermatology,16,6,4,0,3,22.65
+Dermatology,16,1,2,1,2,19.74
+Orthopedic,13,5,5,0,4,33.04
+Orthopedic,8,6,10,3,1,326.87
+Dermatology,17,1,2,1,1,61.07
+Cardiology,13,4,12,3,1,450.58
+Pediatrics,20,5,8,1,4,46.23
+Pediatrics,12,6,17,0,2,166.27
+General Medicine,13,6,1,1,4,13.75
+Pediatrics,19,5,8,2,2,97.98
+Pediatrics,13,6,19,0,1,377.84
+Dermatology,18,4,16,3,1,358.2
+Dermatology,9,2,5,1,4,27.6
+Dermatology,11,4,5,0,4,21.19
+General Medicine,17,0,20,3,4,149.89
+Dermatology,14,4,4,3,4,28.44
+Cardiology,10,2,16,1,4,164.32
+General Medicine,20,5,17,2,1,340.99
+Cardiology,18,5,7,2,1,339.46
+General Medicine,18,6,11,3,4,81.03
+Orthopedic,18,3,18,0,1,564.23
+Cardiology,12,4,5,2,3,67.68
+Cardiology,16,3,14,3,2,251.4
+Pediatrics,12,1,20,1,2,211.84
+Pediatrics,12,6,12,1,2,130.46
+Pediatrics,9,2,12,1,3,104.13
+Orthopedic,10,4,10,3,2,207.26
+Orthopedic,14,1,18,1,4,123.21
+Cardiology,19,1,10,2,1,357.24
+Pediatrics,9,4,12,2,3,111.92
+Dermatology,16,2,12,2,1,211.1
+Dermatology,20,5,9,2,2,77.58
+Orthopedic,18,4,3,0,1,97.89
+Pediatrics,15,1,1,1,3,14.15
+Orthopedic,20,0,2,2,2,56.45
+General Medicine,13,2,14,0,3,87.28
+Cardiology,9,1,5,2,2,134.43
+Dermatology,19,6,16,0,2,122.99
+Dermatology,13,0,0,2,2,19.22
+General Medicine,12,6,2,0,3,8.77
+Dermatology,17,4,3,3,1,113.55
+Cardiology,20,3,0,2,3,16.3
+Pediatrics,16,4,11,3,2,143.9
+Orthopedic,16,6,13,3,1,404.56
+Pediatrics,16,3,14,3,3,111.32
+Cardiology,10,3,10,2,3,150.41
+Orthopedic,19,4,13,2,3,127.88
+Pediatrics,12,1,16,1,3,117.91
+General Medicine,9,6,13,2,1,333.86
+General Medicine,8,0,4,2,3,42.79
+Pediatrics,18,1,2,1,2,38.93
+General Medicine,20,2,10,0,2,85.06
+Orthopedic,15,0,16,1,4,122.74
+Cardiology,18,0,9,2,3,161.64
+Pediatrics,17,3,12,3,2,187.5
+Cardiology,14,3,20,3,3,231.43
+Cardiology,19,0,4,2,2,107.69
+Orthopedic,11,0,16,1,2,307.54
+General Medicine,19,1,6,0,2,51.0
+Cardiology,18,0,20,2,1,944.34
+General Medicine,9,4,7,3,3,74.9
+Cardiology,19,4,14,2,1,480.33
+Dermatology,14,4,2,3,2,40.37
+Orthopedic,15,3,10,2,3,100.62
+Orthopedic,15,1,12,1,1,323.25
+Pediatrics,9,4,14,3,2,214.8
+Dermatology,8,4,5,3,1,121.45
+Cardiology,9,3,6,1,4,68.5
+Cardiology,17,5,18,1,1,710.76
+Cardiology,10,4,18,1,4,181.94
+General Medicine,19,3,10,0,3,57.36
+Pediatrics,10,1,5,2,3,60.36
+Cardiology,20,4,17,1,3,180.56
+Orthopedic,12,3,3,3,4,39.87
+Dermatology,11,1,12,2,2,135.67
+Pediatrics,13,2,8,3,1,216.8
+Dermatology,17,6,18,3,1,390.62
+Cardiology,15,0,5,0,3,54.96
+Pediatrics,15,6,16,3,1,377.14
+Orthopedic,10,4,17,1,2,277.74
+General Medicine,10,6,11,3,1,315.48
+Cardiology,8,0,8,3,4,95.06
+Pediatrics,17,3,11,1,3,101.67
+Orthopedic,10,1,20,3,1,721.74
+General Medicine,11,0,8,2,2,133.6
+General Medicine,17,6,18,2,1,449.6
+Orthopedic,10,1,18,0,1,565.29
+Pediatrics,10,6,18,2,1,495.92
+Cardiology,15,2,20,1,1,631.12
+Cardiology,8,4,13,3,1,477.1
+Pediatrics,15,0,19,0,2,217.48
+Cardiology,19,1,3,1,2,56.18
+Dermatology,14,3,4,0,1,61.06
+General Medicine,9,0,12,3,1,384.42
+Cardiology,8,0,19,0,4,160.23
+Orthopedic,18,5,16,3,2,293.85
+Pediatrics,19,5,6,0,3,40.72
+Dermatology,14,2,6,0,2,44.55
+Orthopedic,20,4,3,1,3,30.09
+General Medicine,12,0,17,3,2,211.22
+General Medicine,17,5,10,1,2,124.71
+Dermatology,10,0,18,1,3,141.51
+Orthopedic,19,3,2,0,2,27.16
+Pediatrics,17,2,4,3,1,177.76
+Cardiology,15,0,4,2,2,102.74
+Orthopedic,16,2,17,2,4,116.82
+Cardiology,11,6,0,2,1,78.88
+Cardiology,8,1,15,0,4,108.73
+Pediatrics,10,3,7,3,3,78.94
+Pediatrics,17,0,14,0,4,99.89
+Pediatrics,8,3,7,1,2,83.6
+Pediatrics,18,0,10,2,3,119.53
+Cardiology,18,5,20,0,2,377.01
+Orthopedic,8,1,1,0,1,26.16
+Dermatology,15,4,20,3,3,114.23
+Orthopedic,17,0,11,3,3,166.43
+Dermatology,10,1,8,3,1,202.62
+Orthopedic,15,3,0,0,1,0.55
+General Medicine,20,6,16,0,1,285.07
+Dermatology,16,1,3,3,4,20.26
+General Medicine,15,1,13,0,1,234.17
+Orthopedic,15,0,4,0,1,119.74
+General Medicine,15,0,6,0,4,30.58
+Cardiology,8,3,7,2,1,274.69
+Orthopedic,13,4,8,3,3,88.66
+Dermatology,10,0,6,0,1,130.03
+Cardiology,13,4,16,2,4,134.26
+Dermatology,17,2,15,0,2,136.83
+General Medicine,13,1,6,3,2,84.23
+Dermatology,12,6,13,3,4,63.23
+General Medicine,13,4,2,1,2,28.99
+Dermatology,8,0,1,2,4,12.09
+General Medicine,12,2,20,0,1,362.95
+General Medicine,15,4,15,3,1,328.14
+General Medicine,8,5,20,2,2,198.44
+Pediatrics,9,6,18,2,1,498.15
+General Medicine,13,6,5,0,3,31.11
+Pediatrics,8,6,18,2,4,104.29
+Dermatology,20,4,16,3,2,143.98
+Cardiology,15,4,14,0,4,103.82
+Pediatrics,19,2,3,3,4,34.55
+Cardiology,11,3,9,0,4,84.17
+Orthopedic,11,1,5,2,4,51.52
+Pediatrics,18,4,19,2,1,529.96
+Dermatology,20,0,2,2,2,38.33
+Cardiology,8,1,14,0,4,108.2
+Pediatrics,10,0,2,3,1,147.16
+General Medicine,18,6,20,2,1,498.5
+Pediatrics,20,0,7,2,4,55.76
+General Medicine,9,3,0,2,1,48.15
+General Medicine,16,3,8,2,2,86.61
+General Medicine,15,2,16,1,4,81.23
+Orthopedic,15,0,17,1,1,520.62
+Orthopedic,16,0,13,3,3,153.07
+General Medicine,10,6,6,3,1,200.5
+Dermatology,9,6,20,0,2,187.61
+Dermatology,18,6,18,2,2,188.5
+Dermatology,16,4,4,3,4,27.04
+Dermatology,18,5,1,2,1,57.14
+Cardiology,19,0,8,0,4,65.12
+Dermatology,8,3,17,1,2,134.88
+Pediatrics,16,1,10,3,3,82.74
+Dermatology,17,6,20,3,2,213.55
+General Medicine,17,3,20,2,4,122.59
+Cardiology,19,2,19,3,1,657.66
+Pediatrics,12,1,2,3,1,96.53
+Orthopedic,9,3,4,1,3,52.88
+Cardiology,18,3,8,1,1,337.53
+Pediatrics,20,6,7,2,4,45.33
+Pediatrics,11,4,1,3,2,54.85
+Dermatology,15,1,16,3,1,284.25
+Pediatrics,9,0,9,0,2,134.36
+General Medicine,17,6,7,2,2,106.24
+Cardiology,19,3,3,1,2,59.75
+Dermatology,8,2,5,1,1,94.18
+Orthopedic,16,4,3,3,3,52.8
+General Medicine,10,2,8,2,4,52.7
+General Medicine,17,0,13,2,1,391.86
+Orthopedic,12,0,18,3,4,154.39
+Dermatology,20,5,15,0,2,114.5
+Pediatrics,16,4,17,0,1,343.66
+Dermatology,16,1,3,2,1,74.43
+Dermatology,16,6,3,1,3,21.23
+Dermatology,18,3,8,3,2,105.11
+Pediatrics,14,5,19,3,3,150.97
+Dermatology,17,2,2,2,3,25.88
+Orthopedic,20,5,1,0,1,26.14
+Pediatrics,18,1,1,3,3,30.8
+Dermatology,19,0,11,0,1,189.49
+Dermatology,18,5,1,1,4,6.45
+Orthopedic,11,3,20,1,1,656.4
+Orthopedic,13,2,19,0,4,118.61
+General Medicine,8,4,20,2,2,195.99
+Pediatrics,12,1,1,2,4,19.99
+Orthopedic,20,5,17,3,4,124.98
+General Medicine,13,6,13,2,2,130.14
+Orthopedic,13,3,11,3,4,85.9
+General Medicine,17,3,9,2,2,120.67
+Pediatrics,20,4,0,3,2,27.43
+Orthopedic,12,6,12,3,2,191.04
+Cardiology,20,3,10,2,1,356.08
+Orthopedic,17,4,11,1,1,370.09
+Dermatology,10,6,5,0,2,43.4
+Cardiology,20,6,14,3,4,129.44
+Dermatology,12,3,4,2,1,88.9
+General Medicine,9,1,8,0,1,178.73
+Pediatrics,12,4,16,3,1,375.06
+Pediatrics,8,0,15,3,4,105.61
+Pediatrics,10,1,2,1,3,24.44
+General Medicine,20,2,14,1,4,70.43
+Cardiology,18,6,13,0,2,246.05
+Cardiology,8,1,16,2,2,272.35
+Dermatology,13,1,13,2,4,59.91
+Pediatrics,8,3,17,2,2,188.68
+Orthopedic,16,1,9,1,1,251.72
+Cardiology,16,2,8,2,3,95.47
+Dermatology,12,2,20,2,3,111.52
+Orthopedic,19,1,6,0,1,146.4
+Cardiology,10,5,14,2,4,151.82
+Pediatrics,19,6,2,3,4,29.01
+Dermatology,20,1,7,2,2,67.39
+General Medicine,11,6,17,3,2,228.2
+Dermatology,13,5,0,0,1,1.07
+Dermatology,11,6,1,2,3,20.9
+Cardiology,8,3,19,1,3,202.19
+Pediatrics,10,2,19,1,3,170.14
+Orthopedic,8,0,20,0,1,577.15
+Dermatology,15,3,16,2,1,273.43
+Orthopedic,10,2,8,2,3,101.78
+Dermatology,8,6,17,1,3,91.88
+Dermatology,17,4,6,3,1,163.91
+Orthopedic,11,5,19,0,2,297.24
+Pediatrics,16,5,8,3,4,59.88
+Pediatrics,16,6,4,0,3,31.6
+Orthopedic,15,4,4,3,1,172.74
+Dermatology,18,1,8,3,2,98.49
+General Medicine,19,4,17,3,3,116.75
+Cardiology,11,6,17,1,4,165.38
+Cardiology,11,4,3,1,1,154.85
+Pediatrics,15,0,12,1,2,154.33
+Pediatrics,16,0,18,1,2,214.96
+General Medicine,9,0,5,1,2,81.51
+General Medicine,9,5,16,3,4,106.21
+General Medicine,8,0,16,3,4,94.54
+Pediatrics,9,6,9,1,3,82.17
+General Medicine,12,0,7,2,3,63.6
+General Medicine,17,4,1,3,3,29.21
+Pediatrics,18,1,6,2,3,65.75
+Pediatrics,13,6,3,0,1,56.99
+General Medicine,15,6,12,1,1,232.7
+Orthopedic,13,5,18,3,4,134.59
+Orthopedic,8,5,1,3,4,29.72
+Dermatology,14,2,2,0,1,34.05
+Dermatology,13,2,2,0,2,19.87
+General Medicine,20,3,17,2,1,340.99
+Pediatrics,12,6,19,3,1,440.23
+General Medicine,13,6,17,1,4,80.2
+Cardiology,12,4,4,3,4,49.09
+Pediatrics,15,6,0,1,4,5.58
+Pediatrics,18,4,3,3,4,40.32
+General Medicine,13,0,11,3,2,143.53
+General Medicine,17,3,12,0,2,131.27
+General Medicine,10,3,11,3,2,156.3
+Orthopedic,9,4,0,2,2,35.66
+Dermatology,13,2,16,2,1,269.61
+Dermatology,12,5,2,1,4,9.22
+Pediatrics,10,6,2,0,2,22.8
+Pediatrics,19,4,12,1,4,62.66
+Cardiology,10,4,15,2,1,636.99
+Orthopedic,19,5,11,2,2,158.55
+Pediatrics,13,5,9,2,4,58.33
+General Medicine,13,3,16,1,1,309.45
+Cardiology,10,6,11,3,1,527.1
+General Medicine,19,0,2,3,2,56.0
+Orthopedic,14,2,1,3,2,47.11
+Cardiology,12,6,15,1,2,244.2
+Pediatrics,13,5,8,0,1,155.89
+Pediatrics,18,6,16,1,2,214.39
+Dermatology,11,0,4,3,1,149.83
+Pediatrics,20,6,11,0,4,50.66
+Orthopedic,16,5,1,0,1,25.74
+General Medicine,17,1,14,0,1,313.15
+Dermatology,9,5,1,2,2,32.6
+Dermatology,8,6,18,1,2,137.94
+Dermatology,9,6,13,2,1,276.3
+Dermatology,12,5,20,0,3,100.62
+Orthopedic,19,2,7,1,4,49.13
+Pediatrics,17,1,13,2,2,188.45
+Orthopedic,15,6,3,3,1,154.59
+Pediatrics,10,3,6,2,1,197.13
+General Medicine,8,2,10,0,2,88.52
+Pediatrics,18,4,12,1,2,158.19
+Orthopedic,11,6,11,3,3,146.07
+Cardiology,13,6,4,3,1,209.06
+Orthopedic,16,3,1,3,4,21.94
+Pediatrics,11,5,8,2,2,125.47
+Cardiology,13,6,7,3,3,99.06
+Cardiology,16,0,10,2,1,413.46
+Dermatology,12,5,1,3,3,19.49
+Orthopedic,13,0,11,3,2,198.31
+Cardiology,19,6,0,0,3,4.02
+Orthopedic,9,0,15,2,1,612.6
+Pediatrics,9,1,3,0,1,74.63
+Pediatrics,14,0,19,0,2,216.79
+Orthopedic,19,3,12,0,2,146.68
+General Medicine,14,5,19,2,2,187.15
+Orthopedic,19,0,5,0,1,145.42
+Cardiology,15,2,18,2,1,595.11
+Dermatology,20,6,1,0,3,1.11
+Cardiology,19,1,11,2,4,98.84
+Pediatrics,13,0,14,2,1,372.56
+Dermatology,9,6,14,1,2,140.26
+Pediatrics,8,2,18,2,1,404.13
+General Medicine,8,0,12,2,2,149.6
+General Medicine,11,5,18,0,1,402.77
+Cardiology,8,1,13,0,3,125.64
+Pediatrics,12,5,19,0,2,194.9
+Orthopedic,17,4,5,2,3,75.52
+Cardiology,13,5,18,2,2,295.46
+Dermatology,9,0,1,3,4,22.26
+Pediatrics,8,5,0,3,4,19.43
+Pediatrics,8,0,17,3,4,114.78
+General Medicine,20,5,7,3,3,61.94
+Cardiology,19,1,6,2,3,80.81
+Orthopedic,11,0,0,3,4,26.54
+Cardiology,13,2,0,1,2,16.33
+General Medicine,9,3,6,3,3,65.05
+Dermatology,10,2,3,3,3,34.34
+General Medicine,18,1,18,1,2,216.64
+Orthopedic,13,6,3,0,1,77.37
+General Medicine,17,0,20,3,1,593.69
+General Medicine,18,6,17,3,3,147.43
+Cardiology,9,0,12,3,4,158.92
+Cardiology,17,0,9,2,4,116.93
+Pediatrics,16,6,17,3,3,136.91
+Cardiology,9,1,18,3,3,259.17
+General Medicine,11,6,7,3,2,115.47
+Cardiology,15,2,11,1,1,357.56
+Dermatology,8,5,19,1,1,304.07

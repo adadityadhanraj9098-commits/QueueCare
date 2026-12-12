@@ -46,10 +46,45 @@
             font-weight: bold;
         }
 
+        .layout {
+            max-width: 1550px;
+            margin: 0 auto;
+            padding: 26px;
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .sidebar {
+            width: 220px;
+            flex: 0 0 220px;
+            padding: 16px;
+            background: white;
+            border: 1px solid #e7eff4;
+            border-radius: 12px;
+        }
+
+        .sidebar a {
+            display: block;
+            padding: 11px 12px;
+            margin: 3px 0;
+            border-radius: 7px;
+            color: #53657b;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .sidebar a:hover {
+            background: #dff6f7;
+            color: #087e8b;
+        }
+
         .container {
+            flex: 1;
+            min-width: 0;
             max-width: 1250px;
-            margin: 35px auto;
-            padding: 0 20px;
+            margin: 8px auto;
+            padding: 0 10px;
         }
 
         .heading {
@@ -268,6 +303,11 @@
             font-weight: bold;
         }
 
+        .cancelled-status {
+            color: #64748b !important;
+            font-weight: bold;
+        }
+
         .actions {
             display: flex;
             gap: 9px;
@@ -340,9 +380,13 @@
             }
 
             .container {
-                margin-top: 25px;
-                padding: 0 13px;
+                margin-top: 0;
+                padding: 0 5px;
             }
+
+            .layout { display: block; padding: 16px; }
+            .sidebar { width: 100%; display: flex; overflow-x: auto; margin-bottom: 16px; }
+            .sidebar a { white-space: nowrap; }
 
             .heading {
                 align-items: flex-start;
@@ -412,9 +456,20 @@
 
 <header>
     <div class="logo">Queue<span>Care.</span></div>
-    <a href="{% url 'home' %}">← Home</a>
+    <nav>
+        <a href="{% url 'admin_analytics' %}">Analytics &amp; Reports</a>
+        &nbsp; <a href="{% url 'home' %}">← Home</a>
+        &nbsp; <form method="post" action="{% url 'patient_logout' %}" style="display:inline">{% csrf_token %}<button type="submit">Logout</button></form>
+    </nav>
 </header>
 
+<div class="layout">
+<aside class="sidebar" aria-label="Administrator navigation">
+    <a href="{% url 'queue_dashboard' %}">Queue management</a>
+    <a href="{% url 'admin_analytics' %}">Analytics &amp; reports</a>
+    <a href="/admin/">Django administration</a>
+    <a href="{% url 'home' %}">Public home</a>
+</aside>
 <div class="container">
 
     <div class="heading">
@@ -482,6 +537,11 @@
         <div class="stat-card skipped">
             <h3>Skipped</h3>
             <p>{{ skipped_count }}</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Cancelled</h3>
+            <p>{{ cancelled_count }}</p>
         </div>
 
     </div>
@@ -603,6 +663,13 @@
                     </p>
                 </div>
 
+                <div class="actions">
+                    <form method="POST" action="{% url 'cancel_patient' patient.id %}">
+                        {% csrf_token %}
+                        <button class="skip-btn" type="submit">Cancel</button>
+                    </form>
+                </div>
+
             </div>
 
         {% empty %}
@@ -709,6 +776,25 @@
 
     </div>
 
+    <div class="card">
+        <div class="history-heading">
+            <h2>Cancelled Tokens</h2>
+        </div>
+        {% for patient in cancelled_patients %}
+            <div class="patient">
+                <div>
+                    <h3>Token #{{ patient.token_number }}</h3>
+                    <p>Patient: {{ patient.patient_name }}</p>
+                    <p>Mobile: {{ patient.mobile }}</p>
+                    <p class="cancelled-status">Cancelled</p>
+                </div>
+            </div>
+        {% empty %}
+            <p class="empty">No cancelled tokens.</p>
+        {% endfor %}
+    </div>
+
+</div>
 </div>
 
 <footer>

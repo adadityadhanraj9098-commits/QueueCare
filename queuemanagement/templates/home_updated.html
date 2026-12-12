@@ -1,0 +1,715 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QueueCare | Smart Healthcare</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            background: #ffffff;
+            color: #172b4d;
+        }
+
+        nav {
+            height: 82px;
+            padding: 0 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 3px 15px #17324d0c;
+        }
+
+        .logo {
+            font-size: 29px;
+            font-weight: 800;
+            color: #087e8b;
+        }
+
+        .logo span { color: #172b4d; }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #53657b;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .nav-links a:hover { color: #087e8b; }
+
+        .nav-links .nav-btn {
+            background: #087e8b;
+            color: white;
+            padding: 13px 21px;
+            border-radius: 7px;
+        }
+
+        .nav-logout-form {
+            display: inline;
+            margin: 0;
+        }
+
+        .nav-links .nav-logout-btn {
+            border: none;
+            background: #087e8b;
+            color: white;
+            padding: 13px 21px;
+            border-radius: 7px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .nav-links .nav-logout-btn:hover {
+            background: #06636d;
+        }
+
+        .welcome-text {
+            color: #087e8b;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .hero {
+            padding: 85px 8%;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 55px;
+            align-items: center;
+            background: linear-gradient(135deg, #f0fbff, #ffffff 65%);
+        }
+
+        .small-tag {
+            display: inline-block;
+            padding: 10px 16px;
+            border-radius: 30px;
+            background: #dff6f7;
+            color: #087e8b;
+            font-weight: bold;
+            font-size: 12px;
+            letter-spacing: 1px;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 5vw, 65px);
+            line-height: 1.12;
+            color: #172b4d;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 span { color: #078c9b; }
+
+        .hero-content > p {
+            color: #687b90;
+            font-size: 17px;
+            line-height: 1.8;
+            max-width: 540px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            padding: 15px 23px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            margin: 4px 7px 4px 0;
+            transition: 0.3s;
+        }
+
+        .primary {
+            background: #087e8b;
+            color: white;
+        }
+
+        .primary:hover {
+            background: #06636d;
+            transform: translateY(-3px);
+        }
+
+        .secondary {
+            border: 1px solid #087e8b;
+            color: #087e8b;
+            background: white;
+        }
+
+        .secondary:hover {
+            background: #e7f8f8;
+        }
+
+        .trust-text {
+            margin-top: 25px;
+            color: #718394;
+            font-size: 13px;
+        }
+
+        .trust-text strong { color: #087e8b; }
+
+        .queue-card {
+            background: white;
+            border: 1px solid #e8eff4;
+            border-radius: 18px;
+            padding: 27px;
+            box-shadow: 0 15px 45px #17324d12;
+        }
+
+        .queue-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 23px;
+        }
+
+        .queue-head h3 { font-size: 21px; }
+
+        .live {
+            color: #159b68;
+            font-size: 11px;
+            font-weight: bold;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-bottom: 27px;
+        }
+
+        .stat {
+            padding: 20px;
+            border-radius: 12px;
+            background: #f0f9fb;
+            border: 1px solid #e1f1f3;
+        }
+
+        .stat p {
+            color: #718394;
+            font-size: 13px;
+        }
+
+        .stat h2 {
+            font-size: 35px;
+            color: #087e8b;
+            margin-top: 8px;
+        }
+
+        .queue-card h4 {
+            font-size: 16px;
+            margin-bottom: 12px;
+        }
+
+        .dept-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 0;
+            border-bottom: 1px solid #edf1f4;
+        }
+
+        .dept-row:last-child { border-bottom: none; }
+
+        .dept-name {
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .dept-detail {
+            color: #718394;
+            font-size: 12px;
+            text-align: right;
+            line-height: 1.7;
+        }
+
+        .dept-detail strong { color: #087e8b; }
+
+        .section {
+            padding: 85px 8%;
+            text-align: center;
+        }
+
+        .section-tag {
+            color: #087e8b;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 13px;
+        }
+
+        .section h2 {
+            font-size: 36px;
+            margin-bottom: 14px;
+        }
+
+        .section-desc {
+            color: #718394;
+            line-height: 1.8;
+            margin-bottom: 45px;
+        }
+
+        .department-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            text-align: left;
+        }
+
+        .department-card {
+            padding: 25px;
+            border: 1px solid #e8eff4;
+            border-radius: 13px;
+            background: white;
+            transition: 0.3s;
+        }
+
+        .department-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 25px #17324d12;
+            border-color: #b9e5e8;
+        }
+
+        .department-icon {
+            font-size: 30px;
+            margin-bottom: 16px;
+        }
+
+        .department-card h3 {
+            font-size: 17px;
+            margin-bottom: 9px;
+        }
+
+        .department-card p {
+            color: #718394;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .services {
+            background: #f3fafc;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .service-card {
+            padding: 32px 25px;
+            background: white;
+            border-radius: 14px;
+            text-align: left;
+            border: 1px solid #e8eff4;
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 25px #17324d12;
+        }
+
+        .service-icon {
+            font-size: 36px;
+            margin-bottom: 18px;
+        }
+
+        .service-card h3 {
+            color: #087e8b;
+            font-size: 19px;
+            margin-bottom: 12px;
+        }
+
+        .service-card p {
+            color: #718394;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .why-box {
+            max-width: 850px;
+            margin: auto;
+            background: #eaf8f9;
+            padding: 45px;
+            border-radius: 18px;
+        }
+
+        .why-box p {
+            color: #607586;
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        .cta {
+            padding: 75px 8%;
+            text-align: center;
+            background: #087e8b;
+            color: white;
+        }
+
+        .cta h2 {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            color: #e0f6f6;
+            margin-bottom: 25px;
+        }
+
+        .cta .btn {
+            background: white;
+            color: #087e8b;
+        }
+
+        footer {
+            background: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 35px 8%;
+        }
+
+        .footer-logo {
+            color: #42c5c5;
+            font-size: 27px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        footer p {
+            color: #bdcad7;
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        @media(max-width: 950px) {
+            .hero {
+                grid-template-columns: 1fr;
+                padding: 65px 7%;
+            }
+
+            .department-grid,
+            .service-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 650px) {
+            nav {
+                height: auto;
+                padding: 18px 5%;
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            .nav-links {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 16px;
+            }
+
+            .hero { padding: 50px 6%; }
+
+            .hero h1 { font-size: 42px; }
+
+            .queue-card { padding: 20px; }
+
+            .department-grid,
+            .service-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section { padding: 60px 6%; }
+
+            .section h2 { font-size: 29px; }
+
+            .why-box { padding: 27px; }
+
+            .cta h2 { font-size: 28px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Queue<span>Care.</span></div>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="#departments">Departments</a>
+        <a href="#services">Services</a>
+        <a href="{% url 'track_token' %}">Track Token</a>
+        <a href="{% url 'book_token' %}" class="nav-btn">Book Token →</a>
+
+        {% if user.is_authenticated %}
+            <span class="welcome-text">
+                Hi, {{ user.first_name|default:user.username }}
+            </span>
+            <form method="POST" action="{% url 'patient_logout' %}" class="nav-logout-form">
+                {% csrf_token %}
+                <button type="submit" class="nav-logout-btn">Logout</button>
+            </form>
+        {% else %}
+            <a href="{% url 'patient_login' %}">Login</a>
+            <a href="{% url 'register_patient' %}">Register</a>
+        {% endif %}
+    </div>
+</nav>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="small-tag">✦ SMART DIGITAL HEALTHCARE</div>
+
+        <h1>
+            Your Health,<br>
+            Your Time,<br>
+            <span>Our Priority.</span>
+        </h1>
+
+        <p>
+            Skip long hospital queues with QueueCare.
+            Book your token online, track your position
+            and make your hospital visit easier and smarter.
+        </p>
+
+        <a href="{% url 'book_token' %}" class="btn primary">
+            Book Appointment →
+        </a>
+
+        <a href="{% url 'track_token' %}" class="btn secondary">
+            Track Your Token
+        </a>
+
+        {% if not user.is_authenticated %}
+            <a href="{% url 'patient_login' %}" class="btn secondary">
+                Patient Login
+            </a>
+            <a href="{% url 'register_patient' %}" class="btn secondary">
+                Create Account
+            </a>
+        {% endif %}
+
+        <div class="trust-text">
+            ✓ Easy Booking &nbsp; ✓ Smart Queue &nbsp; ✓ Time Saving
+        </div>
+
+    </div>
+
+    <div class="queue-card">
+
+        <div class="queue-head">
+            <h3>Live Queue Overview</h3>
+            <span class="live">● LIVE STATUS</span>
+        </div>
+
+        <div class="stats">
+
+            <div class="stat">
+                <p>Total Waiting</p>
+                <h2>{{ total_waiting }}</h2>
+            </div>
+
+            <div class="stat">
+                <p>Currently Serving</p>
+                <h2>{{ total_serving }}</h2>
+            </div>
+
+        </div>
+
+        <h4>Department Status</h4>
+
+        {% for department in department_stats %}
+
+        <div class="dept-row">
+
+            <div class="dept-name">
+                {{ department.name }}
+            </div>
+
+            <div class="dept-detail">
+                Serving:
+                <strong>
+                    {% if department.serving_patient %}
+                        #{{ department.serving_patient.token_number }}
+                    {% else %}
+                        --
+                    {% endif %}
+                </strong>
+                <br>
+
+                Waiting:
+                <strong>{{ department.waiting_count }}</strong>
+                &nbsp; | &nbsp;
+                <strong>{{ department.estimated_wait }} min</strong>
+            </div>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+<section class="section" id="departments">
+
+    <div class="section-tag">OUR SPECIALITIES</div>
+
+    <h2>Find Your Department</h2>
+
+    <p class="section-desc">
+        Choose the right department for your healthcare needs.
+    </p>
+
+    <div class="department-grid">
+
+        <div class="department-card">
+            <div class="department-icon">🩺</div>
+            <h3>General Medicine</h3>
+            <p>For general health checkups and common illnesses.</p>
+        </div>
+
+        <div class="department-card">
+            <div class="department-icon">❤️</div>
+            <h3>Cardiology</h3>
+            <p>For heart health consultations and cardiac care.</p>
+        </div>
+
+        <div class="department-card">
+            <div class="department-icon">🦴</div>
+            <h3>Orthopedic</h3>
+            <p>For bone, joint and muscle-related problems.</p>
+        </div>
+
+        <div class="department-card">
+            <div class="department-icon">🧴</div>
+            <h3>Dermatology</h3>
+            <p>For skin, hair and related health consultations.</p>
+        </div>
+
+        <div class="department-card">
+            <div class="department-icon">👶</div>
+            <h3>Pediatrics</h3>
+            <p>Healthcare services for infants and children.</p>
+        </div>
+
+        <div class="department-card">
+            <div class="department-icon">🏥</div>
+            <h3>Easy Booking</h3>
+            <p>Book your token online for the available departments.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section services" id="services">
+
+    <div class="section-tag">WHAT WE OFFER</div>
+
+    <h2>Healthcare Made Simple</h2>
+
+    <p class="section-desc">
+        Smart features designed to make hospital visits easier.
+    </p>
+
+    <div class="service-grid">
+
+        <div class="service-card">
+            <div class="service-icon">🎫</div>
+            <h3>Online Token Booking</h3>
+            <p>Book your token online without standing in long queues.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">📱</div>
+            <h3>Token Tracking</h3>
+            <p>Check your token status and queue position anytime.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">⏱️</div>
+            <h3>Waiting Time Estimate</h3>
+            <p>Get an approximate waiting time for your department.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section">
+
+    <div class="why-box">
+
+        <div class="section-tag">WHY QUEUECARE?</div>
+
+        <h2>Better Queue Management, Better Experience</h2>
+
+        <p>
+            QueueCare is a smart hospital queue management
+            system designed to simplify patient appointments.
+            It provides digital token booking, department-wise
+            queue management and token tracking.
+
+            Our goal is to reduce unnecessary waiting and
+            help hospital staff manage patient flow efficiently.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="cta">
+
+    <h2>Take Control of Your Waiting Time</h2>
+
+    <p>Book your hospital token today with QueueCare.</p>
+
+    <a href="{% url 'book_token' %}" class="btn">
+        Get Your Token Now →
+    </a>
+
+</section>
+
+<footer>
+
+    <div class="footer-logo">QueueCare.</div>
+
+    <p>Smart Healthcare, Better Experience.</p>
+
+    <p>© 2026 QueueCare. All Rights Reserved.</p>
+
+</footer>
+
+<script>
+    setTimeout(function() {
+        window.location.reload();
+    }, 15000);
+</script>
+
+</body>
+</html>

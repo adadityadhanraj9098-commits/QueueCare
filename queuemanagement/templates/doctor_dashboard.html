@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Doctor Dashboard | QueueCare</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; background: #f2f7fb; color: #18324b; font: 15px Arial, sans-serif; }
+        header { padding: 18px 6%; background: #fff; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 12px #17324d12; }
+        header strong { color: #087e8b; font-size: 23px; }
+        header a { color: #087e8b; text-decoration: none; font-weight: 700; }
+        .layout { max-width: 1500px; margin: 0 auto; padding: 26px; display: flex; align-items: flex-start; gap: 20px; }
+        .sidebar { width: 220px; flex: 0 0 220px; padding: 16px; background: white; border: 1px solid #e4edf3; border-radius: 12px; }
+        .sidebar a { display: block; padding: 11px 12px; margin: 3px 0; color: #40566b; border-radius: 7px; text-decoration: none; font-weight: 600; }
+        .sidebar a:hover { background: #e5f6f7; color: #087e8b; }
+        main { flex: 1; min-width: 0; margin: 0 auto; }
+        h1 { margin-bottom: 5px; } .muted, small { color: #687b90; }
+        .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 22px 0; }
+        .card { background: white; border: 1px solid #e4edf3; border-radius: 12px; padding: 20px; margin-bottom: 18px; box-shadow: 0 4px 14px #17324d08; }
+        .metric { color: #087e8b; font-size: 30px; font-weight: 700; margin-top: 9px; }
+        .row { display: flex; justify-content: space-between; align-items: center; gap: 15px; border-bottom: 1px solid #edf1f4; padding: 15px 0; }
+        .row:last-child { border-bottom: 0; } .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+        button { border: 0; border-radius: 7px; padding: 10px 13px; background: #087e8b; color: #fff; font-weight: 700; cursor: pointer; }
+        .complete { background: #16834b; } .skip { background: #b45309; }
+        .badge { background: #e5f6f7; color: #087e8b; border-radius: 20px; padding: 5px 10px; font-size: 12px; font-weight: 700; }
+        .alerts { background: #fff8df; border: 1px solid #f1dfa0; border-radius: 8px; padding: 12px; margin: 8px 0; }
+        @media(max-width: 800px) { .layout { display: block; padding: 16px; } .sidebar { width: 100%; display: flex; overflow-x: auto; margin-bottom: 16px; } .sidebar a { white-space: nowrap; } }
+        @media(max-width: 700px) { .grid { grid-template-columns: repeat(2, 1fr); } .row { align-items: flex-start; flex-direction: column; } header { padding: 16px 5%; } }
+    </style>
+</head>
+<body>
+<header>
+    <strong>QueueCare</strong>
+    <nav><a href="{% url 'home' %}">Home</a> &nbsp;
+        <form method="post" action="{% url 'patient_logout' %}" style="display:inline">{% csrf_token %}<button type="submit">Logout</button></form>
+    </nav>
+</header>
+<div class="layout">
+<aside class="sidebar" aria-label="Doctor navigation">
+    <a href="#overview">Overview</a>
+    <a href="#queue">Department queue</a>
+    <a href="#history">Today's history</a>
+    <a href="#notifications">Notifications</a>
+</aside>
+<main>
+    <div id="overview">
+    <h1>Doctor Dashboard</h1>
+    <p class="muted">{{ request.user.get_full_name|default:request.user.username }} · {{ department }} · {{ today|date:"d M Y" }}</p>
+    {% if messages %}{% for message in messages %}<div class="alerts">{{ message }}</div>{% endfor %}{% endif %}
+    <section class="card">
+        <strong>Availability:</strong>
+        <span class="badge">{% if is_available %}Available{% else %}Unavailable{% endif %}</span>
+        <form method="post" action="{% url 'toggle_doctor_availability' %}" style="display:inline">
+            {% csrf_token %}
+            <button type="submit">{% if is_available %}Set unavailable{% else %}Set available{% endif %}</button>
+        </form>
+        <a class="badge" href="{% url 'daily_report_download' %}?department={{ department|urlencode }}">Download today's department report</a>
+    </section>
+    <section class="grid">
+        <div class="card">Patients today<div class="metric" id="total-today">{{ total_today }}</div></div>
+        <div class="card">Waiting<div class="metric" id="waiting-count">{{ waiting_count }}</div></div>
+        <div class="card">Serving<div class="metric" id="serving-count">{{ serving_count }}</div></div>
+        <div class="card">Completed<div class="metric" id="completed-count">{{ completed_count }}</div></div>
+    </section>
+    </div>
+    <section class="card" id="queue">
+        <h2>{{ department }} Queue</h2>
+        <div id="queue-list">
+            {% for token in queue %}
+                <div class="row">
+                    <div>
+                        <strong>Token #{{ token.token_number }} · {{ token.patient_name }}</strong>
+                        <p class="muted">{{ token.created_at|date:"h:i A" }} · {{ token.mobile }}</p>
+                        {% if token.status == 'Waiting' %}<span class="badge">Waiting · {{ token.created_at|timesince }} elapsed</span>{% else %}<span class="badge">Currently serving</span>{% endif %}
+                    </div>
+                    <div class="actions">
+                        {% if token.status == 'Waiting' and not serving_count and is_available %}
+                            <form method="post" action="{% url 'call_next_patient' %}">{% csrf_token %}<button name="department" value="{{ department }}" type="submit">Call Next</button></form>
+                        {% elif token.status == 'Serving' %}
+                            <form method="post" action="{% url 'complete_patient' token.id %}">{% csrf_token %}<button class="complete" type="submit">Complete</button></form>
+                            <form method="post" action="{% url 'skip_patient' token.id %}">{% csrf_token %}<button class="skip" type="submit">Skip</button></form>
+                        {% endif %}
+                    </div>
+                </div>
+            {% empty %}<p class="muted">No patients are currently waiting.</p>{% endfor %}
+        </div>
+    </section>
+    <section class="card" id="history">
+        <h2>Today's Patient History</h2>
+        {% for token in history %}<div class="row"><span>Token #{{ token.token_number }} · {{ token.patient_name }} · {{ token.created_at|date:"h:i A" }}</span><span class="badge">{{ token.status }}</span></div>
+        {% empty %}<p class="muted">No completed or skipped appointments yet today.</p>{% endfor %}
+    </section>
+    <section class="card" id="notifications">
+        <h2>Notifications <span class="badge" id="unread-count">{{ unread_count }} unread</span></h2>
+        <form method="post" action="{% url 'mark_all_notifications_read' %}">{% csrf_token %}<button type="submit">Mark all as read</button></form>
+        <div id="notification-feed">
+            {% for notification in notifications %}
+                <div class="row"><span>{{ notification.message }} <small>{{ notification.created_at|date:"d M Y, h:i A" }}</small></span>
+                    {% if not notification.is_read %}<form method="post" action="{% url 'mark_notification_read' notification.id %}">{% csrf_token %}<button type="submit">Mark as read</button></form>{% endif %}
+                </div>
+            {% empty %}<p class="muted">No notifications yet.</p>{% endfor %}
+        </div>
+    </section>
+</main>
+</div>
+<script>
+const csrfToken = document.querySelector("[name=csrfmiddlewaretoken]").value;
+const liveUrl = "{% url 'staff_live_updates' %}";
+const completeUrl = "{% url 'complete_patient' 0 %}";
+const skipUrl = "{% url 'skip_patient' 0 %}";
+const callUrl = "{% url 'call_next_patient' %}";
+const readUrl = "{% url 'mark_notification_read' 0 %}";
+const department = "{{ department|escapejs }}";
+
+function postButton(parent, url, label, className, fieldName, fieldValue) {
+    const form = document.createElement("form");
+    form.method = "post";
+    form.action = url;
+    const csrf = document.createElement("input");
+    csrf.type = "hidden"; csrf.name = "csrfmiddlewaretoken"; csrf.value = csrfToken;
+    form.appendChild(csrf);
+    if (fieldName) {
+        const field = document.createElement("input");
+        field.type = "hidden"; field.name = fieldName; field.value = fieldValue;
+        form.appendChild(field);
+    }
+    const button = document.createElement("button");
+    button.type = "submit"; button.textContent = label;
+    if (className) button.className = className;
+    form.appendChild(button); parent.appendChild(form);
+}
+
+function refreshDashboard() {
+    fetch(liveUrl, {credentials: "same-origin"})
+        .then(response => { if (!response.ok) throw new Error("Queue update failed"); return response.json(); })
+        .then(data => {
+            document.getElementById("total-today").textContent = data.total_today;
+            document.getElementById("waiting-count").textContent = data.waiting_count;
+            document.getElementById("serving-count").textContent = data.serving_count;
+            document.getElementById("completed-count").textContent = data.completed_count;
+            const queue = document.getElementById("queue-list");
+            queue.replaceChildren();
+            if (!data.tokens.length) {
+                const empty = document.createElement("p"); empty.className = "muted";
+                empty.textContent = "No patients are currently waiting."; queue.appendChild(empty);
+            }
+            data.tokens.forEach(token => {
+                const row = document.createElement("div"); row.className = "row";
+                const info = document.createElement("div");
+                const name = document.createElement("strong");
+                name.textContent = "Token #" + token.token_number + " · " + token.patient_name;
+                const detail = document.createElement("p"); detail.className = "muted";
+                detail.textContent = token.created_at + " · " + token.mobile;
+                const status = document.createElement("span"); status.className = "badge";
+                status.textContent = token.status === "Waiting"
+                    ? "Waiting · " + token.waiting_minutes + " min elapsed" : "Currently serving";
+                info.append(name, detail, status); row.appendChild(info);
+                const actions = document.createElement("div"); actions.className = "actions";
+                if (token.status === "Serving") {
+                    postButton(actions, completeUrl.replace("/0/", "/" + token.id + "/"), "Complete", "complete");
+                    postButton(actions, skipUrl.replace("/0/", "/" + token.id + "/"), "Skip", "skip");
+                } else if (data.serving_count === 0 && {{ is_available|yesno:"true,false" }}) {
+                    postButton(actions, callUrl, "Call Next", "", "department", department);
+                }
+                row.appendChild(actions); queue.appendChild(row);
+            });
+            document.getElementById("unread-count").textContent = data.unread_count + " unread";
+            const feed = document.getElementById("notification-feed"); feed.replaceChildren();
+            if (!data.notifications.length) {
+                const empty = document.createElement("p"); empty.className = "muted";
+                empty.textContent = "No notifications yet."; feed.appendChild(empty);
+            }
+            data.notifications.forEach(notification => {
+                const row = document.createElement("div"); row.className = "row";
+                const text = document.createElement("span");
+                text.textContent = notification.message + " · " + notification.created_at;
+                row.appendChild(text);
+                if (!notification.is_read) postButton(
+                    row, readUrl.replace("/0/read/", "/" + notification.id + "/read/"),
+                    "Mark as read", "", null, null
+                );
+                feed.appendChild(row);
+            });
+        })
+        .catch(error => console.error("Live dashboard error:", error));
+}
+refreshDashboard();
+setInterval(refreshDashboard, 10000);
+</script>
+</body>
+</html>

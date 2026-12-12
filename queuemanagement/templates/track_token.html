@@ -400,6 +400,10 @@
 
             <form method="GET">
 
+                {% if access_key %}
+                    <input type="hidden" name="access_key" value="{{ access_key }}">
+                {% endif %}
+
                 <label>Select Department</label>
 
                 <select name="department" required>
@@ -460,7 +464,13 @@
 
                 <div class="detail-row">
                     <span class="detail-label">Patient Name</span>
-                    <span class="detail-value">{{ patient.patient_name }}</span>
+                    <span class="detail-value">
+                        {% if can_view_details %}
+                            {{ patient.patient_name }}
+                        {% else %}
+                            Hidden for privacy
+                        {% endif %}
+                    </span>
                 </div>
 
                 <div class="detail-row">
@@ -488,6 +498,9 @@
 
                         {% elif patient.status == 'Skipped' %}
                             <span class="status skipped">Skipped</span>
+
+                        {% elif patient.status == 'Cancelled' %}
+                            <span class="status skipped">Cancelled</span>
                         {% endif %}
 
                     </span>
@@ -514,8 +527,15 @@
                         </div>
 
                         <div class="stat">
-                            <strong>{{ estimated_wait }}</strong>
-                            <span>Wait (Minutes)</span>
+                            <strong>{{ predicted_wait_minutes }}</strong>
+                            <span>Predicted Waiting Time (Minutes)</span>
+                            <small>
+                                {% if prediction_source == 'random_forest' %}
+                                    Random Forest prediction
+                                {% else %}
+                                    Fixed estimate fallback
+                                {% endif %}
+                            </small>
                         </div>
 
                     </div>
@@ -542,6 +562,12 @@
 
                 <div class="message skipped-message">
                     Your token has been skipped. Please contact hospital staff for assistance.
+                </div>
+
+            {% elif patient.status == 'Cancelled' %}
+
+                <div class="message skipped-message">
+                    This token was cancelled. Please contact hospital staff if you need assistance.
                 </div>
 
             {% endif %}

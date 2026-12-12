@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Receptionist Dashboard | QueueCare</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; background: #f2f7fb; color: #18324b; font: 15px Arial, sans-serif; }
+        header { padding: 18px 6%; background: #fff; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 12px #17324d12; }
+        header strong { color: #087e8b; font-size: 23px; } a { color: #087e8b; text-decoration: none; }
+        .layout { max-width: 1550px; margin: 0 auto; padding: 26px; display: flex; align-items: flex-start; gap: 20px; }
+        .sidebar { width: 220px; flex: 0 0 220px; padding: 16px; background: white; border: 1px solid #e4edf3; border-radius: 12px; }
+        .sidebar a { display: block; padding: 11px 12px; margin: 3px 0; color: #40566b; border-radius: 7px; text-decoration: none; font-weight: 600; }
+        .sidebar a:hover { background: #e5f6f7; color: #087e8b; }
+        main { flex: 1; min-width: 0; margin: 0 auto; }
+        .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 20px 0; }
+        .card { background: white; border: 1px solid #e4edf3; border-radius: 12px; padding: 20px; margin-bottom: 18px; box-shadow: 0 4px 14px #17324d08; }
+        .metric { color: #087e8b; font-size: 30px; font-weight: 700; margin-top: 9px; }
+        .forms { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+        label { display: block; margin: 12px 0 5px; font-weight: 700; }
+        input, select { width: 100%; padding: 10px; border: 1px solid #d5e0e8; border-radius: 7px; }
+        button { border: 0; border-radius: 7px; padding: 10px 14px; background: #087e8b; color: white; font-weight: 700; cursor: pointer; }
+        .fields p { margin: 10px 0; } .fields .helptext { display: block; color: #687b90; font-size: 12px; }
+        .account-guidance { margin: 8px 0; padding: 10px 12px; border-left: 4px solid #087e8b; border-radius: 6px; background: #e5f6f7; color: #23465d; }
+        .actions { display: flex; gap: 8px; align-items: center; }
+        .row { display: flex; justify-content: space-between; align-items: center; gap: 12px; border-bottom: 1px solid #edf1f4; padding: 14px 0; }
+        .row:last-child { border-bottom: 0; } .badge { background: #e5f6f7; color: #087e8b; border-radius: 20px; padding: 5px 10px; font-size: 12px; font-weight: 700; }
+        .alerts { background: #fff8df; border: 1px solid #f1dfa0; border-radius: 8px; padding: 12px; margin: 8px 0; }
+        .search { display: grid; grid-template-columns: 2fr 1fr auto; gap: 10px; align-items: end; }
+        @media(max-width: 800px) { .layout { display: block; padding: 16px; } .sidebar { width: 100%; display: flex; overflow-x: auto; margin-bottom: 16px; } .sidebar a { white-space: nowrap; } }
+        @media(max-width: 750px) { .grid { grid-template-columns: repeat(2, 1fr); } .forms { grid-template-columns: 1fr; } .search { grid-template-columns: 1fr; } .row { align-items: flex-start; flex-direction: column; } }
+    </style>
+</head>
+<body>
+<header><strong>QueueCare</strong><nav><a href="{% url 'home' %}">Home</a> &nbsp;
+    <form method="post" action="{% url 'patient_logout' %}" style="display:inline">{% csrf_token %}<button type="submit">Logout</button></form>
+</nav></header>
+<div class="layout">
+<aside class="sidebar" aria-label="Receptionist navigation">
+    <a href="#overview">Overview</a>
+    <a href="#register-patient">Register patient</a>
+    <a href="#book-token">Book token</a>
+    <a href="#patient-search">Search and manage</a>
+    <a href="#departments">Departments</a>
+    <a href="#notifications">Notifications</a>
+</aside>
+<main>
+    <section id="overview">
+    <h1>Receptionist Dashboard</h1>
+    <p>Welcome, {{ request.user.get_full_name|default:request.user.username }}</p>
+    <p><a href="{% url 'daily_report_download' %}">Download today's appointment report (CSV)</a></p>
+    {% if messages %}{% for message in messages %}<div class="alerts">{{ message }}</div>{% endfor %}{% endif %}
+    <section class="grid">
+        <div class="card">Patients today<div class="metric" id="total-today">{{ total_today }}</div></div>
+        <div class="card">Waiting<div class="metric" id="waiting-count">{{ waiting_count }}</div></div>
+        <div class="card">Serving<div class="metric" id="serving-count">{{ serving_count }}</div></div>
+        <div class="card">Completed<div class="metric" id="completed-count">{{ completed_count }}</div></div>
+    </section>
+    </section>
+    <section class="forms">
+        <div class="card" id="register-patient">
+            <h2>Register New Patient</h2>
+            <form method="post" action="{% url 'receptionist_register_patient' %}">{% csrf_token %}
+                {% for field in registration_form %}
+                    <label for="{{ field.id_for_label }}">{{ field.label }}</label>{{ field }}
+                    {% if field.help_text %}<small class="helptext">{{ field.help_text|safe }}</small>{% endif %}{{ field.errors }}
+                {% endfor %}
+                <button type="submit">Register Patient</button>
+            </form>
+        </div>
+        <div class="card" id="book-token">
+            <h2>Book Token</h2>
+            <form method="post" action="{% url 'receptionist_book_token' %}">{% csrf_token %}
+                {% for field in booking_form %}
+                    <label for="{{ field.id_for_label }}">{{ field.label }}</label>{{ field }}{{ field.errors }}
+                    {% if field.help_text %}<small class="helptext">{{ field.help_text|safe }}</small>{% endif %}
+                    {% if field.name == 'patient_account' %}
+                        <p id="book-patient-account-guidance" class="account-guidance" role="status" aria-live="polite">
+                            Select a patient account to link this token, or choose Walk-in / No Account.
+                        </p>
+                    {% endif %}
+                {% endfor %}
+                <button type="submit">Book Token</button>
+            </form>
+        </div>
+    </section>
+    <section class="card" id="patient-search">
+        <h2>Search Patients and Tokens</h2>
+        <form class="search" method="get">
+            <div><label for="search">Patient name, mobile or token number</label><input id="search" name="search" value="{{ search_query }}" placeholder="Search patients or tokens"></div>
+            <div><label for="department">Department</label><select id="department" name="department"><option value="">All departments</option>{% for value,label in departments %}<option value="{{ value }}" {% if value == selected_department %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></div>
+            <button type="submit">Search</button>
+        </form>
+        <div id="token-list">
+            {% for token in tokens %}
+                <div class="row">
+                    <span><strong>#{{ token.token_number }} · {{ token.patient_name }}</strong><br>{{ token.mobile }} · {{ token.department }} · {{ token.created_at|date:"d M, h:i A" }}</span>
+                    <span class="actions"><span class="badge">{{ token.status }}</span>
+                        {% if token.status == 'Waiting' %}<form method="post" action="{% url 'cancel_patient' token.id %}">{% csrf_token %}<button type="submit">Cancel</button></form>{% endif %}
+                        {% if token.status == 'Serving' %}<form method="post" action="{% url 'complete_patient' token.id %}">{% csrf_token %}<button type="submit">Complete</button></form>{% endif %}
+                    </span>
+                </div>
+            {% empty %}<p>No matching tokens found.</p>{% endfor %}
+        </div>
+    </section>
+    <section class="card" id="departments">
+        <h2>Department Queues</h2>
+        {% for value,label in departments %}
+            <div class="row"><span>{{ label }}</span><span class="actions"><form method="post" action="{% url 'call_next_patient' %}">{% csrf_token %}<button name="department" value="{{ value }}" type="submit">Call Next</button></form><a href="?department={{ value|urlencode }}">Manage queue</a></span></div>
+        {% endfor %}
+    </section>
+    <section class="card" id="notifications">
+        <h2>Notifications <span class="badge" id="unread-count">{{ unread_count }} unread</span></h2>
+        <form method="post" action="{% url 'mark_all_notifications_read' %}">{% csrf_token %}<button type="submit">Mark all as read</button></form>
+        <div id="notification-feed">
+            {% for notification in notifications %}
+                <div class="row"><span>{{ notification.message }}<br><small>{{ notification.created_at|date:"d M Y, h:i A" }}</small></span>
+                    {% if not notification.is_read %}<form method="post" action="{% url 'mark_notification_read' notification.id %}">{% csrf_token %}<button type="submit">Mark as read</button></form>{% endif %}
+                </div>
+            {% empty %}<p>No notifications yet.</p>{% endfor %}
+        </div>
+    </section>
+</main>
+</div>
+<script>
+const csrfToken = document.querySelector("[name=csrfmiddlewaretoken]").value;
+const liveUrl = "{% url 'staff_live_updates' %}?department={{ selected_department|urlencode }}&search={{ search_query|urlencode }}";
+const completeUrl = "{% url 'complete_patient' 0 %}";
+const cancelUrl = "{% url 'cancel_patient' 0 %}";
+const readUrl = "{% url 'mark_notification_read' 0 %}";
+const patientAccountSelect = document.getElementById("id_book-patient_account");
+const patientAccountGuidance = document.getElementById("book-patient-account-guidance");
+
+function updatePatientAccountGuidance() {
+    if (!patientAccountSelect || !patientAccountGuidance) return;
+    if (patientAccountSelect.value === "walk_in") {
+        patientAccountGuidance.textContent =
+            "This walk-in token will not be linked to an account or appear in any Patient Dashboard.";
+    } else if (patientAccountSelect.value) {
+        patientAccountGuidance.textContent =
+            "This token will be linked to the selected account and appear in that patient's Patient Dashboard.";
+    } else {
+        patientAccountGuidance.textContent =
+            "Select a patient account to link this token, or choose Walk-in / No Account.";
+    }
+}
+
+if (patientAccountSelect) {
+    patientAccountSelect.addEventListener("change", updatePatientAccountGuidance);
+    updatePatientAccountGuidance();
+}
+
+function postButton(parent, url, label) {
+    const form = document.createElement("form");
+    form.method = "post"; form.action = url;
+    const csrf = document.createElement("input");
+    csrf.type = "hidden"; csrf.name = "csrfmiddlewaretoken"; csrf.value = csrfToken;
+    const button = document.createElement("button");
+    button.type = "submit"; button.textContent = label;
+    form.append(csrf, button); parent.appendChild(form);
+}
+
+function refreshDashboard() {
+    fetch(liveUrl, {credentials: "same-origin"})
+        .then(response => { if (!response.ok) throw new Error("Queue update failed"); return response.json(); })
+        .then(data => {
+            document.getElementById("total-today").textContent = data.total_today;
+            document.getElementById("waiting-count").textContent = data.waiting_count;
+            document.getElementById("serving-count").textContent = data.serving_count;
+            document.getElementById("completed-count").textContent = data.completed_count;
+            const list = document.getElementById("token-list"); list.replaceChildren();
+            if (!data.tokens.length) {
+                const empty = document.createElement("p"); empty.textContent = "No matching tokens found."; list.appendChild(empty);
+            }
+            data.tokens.forEach(token => {
+                const row = document.createElement("div"); row.className = "row";
+                const info = document.createElement("span");
+                const name = document.createElement("strong");
+                name.textContent = "#" + token.token_number + " · " + token.patient_name;
+                const details = document.createElement("span");
+                details.textContent = token.mobile + " · " + token.department + " · " + token.created_at;
+                info.append(name, document.createElement("br"), details);
+                const actions = document.createElement("span"); actions.className = "actions";
+                const badge = document.createElement("span"); badge.className = "badge"; badge.textContent = token.status;
+                actions.appendChild(badge);
+                if (token.status === "Waiting") postButton(actions, cancelUrl.replace("/0/", "/" + token.id + "/"), "Cancel");
+                if (token.status === "Serving") postButton(actions, completeUrl.replace("/0/", "/" + token.id + "/"), "Complete");
+                row.append(info, actions); list.appendChild(row);
+            });
+            document.getElementById("unread-count").textContent = data.unread_count + " unread";
+            const feed = document.getElementById("notification-feed"); feed.replaceChildren();
+            if (!data.notifications.length) {
+                const empty = document.createElement("p"); empty.textContent = "No notifications yet."; feed.appendChild(empty);
+            }
+            data.notifications.forEach(notification => {
+                const row = document.createElement("div"); row.className = "row";
+                const text = document.createElement("span");
+                text.textContent = notification.message + " · " + notification.created_at;
+                row.appendChild(text);
+                if (!notification.is_read) postButton(
+                    row, readUrl.replace("/0/read/", "/" + notification.id + "/read/"), "Mark as read"
+                );
+                feed.appendChild(row);
+            });
+        })
+        .catch(error => console.error("Live dashboard error:", error));
+}
+refreshDashboard();
+setInterval(refreshDashboard, 10000);
+</script>
+</body>
+</html>

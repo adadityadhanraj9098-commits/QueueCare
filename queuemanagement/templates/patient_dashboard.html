@@ -1,0 +1,571 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Dashboard | QueueCare</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f3f6fb;
+            color: #1e293b;
+        }
+
+        header {
+            background: #1769aa;
+            color: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            font-size: 25px;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        .container {
+            flex: 1;
+            max-width: 1100px;
+            min-width: 0;
+            margin: 0 auto;
+        }
+
+        .layout {
+            max-width: 1500px;
+            margin: 0 auto;
+            padding: 28px;
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .sidebar {
+            width: 220px;
+            flex: 0 0 220px;
+            padding: 16px;
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+        }
+
+        .sidebar a {
+            display: block;
+            padding: 11px 12px;
+            margin: 3px 0;
+            border-radius: 7px;
+            color: #334155;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .sidebar a:hover {
+            background: #e0f2fe;
+            color: #1769aa;
+        }
+
+        .welcome {
+            margin-bottom: 25px;
+        }
+
+        .welcome h1 {
+            color: #1769aa;
+            margin-bottom: 8px;
+        }
+
+        .profile, .tokens {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            box-shadow: 0 3px 12px #0000000d;
+        }
+
+        .profile h2, .tokens h2 {
+            margin-bottom: 18px;
+            color: #1769aa;
+        }
+
+        .profile p {
+            margin: 12px 0;
+            color: #475569;
+        }
+
+        .token-card {
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 18px;
+            margin-bottom: 15px;
+        }
+
+        .token-card h3 {
+            color: #1769aa;
+            margin-bottom: 12px;
+        }
+
+        .token-card p {
+            margin: 9px 0;
+            color: #475569;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 20px;
+            background: #e0f2fe;
+            color: #0369a1;
+            font-weight: bold;
+        }
+
+        .queue-info {
+            background: #eff6ff;
+            border-left: 4px solid #1769aa;
+            padding: 14px;
+            border-radius: 7px;
+            margin-top: 15px;
+        }
+
+        .queue-info p {
+            margin: 8px 0;
+        }
+
+        .empty {
+            text-align: center;
+            padding: 30px;
+            color: #64748b;
+        }
+
+        .notifications {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px #0000000d;
+}
+
+.notifications h2 {
+    color: #1769aa;
+    margin-bottom: 18px;
+}
+
+.notification-count {
+    background: #dc2626;
+    color: white;
+    padding: 4px 9px;
+    border-radius: 50%;
+    font-size: 13px;
+    margin-left: 8px;
+}
+
+.notification-item {
+    padding: 14px;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #1769aa;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    background: #f8fafc;
+}
+
+.notification-item.unread {
+    background: #eff6ff;
+    border-left-color: #2563eb;
+}
+
+.notification-item p {
+    color: #334155;
+    margin-bottom: 7px;
+}
+
+.notification-item small {
+    color: #64748b;
+}
+
+.no-notifications {
+    color: #64748b;
+    padding: 15px 0;
+}
+
+        .btn {
+            display: inline-block;
+            background: #1769aa;
+            color: white;
+            padding: 11px 18px;
+            border-radius: 7px;
+            text-decoration: none;
+            margin-top: 12px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+        }
+
+        @media(max-width: 600px) {
+            .layout {
+                display: block;
+                padding: 16px;
+            }
+
+            header {
+                padding: 18px 5%;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            header nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            header a {
+                margin-left: 0;
+            }
+
+            .sidebar {
+                width: 100%;
+                display: flex;
+                overflow-x: auto;
+                margin-bottom: 16px;
+            }
+
+            .sidebar a {
+                white-space: nowrap;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>QueueCare</h2>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="{% url 'book_token' %}">Book Token</a>
+        <a href="{% url 'edit_profile' %}">Edit Profile</a>
+        <form method="post" action="{% url 'patient_logout' %}">
+            {% csrf_token %}
+            <button type="submit">Logout</button>
+        </form>
+    </nav>
+</header>
+
+<div class="layout">
+<aside class="sidebar" aria-label="Patient navigation">
+    <a href="#overview">Overview</a>
+    <a href="#profile">My profile</a>
+    <a href="#notifications">Notifications</a>
+    <a href="#tokens">Token history</a>
+    <a href="{% url 'book_token' %}">Book a token</a>
+</aside>
+<div class="container">
+
+    <div class="welcome" id="overview">
+        <h1>Welcome, {{ request.user.first_name|default:request.user.username }}!</h1>
+        <p>Manage your hospital appointments and track your tokens.</p>
+    </div>
+
+    <div class="profile" id="profile">
+        <h2>My Profile</h2>
+
+        <p><strong>Name:</strong> {{ request.user.get_full_name|default:request.user.username }}</p>
+        <p><strong>Username:</strong> {{ request.user.username }}</p>
+        <p><strong>Email:</strong> {{ request.user.email }}</p>
+        <p><strong>Mobile:</strong> {{ profile.mobile|default:"Not provided" }}</p>
+        <p><strong>Role:</strong> {{ profile.role }}</p>
+    </div>
+
+    <div class="notifications" id="notifications">
+
+    <h2>
+        🔔 My Notifications
+            <span class="notification-count" id="notification-count">{{ unread_count }}</span>
+    </h2>
+
+        <form method="post" action="{% url 'mark_all_notifications_read' %}" id="mark-all-form">
+            {% csrf_token %}
+            <button type="submit" id="mark-all-button"
+                    {% if not unread_count %}hidden{% endif %}>Mark all as read</button>
+        </form>
+
+        <div id="notification-list">
+            {% for notification in notifications %}
+                <div class="notification-item {% if not notification.is_read %}unread{% endif %}">
+                    <p>{{ notification.message }}</p>
+                    <small>{{ notification.created_at|date:"d M Y, h:i A" }}</small>
+                    {% if not notification.is_read %}
+                        <button type="button" class="mark-read"
+                                data-notification-id="{{ notification.id }}">Mark as read</button>
+                    {% endif %}
+                </div>
+            {% empty %}
+                <p class="no-notifications">No notifications yet.</p>
+            {% endfor %}
+        </div>
+
+</div>
+
+    <div class="tokens" id="tokens">
+        <h2>My Token History</h2>
+
+        {% if patient_tokens %}
+
+            {% for token in patient_tokens %}
+
+                <div class="token-card">
+
+                    <h3>Token #{{ token.token_number }}</h3>
+
+                    <p><strong>Department:</strong> {{ token.department }}</p>
+
+                    <p><strong>Patient Name:</strong> {{ token.patient_name }}</p>
+
+                    <p><strong>Booking Date:</strong> {{ token.created_at|date:"d M Y, h:i A" }}</p>
+
+                    <p>
+                        <strong>Status:</strong>
+                        <span class="status" id="status-{{ token.id }}">
+                            {{ token.status }}
+                        </span>
+                    </p>
+
+                   <div class="queue-info">
+
+    <p id="position-row-{{ token.id }}">
+        <strong>Queue Position:</strong>
+        <span id="position-{{ token.id }}">{{ token.queue_position|default:"-" }}</span>
+    </p>
+
+    <p id="ahead-row-{{ token.id }}">
+        <strong>Patients Ahead:</strong>
+        <span id="ahead-{{ token.id }}">
+            {% if token.queue_position %}
+                {{ token.queue_position|add:"-1" }}
+            {% else %}
+                0
+            {% endif %}
+        </span>
+    </p>
+
+    <p id="wait-row-{{ token.id }}">
+        <strong>Predicted Waiting Time:</strong>
+        <span id="wait-{{ token.id }}">{{ token.predicted_wait_minutes|default:"0" }}</span> minutes
+        <small id="wait-source-{{ token.id }}">
+            {% if token.prediction_source == 'random_forest' %}
+                Random Forest prediction
+            {% else %}
+                Fixed estimate fallback
+            {% endif %}
+        </small>
+    </p>
+
+    <p id="message-{{ token.id }}" style="display:none;"></p>
+
+</div>
+</div>
+
+                    <a class="btn"
+                       href="{% url 'track_token' %}?token_number={{ token.token_number }}&department={{ token.department|urlencode }}">
+                        Track Token
+                    </a>
+
+                </div>
+
+            {% endfor %}
+
+        {% else %}
+
+            <div class="empty">
+                <h3>No Tokens Found</h3>
+                <p>You have not booked any token yet.</p>
+
+                <a href="{% url 'book_token' %}" class="btn">
+                    Book Your First Token
+                </a>
+            </div>
+
+        {% endif %}
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 QueueCare - Smart Hospital Queue Management System
+</footer>
+
+<script>
+
+const csrfToken = document.querySelector("[name=csrfmiddlewaretoken]").value;
+const markReadUrlTemplate = "{% url 'mark_notification_read' 0 %}";
+
+function updateNotifications(notifications, unreadCount) {
+
+    const notificationList = document.getElementById("notification-list");
+    const notificationCount = document.getElementById("notification-count");
+    const markAllButton = document.getElementById("mark-all-button");
+
+    notificationList.replaceChildren();
+    notificationCount.textContent = unreadCount;
+    markAllButton.hidden = unreadCount === 0;
+
+    if (notifications.length === 0) {
+        const emptyMessage = document.createElement("p");
+        emptyMessage.className = "no-notifications";
+        emptyMessage.textContent = "No notifications yet.";
+        notificationList.appendChild(emptyMessage);
+        return;
+    }
+
+    notifications.forEach(notification => {
+
+        const item = document.createElement("div");
+        item.className = notification.is_read
+            ? "notification-item"
+            : "notification-item unread";
+
+        const message = document.createElement("p");
+        message.textContent = notification.message;
+
+        const type = document.createElement("small");
+        type.textContent = notification.type + " | " + notification.created_at;
+
+        item.appendChild(message);
+        item.appendChild(type);
+        if (!notification.is_read) {
+            const markRead = document.createElement("button");
+            markRead.type = "button";
+            markRead.className = "mark-read";
+            markRead.dataset.notificationId = notification.id;
+            markRead.textContent = "Mark as read";
+            item.appendChild(markRead);
+        }
+
+        notificationList.appendChild(item);
+    });
+}
+
+
+function updateLiveQueue() {
+
+    fetch("{% url 'live_queue_updates' %}")
+        .then(response => {
+            if (!response.ok) {
+                throw new Error("Unable to fetch queue data");
+            }
+            return response.json();
+        })
+        .then(data => {
+
+            data.tokens.forEach(token => {
+
+                const id = token.id;
+
+                const statusElement = document.getElementById("status-" + id);
+                const position = document.getElementById("position-" + id);
+                const ahead = document.getElementById("ahead-" + id);
+                const wait = document.getElementById("wait-" + id);
+                const waitSource = document.getElementById("wait-source-" + id);
+
+                const positionRow = document.getElementById("position-row-" + id);
+                const aheadRow = document.getElementById("ahead-row-" + id);
+                const waitRow = document.getElementById("wait-row-" + id);
+                const message = document.getElementById("message-" + id);
+
+                if (statusElement) {
+                    statusElement.textContent = token.status;
+                }
+
+                if (token.status === "Waiting") {
+
+                    positionRow.style.display = "block";
+                    aheadRow.style.display = "block";
+                    waitRow.style.display = "block";
+                    message.style.display = "none";
+
+                    position.textContent = token.queue_position;
+                    ahead.textContent = token.patients_ahead;
+                    wait.textContent = token.predicted_wait_minutes;
+                    waitSource.textContent = token.prediction_source === "random_forest"
+                        ? "Random Forest prediction"
+                        : "Fixed estimate fallback";
+
+                } else {
+
+                    positionRow.style.display = "none";
+                    aheadRow.style.display = "none";
+                    waitRow.style.display = "none";
+                    message.style.display = "block";
+
+                    if (token.status === "Serving") {
+                        message.textContent = "Your turn is now!";
+                    } else if (token.status === "Completed") {
+                        message.textContent = "Appointment completed.";
+                    } else if (token.status === "Cancelled") {
+                        message.textContent = "This token was cancelled.";
+                    } else {
+                        message.textContent = "This token was skipped.";
+                    }
+                }
+            });
+
+            updateNotifications(data.notifications || [], data.unread_count || 0);
+
+        })
+        .catch(error => {
+            console.log("Live queue update error:", error);
+        });
+}
+
+document.addEventListener("click", function(event) {
+    const button = event.target.closest(".mark-read");
+    if (!button) return;
+    const url = markReadUrlTemplate.replace("/0/read/", "/" + button.dataset.notificationId + "/read/");
+    fetch(url, {
+        method: "POST",
+        headers: {"X-CSRFToken": csrfToken},
+        credentials: "same-origin"
+    }).then(response => {
+        if (!response.ok) throw new Error("Unable to update notification");
+        updateLiveQueue();
+    }).catch(error => console.error("Notification update error:", error));
+});
+
+document.getElementById("mark-all-form").addEventListener("submit", function(event) {
+    event.preventDefault();
+    fetch(this.action, {
+        method: "POST",
+        headers: {"X-CSRFToken": csrfToken},
+        credentials: "same-origin"
+    }).then(response => {
+        if (!response.ok) throw new Error("Unable to update notifications");
+        updateLiveQueue();
+    }).catch(error => console.error("Notification update error:", error));
+});
+
+updateLiveQueue();
+setInterval(updateLiveQueue, 10000);
+
+
+</script>
+</body>
+</html>

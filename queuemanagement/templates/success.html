@@ -283,14 +283,20 @@
 
         <a
             class="button"
-            href="{% url 'track_token' %}?department={{ patient.department|urlencode }}&amp;token_number={{ patient.token_number }}"
+            href="{{ tracking_url }}"
         >
             Track My Token →
         </a>
 
-        <a href="/" class="home">
-            ← Back to Home
-        </a>
+        {% if dashboard_url %}
+            <a href="{{ dashboard_url }}" class="home">
+                ← Back to Receptionist Dashboard
+            </a>
+        {% else %}
+            <a href="/" class="home">
+                ← Back to Home
+            </a>
+        {% endif %}
 
         <div class="note">
             <b>Important:</b> Please arrive at the hospital on time
