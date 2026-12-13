@@ -88,6 +88,7 @@ Admin access is based on Django's `is_staff` flag. Staff administrators can use 
 - HTML, CSS, and browser JavaScript
 - Pinned Django runtime packages: `asgiref`, `sqlparse`, and `tzdata`
 - Waiting-time model packages: `joblib`, `pandas`, and `scikit-learn`
+- PostgreSQL adapter: `psycopg[binary]`
 
 The exact Python package pins are listed in `requirements.txt`.
 
@@ -96,6 +97,7 @@ The exact Python package pins are listed in `requirements.txt`.
 ```text
 QueueCare/
 ├── .gitignore
+├── .python-version            # Vercel Python runtime
 ├── README.md
 ├── requirements.txt
 ├── manage.py
@@ -180,7 +182,7 @@ Open PowerShell in the project root.
    python manage.py migrate
    ```
 
-   Do not delete or reset an existing `db.sqlite3`; it may contain project data.
+   Run this only against the database you intend to change and only after explicit approval. Back up the target first; do not delete, reset, or migrate an existing `db.sqlite3` without approval.
 
 5. Create an administrator account if one is not already available:
 
@@ -227,9 +229,29 @@ python -c "import secrets; print(secrets.token_urlsafe(64))"
 
 Send the generated value directly to the deployment secret manager. Do not commit it or save it in project files.
 
+#### Vercel
+
+Vercel's Django support detects the root `manage.py` and resolves the application from the Django settings. Both WSGI and ASGI are configured here; Vercel uses the ASGI entrypoint when both are present. The existing ASGI and WSGI modules are valid. `.python-version` pins the Vercel runtime to Python 3.12. Use the Django framework preset, repository root as the root directory, and leave the build command and output directory at their automatic defaults. Vercel runs `collectstatic` and serves collected static files from its CDN when `STATIC_ROOT` is configured; `STATIC_URL` is `/static/`.
+
+No custom `vercel.json` or API wrapper is required for this layout. Do not add a build command that runs database migrations.
+
 #### Database
 
-SQLite at `db.sqlite3` remains the default in development. Production requires an explicit `DJANGO_DATABASE_ENGINE` choice; selecting `sqlite` keeps the existing SQLite backend, while an optional PostgreSQL deployment uses `postgresql` and requires `DJANGO_DB_NAME`, `DJANGO_DB_USER`, `DJANGO_DB_PASSWORD`, and `DJANGO_DB_HOST`. `DJANGO_DB_PORT` defaults to `5432`; `DJANGO_DB_SSLMODE` defaults to `require`. Production PostgreSQL accepts only encrypted modes (`require`, `verify-ca`, or `verify-full`); `verify-full` is recommended because it verifies both the certificate chain and server hostname. SQLite is not recommended for a multi-worker production deployment. PostgreSQL support is configuration only: install a compatible PostgreSQL driver in the deployment environment before selecting this backend. No PostgreSQL package is included in the current requirements.
+SQLite at `db.sqlite3` remains the local development default. Do not copy, replace, or migrate either local SQLite file as part of deployment preparation. Vercel Functions do not provide durable SQLite storage; production QueueCare should use PostgreSQL.
+
+For a new database, Neon Postgres through Vercel's Marketplace integration is a suitable managed option. Create the database from the Vercel project or Marketplace, connect it to the intended Vercel project, and select a database region close to the Vercel Function region. The integration supplies a sensitive `DATABASE_URL`; keep it in Vercel's environment-variable store and never commit or paste it into source files. Do not enable Neon Managed Better Auth because QueueCare uses Django authentication. Do not enable preview branches copied from production if the database may contain real patient data; use an isolated database with synthetic data for previews.
+
+Set these Vercel environment variables for the target environment:
+
+| Variable | Value |
+|---|---|
+| `DJANGO_DATABASE_ENGINE` | `postgresql` |
+| `DATABASE_URL` | The provider-supplied PostgreSQL URI; the application parses it with Psycopg. |
+| `DJANGO_DB_SSLMODE` | `require` unless the provider's documented connection settings specify another encrypted mode. |
+
+`DATABASE_URL` takes precedence for the database name, user, password, host, port, and URL `sslmode`. `DJANGO_DB_PORT` and `DJANGO_DB_SSLMODE`, when set, override its port and `sslmode`. Existing deployments that do not use `DATABASE_URL` can continue to set `DJANGO_DB_NAME`, `DJANGO_DB_USER`, `DJANGO_DB_PASSWORD`, `DJANGO_DB_HOST`, optional `DJANGO_DB_PORT` (default `5432`), and optional `DJANGO_DB_SSLMODE` (default `require`). Production rejects unencrypted SSL modes.
+
+The PostgreSQL driver is pinned in `requirements.txt`. Creating a database does not create QueueCare's tables or transfer SQLite records. Before any migration or data import, take a separate backup and obtain explicit approval; no migration or data transfer is part of this deployment preparation.
 
 #### Email
 
@@ -237,7 +259,7 @@ Development keeps Django's console email backend. With `DEBUG=False`, QueueCare 
 
 #### Static files and cache
 
-Static settings are `STATIC_URL = 'static/'` and `STATIC_ROOT = BASE_DIR / 'staticfiles'`. Before deployment, run:
+Static settings are `STATIC_URL = '/static/'` and `STATIC_ROOT = BASE_DIR / 'staticfiles'`. Vercel collects and serves these files automatically. For a non-Vercel server, collect the files with:
 
 ```powershell
 python manage.py collectstatic --noinput

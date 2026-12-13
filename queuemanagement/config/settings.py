@@ -182,12 +182,48 @@ if _database_engine == 'sqlite':
         }
     }
 elif _database_engine == 'postgresql':
-    _database_names = {
-        'DJANGO_DB_NAME': os.environ.get('DJANGO_DB_NAME', '').strip(),
-        'DJANGO_DB_USER': os.environ.get('DJANGO_DB_USER', '').strip(),
-        'DJANGO_DB_PASSWORD': os.environ.get('DJANGO_DB_PASSWORD', ''),
-        'DJANGO_DB_HOST': os.environ.get('DJANGO_DB_HOST', '').strip(),
-    }
+    _database_url = os.environ.get('DATABASE_URL', '').strip()
+    _database_connection = {}
+    if _database_url:
+        from psycopg import ProgrammingError
+        from psycopg.conninfo import conninfo_to_dict
+
+        try:
+            _database_connection = conninfo_to_dict(_database_url)
+        except (ProgrammingError, ValueError) as exc:
+            raise ImproperlyConfigured(
+                'DATABASE_URL must be a valid PostgreSQL connection URI.'
+            ) from exc
+        _database_names = {
+            'DJANGO_DB_NAME': (
+                _database_connection.get('dbname') or ''
+            ).strip(),
+            'DJANGO_DB_USER': (
+                _database_connection.get('user') or ''
+            ).strip(),
+            'DJANGO_DB_PASSWORD': (
+                _database_connection.get('password') or ''
+            ),
+            'DJANGO_DB_HOST': (
+                _database_connection.get('host') or ''
+            ).strip(),
+        }
+        try:
+            _url_database_port = int(
+                _database_connection.get('port') or 5432
+            )
+        except (TypeError, ValueError) as exc:
+            raise ImproperlyConfigured(
+                'DATABASE_URL must include a valid PostgreSQL port.'
+            ) from exc
+    else:
+        _database_names = {
+            'DJANGO_DB_NAME': os.environ.get('DJANGO_DB_NAME', '').strip(),
+            'DJANGO_DB_USER': os.environ.get('DJANGO_DB_USER', '').strip(),
+            'DJANGO_DB_PASSWORD': os.environ.get('DJANGO_DB_PASSWORD', ''),
+            'DJANGO_DB_HOST': os.environ.get('DJANGO_DB_HOST', '').strip(),
+        }
+        _url_database_port = 5432
     _missing_database_settings = [
         name for name, value in _database_names.items() if not value
     ]
@@ -196,12 +232,12 @@ elif _database_engine == 'postgresql':
             'Set these PostgreSQL environment variables: '
             + ', '.join(_missing_database_settings)
         )
-    _database_port = _env_int('DJANGO_DB_PORT', 5432)
+    _database_port = _env_int('DJANGO_DB_PORT', _url_database_port)
     if not 1 <= _database_port <= 65535:
         raise ImproperlyConfigured('DJANGO_DB_PORT must be between 1 and 65535.')
     _database_sslmode = os.environ.get(
         'DJANGO_DB_SSLMODE',
-        'require',
+        _database_connection.get('sslmode') or 'require',
     ).strip().lower()
     _valid_database_sslmodes = {
         'disable',
@@ -290,7 +326,7 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
 
-STATIC_URL = 'static/'
+STATIC_URL = '/static/'
 STATIC_ROOT = BASE_DIR / 'staticfiles'
 
 SESSION_COOKIE_SECURE = not DEBUG
